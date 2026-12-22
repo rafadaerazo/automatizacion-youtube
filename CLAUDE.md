@@ -34,6 +34,7 @@ El repositorio es PÚBLICO: nunca guardes claves, correos ni datos personales.
   - Descripción de YouTube: primera frase con gancho y las palabras que la gente buscaría (nombre, lugar, año); 2-3 frases con un dato que no salga en el vídeo, también contrastado; una pregunta fácil de contestar; "Fuentes:" con 2 enlaces; al final 3-5 hashtags.
   - TikTok: texto distinto al de YouTube, 1-3 frases con gancho, palabras clave y pregunta; máximo 5 hashtags (límite de TikTok).
   - Hashtags: 2 del tema concreto (#Wojtek, #SegundaGuerraMundial), 1-2 del nicho (#Historia, #Curiosidades) y #HistoriasConCafé. Nada de #fyp, #viral ni etiquetas que no tengan que ver.
+  - Tono animado y cercano, como quien cuenta un cotilleo: frases cortas, humor y líneas separadas, nada de estilo enciclopedia. Emojis si aportan: 2-4 por texto, relacionados con el tema, nunca en fila. En temas con muertes, humor con cuidado y menos emojis.
   - Apunta en `ESTADO.md` los hashtags usados para comparar resultados en el resumen semanal.
 - Miniatura: `videoThumbnailUrl` con el JPG del repo (misma ruta, `.jpg`) en YouTube y TikTok. Si Metricool lo rechaza, programa sin ella y avisa. En TikTok personal se ignora sin avisar: por eso el primer segundo del vídeo debe funcionar también como portada.
 - Nada de Buffer ni otros gestores (decisión del usuario): Metricool hasta agotar su límite mensual.
