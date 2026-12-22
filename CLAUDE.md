@@ -13,7 +13,7 @@ El repositorio es PÚBLICO: nunca guardes claves, correos ni datos personales.
 7. Reescribe las escenas de `src/index.tsx` (una por frase). Reutiliza Desk, Card, Stamp, Big, Hazard, Count y Subs, pero dibuja figuras nuevas y cambia colores y composición: dos shorts seguidos no deben parecer el mismo. En `Subs`, `hab` calcula cuánto dura cada número hablado: adáptalo a los números del guion.
 8. Revisa fotogramas de todas las escenas con `scripts/render.sh CARPETA FOTOGRAMA foto.png` y mira las imágenes. Corrige textos cortados o tapados y dibujos irreconocibles. Nada importante por debajo de y=1620.
 9. `scripts/render.sh shorts/NNN-nombre`
-10. Miniatura OBLIGATORIA: rediseña `Portada` en `src/index.tsx` y genera `scripts/render.sh shorts/NNN-nombre portada`. Mírala también reducida a 150 px de ancho.
+10. Miniatura OBLIGATORIA: si existe `referencias/miniaturas/FECHA.jpg` para hoy, revísala y úsala (cópiala como `NNN-nombre.jpg`, menos de 2 MB). Si no, rediseña `Portada` en `src/index.tsx` y genera `scripts/render.sh shorts/NNN-nombre portada`. Mírala también reducida a 150 px de ancho.
     - Estilo que quiere el usuario: `referencias/ESTILO_MINIATURA.md`. Acércate todo lo posible con los medios que haya y no repitas el fondo amarillo de rayos del 001. Envíale también el prompt ya relleno, por si quiere hacerla él en Flow.
     - Una figura enorme, un contraste absurdo o una incógnita, y 2-4 palabras gigantes. Colores fuertes y distintos a la anterior.
     - Que dé curiosidad sin destripar el final ni mentir: lo que promete tiene que salir en el vídeo.
