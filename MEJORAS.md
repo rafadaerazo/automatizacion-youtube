@@ -15,3 +15,7 @@ En cada vídeo nuevo, aplica al menos una mejora de esta lista y apunta el resul
 
 ## Aprendido
 - 001: la palabra "emús" al final de frase la transcribió mal el comprobador; revisar siempre los finales.
+
+## Ritmo y espacio
+- Un short al día desde el 23-12-2026 (petición del usuario). Resumen semanal los domingos.
+- Cada short ocupa unos 17 MB en el repo. Antes de llegar a 1 GB (unos dos meses), proponer otra forma de guardar los MP4.
