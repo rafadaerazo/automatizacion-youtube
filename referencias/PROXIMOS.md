@@ -19,5 +19,5 @@ Entra un día por semana: cada domingo recibe los temas y prompts de miércoles 
 Al hacer cada uno, borra su fila. Cuando queden menos de 3, propone temas nuevos ya contrastados y manda sus prompts al usuario.
 
 Recibidas el 22-12-2026: las siete, del 23 al 29 de diciembre. Textos revisados, sin faltas.
-Pendiente de versión corregida (opcional; si no llega, se usa la actual):
-- 25-12: cascos de acero, que en 1914 no existían. En el vídeo, dibujar gorras de tela y Pickelhaube, nunca cascos de acero.
+Miniaturas definitivas: el usuario decidió el 22-12-2026 usar las que hay; no volver a pedir la de la tregua.
+En el vídeo del 25-12, dibujar gorras de tela y Pickelhaube: en 1914 no había cascos de acero.

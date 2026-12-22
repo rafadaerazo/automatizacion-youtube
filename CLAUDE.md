@@ -29,6 +29,12 @@ El repositorio es PÚBLICO: nunca guardes claves, correos ni datos personales.
 - Se programa con Metricool (conector), marca con YouTube y TikTok de Historias con Café, hora de Madrid.
 - El vídeo se pasa con `https://raw.githubusercontent.com/rafadaerazo/automatizacion-youtube/main/shorts/NNN-nombre/NNN-nombre.mp4`.
 - YouTube: `type: short`, `privacy: public`, `madeForKids: false`, categoría `EDUCATION`. TikTok: `isAigc: true`.
+- Textos (petición del usuario, 22-12-2026: descripciones trabajadas y con hashtags). Escríbelos para cada vídeo, nunca copiados del anterior:
+  - Título de YouTube: menos de 60 caracteres, gancho y palabra clave al principio, sin destripar el final. Sin hashtags.
+  - Descripción de YouTube: primera frase con gancho y las palabras que la gente buscaría (nombre, lugar, año); 2-3 frases con un dato que no salga en el vídeo, también contrastado; una pregunta fácil de contestar; "Fuentes:" con 2 enlaces; al final 3-5 hashtags.
+  - TikTok: texto distinto al de YouTube, 1-3 frases con gancho, palabras clave y pregunta; máximo 5 hashtags (límite de TikTok).
+  - Hashtags: 2 del tema concreto (#Wojtek, #SegundaGuerraMundial), 1-2 del nicho (#Historia, #Curiosidades) y #HistoriasConCafé. Nada de #fyp, #viral ni etiquetas que no tengan que ver.
+  - Apunta en `ESTADO.md` los hashtags usados para comparar resultados en el resumen semanal.
 - Miniatura: `videoThumbnailUrl` con el JPG del repo (misma ruta, `.jpg`) en YouTube y TikTok. Si Metricool lo rechaza, programa sin ella y avisa. En TikTok personal se ignora sin avisar: por eso el primer segundo del vídeo debe funcionar también como portada.
 - Nada de Buffer ni otros gestores (decisión del usuario): Metricool hasta agotar su límite mensual.
 - Después, actualiza `ESTADO.md`.
