@@ -14,3 +14,6 @@ Vertical 9:16 comic-style YouTube thumbnail, bold black ink outlines, vibrant wa
 ## Reglas
 - Nada de caras de personas reales. Revisar ortografía, tildes, manos y objetos de época.
 - Que lo que promete salga en el vídeo.
+- Título y cartel dentro de la zona central: dejar solo cielo en el 14 % superior y nada importante en el 14 % inferior (los recortes 3:4 cortan el título). Añadir al prompt: "Leave the top 14% and bottom 14% of the image as plain background, with all lettering and the main character inside the central area."
+- Pedir siempre uniformes, cascos, armas y moneda exactos de la fecha. Fallos vistos: cascos de acero en 1914 (llegaron en 1915-1916) y billetes de dólar en París.
+- Buscar figuras sin cabeza o con manos raras en el fondo.
