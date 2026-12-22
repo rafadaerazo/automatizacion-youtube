@@ -380,4 +380,31 @@ const Short: React.FC = () => {
     </AbsoluteFill>
   );
 };
-registerRoot(() => <Composition id="Short" component={Short} width={1080} height={1920} fps={FPS} durationInFrames={TOTAL} />);
+// ---------- Miniatura: una figura enorme, 2-4 palabras y un contraste absurdo ----------
+const Portada: React.FC = () => (
+  <AbsoluteFill style={{background: YEL, overflow: 'hidden'}}>
+    <svg width={1080} height={1920} style={{position: 'absolute'}}>
+      {Array.from({length: 28}, (_, i) => {
+        const a = (i / 28) * Math.PI * 2, b = a + Math.PI / 28;
+        return <path key={i} d={`M560,1000 L${560 + Math.cos(a) * 1700},${1000 + Math.sin(a) * 1700} L${560 + Math.cos(b) * 1700},${1000 + Math.sin(b) * 1700} Z`} fill="#f2a900" />;
+      })}
+      <g stroke={RED} strokeWidth={150} strokeLinecap="round" opacity={0.92}><path d="M60,620 L1020,1560" /><path d="M1020,620 L60,1560" /></g>
+    </svg>
+    <div style={{position: 'absolute', left: 175, top: 560}}><Emu size={840} /></div>
+    {[20, 190, 720, 885].map((x, i) => <div key={i} style={{position: 'absolute', left: x, top: 1290 + (i % 3 ? 45 : 0)}}><Soldier size={175} /></div>)}
+    <div style={{position: 'absolute', left: 0, right: 0, top: 130, textAlign: 'center', fontFamily: 'Anton', lineHeight: 1.08, transform: 'rotate(-3deg)', WebkitTextStroke: '30px #15110d', paintOrder: 'stroke fill', color: '#fff'}}>
+      <div style={{fontSize: 150}}>EL EJÉRCITO</div>
+      <div style={{fontSize: 265, color: YEL, marginTop: 34}}>PERDIÓ</div>
+    </div>
+    <svg width={1080} height={1920} style={{position: 'absolute'}}>
+      <ellipse cx={835} cy={722} rx={190} ry={118} fill="none" stroke="#e01b1b" strokeWidth={24} transform="rotate(-6 835 722)" />
+    </svg>
+    <div style={{position: 'absolute', left: -60, width: 1200, top: 1700, transform: 'rotate(-3deg)', background: '#15110d', color: YEL, fontFamily: 'Anton', fontSize: 92, lineHeight: '150px', textAlign: 'center'}}>CONTRA ESTO · 1932</div>
+  </AbsoluteFill>
+);
+registerRoot(() => (
+  <>
+    <Composition id="Short" component={Short} width={1080} height={1920} fps={FPS} durationInFrames={TOTAL} />
+    <Composition id="Portada" component={Portada} width={1080} height={1920} fps={FPS} durationInFrames={1} />
+  </>
+));

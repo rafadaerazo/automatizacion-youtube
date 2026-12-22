@@ -13,8 +13,12 @@ El repositorio es PÚBLICO: nunca guardes claves, correos ni datos personales.
 7. Reescribe las escenas de `src/index.tsx` (una por frase). Reutiliza Desk, Card, Stamp, Big, Hazard, Count y Subs, pero dibuja figuras nuevas y cambia colores y composición: dos shorts seguidos no deben parecer el mismo. En `Subs`, `hab` calcula cuánto dura cada número hablado: adáptalo a los números del guion.
 8. Revisa fotogramas de todas las escenas con `scripts/render.sh CARPETA FOTOGRAMA foto.png` y mira las imágenes. Corrige textos cortados o tapados y dibujos irreconocibles. Nada importante por debajo de y=1620.
 9. `scripts/render.sh shorts/NNN-nombre`
-10. Añade la fila en `ESTADO.md`, haz commit y push a `main`.
-11. Prográmalo (ver Publicar) y envía el MP4 al usuario con título, texto de TikTok, fuentes, dudas sobre los datos y la hora a la que saldrá.
+10. Miniatura OBLIGATORIA: rediseña `Portada` en `src/index.tsx` y genera `scripts/render.sh shorts/NNN-nombre portada`. Mírala también reducida a 150 px de ancho.
+    - Una figura enorme, un contraste absurdo o una incógnita, y 2-4 palabras gigantes. Colores fuertes y distintos a la anterior.
+    - Que dé curiosidad sin destripar el final ni mentir: lo que promete tiene que salir en el vídeo.
+    - Texto y figura principal entre y=240 y y=1680, porque las cuadrículas recortan los bordes.
+11. Añade la fila en `ESTADO.md`, haz commit y push a `main`.
+12. Prográmalo (ver Publicar) y envía el MP4 y la miniatura al usuario con título, texto de TikTok, fuentes, dudas sobre los datos y la hora a la que saldrá.
 
 ## Publicar
 - El usuario autorizó el 22-12-2026 publicar los shorts nuevos de este canal sin aprobar cada uno. Vale solo para estos shorts, en el YouTube y el TikTok de Historias con Café.
@@ -24,6 +28,8 @@ El repositorio es PÚBLICO: nunca guardes claves, correos ni datos personales.
 - Se programa con Metricool (conector), marca con YouTube y TikTok de Historias con Café, hora de Madrid.
 - El vídeo se pasa con `https://raw.githubusercontent.com/rafadaerazo/automatizacion-youtube/main/shorts/NNN-nombre/NNN-nombre.mp4`.
 - YouTube: `type: short`, `privacy: public`, `madeForKids: false`, categoría `EDUCATION`. TikTok: `isAigc: true`.
+- Miniatura: `videoThumbnailUrl` con el JPG del repo (misma ruta, `.jpg`) en YouTube y TikTok. Si Metricool lo rechaza, programa sin ella y avisa. En TikTok personal se ignora sin avisar: por eso el primer segundo del vídeo debe funcionar también como portada.
+- Nada de Buffer ni otros gestores (decisión del usuario): Metricool hasta agotar su límite mensual.
 - Después, actualiza `ESTADO.md`.
 
 No puedes oír el audio: dilo siempre. Comprueba la voz con un transcriptor (p. ej. sherpa-onnx con Whisper small, en GitHub) y corrige lo que salga mal.
