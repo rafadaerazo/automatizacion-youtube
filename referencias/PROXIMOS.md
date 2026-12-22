@@ -21,4 +21,3 @@ Al hacer cada uno, borra su fila. Cuando queden menos de 3, propone temas nuevos
 Recibidas el 22-12-2026: las siete, del 23 al 29 de diciembre. Textos revisados, sin faltas.
 Pendiente de versión corregida (opcional; si no llega, se usa la actual):
 - 25-12: cascos de acero, que en 1914 no existían. En el vídeo, dibujar gorras de tela y Pickelhaube, nunca cascos de acero.
-- 27-12: mujer sin cabeza al fondo, bajo el hocico del caballo.
