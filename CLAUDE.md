@@ -5,7 +5,7 @@ El repositorio es PÚBLICO: nunca guardes claves, correos ni datos personales.
 
 ## Pasos
 1. Lee `ESTADO.md` y no repitas tema. Lee también `MEJORAS.md` y aplica lo aprendido.
-2. Elige un hecho real, sorprendente y dibujable con siluetas, mapas, objetos o animales. Varía época y país. Evita tragedias recientes, política actual y caras de personas reales. Si Metricool tiene estadísticas, prioriza lo que mejor funciona.
+2. Usa el siguiente tema de `referencias/PROXIMOS.md`; si no hay, elige un hecho real, sorprendente y dibujable con siluetas, mapas, objetos o animales. Varía época y país. Evita tragedias recientes, política actual y caras de personas reales. Si Metricool tiene estadísticas, prioriza lo que mejor funciona.
 3. Contrasta cada dato con búsqueda web en al menos dos fuentes fiables. Lo que no se confirme, fuera. Si es una versión popular exagerada, dilo.
 4. `scripts/preparar.sh`.
 5. Copia la carpeta del último short a `shorts/NNN-nombre` y borra su MP4 y `PROMPTS_FLOW.md`. Escribe `guion.json`: 8-10 frases, 30-40 segundos, gancho en la primera, una sola idea, cierre con gracia. En `voz`, los números en letras.
