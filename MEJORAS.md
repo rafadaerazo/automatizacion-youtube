@@ -1,0 +1,17 @@
+# Qué mejorar en cada short
+
+En cada vídeo nuevo, aplica al menos una mejora de esta lista y apunta el resultado.
+
+## Voz (petición del usuario: más natural)
+- Probar `velocidad` 0.98-1.04 en vez de 1.08 y variar las pausas según la frase.
+- Escribir como se habla: frases cortas, preguntas, comas donde se respira.
+- Comparar los locutores `em_alex`, `ef_dora` y `em_santa`.
+- Si Kokoro se queda corto, proponer una voz de pago (p. ej. ElevenLabs) antes de contratar nada.
+
+## Imagen
+- El tercio inferior queda vacío: bajar o agrandar la tarjeta.
+- Más movimiento dentro de cada escena y cambios de plano más rápidos.
+- Evitar subtítulos de una sola palabra suelta ("HORA.", "CAMIÓN,").
+
+## Aprendido
+- 001: la palabra "emús" al final de frase la transcribió mal el comprobador; revisar siempre los finales.
