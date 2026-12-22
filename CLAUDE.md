@@ -14,6 +14,7 @@ El repositorio es PÚBLICO: nunca guardes claves, correos ni datos personales.
 8. Revisa fotogramas de todas las escenas con `scripts/render.sh CARPETA FOTOGRAMA foto.png` y mira las imágenes. Corrige textos cortados o tapados y dibujos irreconocibles. Nada importante por debajo de y=1620.
 9. `scripts/render.sh shorts/NNN-nombre`
 10. Miniatura OBLIGATORIA: rediseña `Portada` en `src/index.tsx` y genera `scripts/render.sh shorts/NNN-nombre portada`. Mírala también reducida a 150 px de ancho.
+    - Estilo que quiere el usuario: `referencias/ESTILO_MINIATURA.md`. Acércate todo lo posible con los medios que haya y no repitas el fondo amarillo de rayos del 001. Envíale también el prompt ya relleno, por si quiere hacerla él en Flow.
     - Una figura enorme, un contraste absurdo o una incógnita, y 2-4 palabras gigantes. Colores fuertes y distintos a la anterior.
     - Que dé curiosidad sin destripar el final ni mentir: lo que promete tiene que salir en el vídeo.
     - Texto y figura principal entre y=240 y y=1680, porque las cuadrículas recortan los bordes.
