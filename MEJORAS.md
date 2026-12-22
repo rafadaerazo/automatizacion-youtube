@@ -19,3 +19,4 @@ En cada vídeo nuevo, aplica al menos una mejora de esta lista y apunta el resul
 ## Ritmo y espacio
 - Un short al día desde el 23-12-2026 (petición del usuario). Resumen semanal los domingos.
 - Cada short ocupa unos 17 MB en el repo. Antes de llegar a 1 GB (unos dos meses), proponer otra forma de guardar los MP4.
+- Límite del plan gratis de Metricool: 20 publicaciones por mes natural, y cada red cuenta aparte. A un short diario en dos redes, se agota el día 10. Antes del 7-1-2027, proponer al usuario una solución (Buffer gratis, plan de pago o menos ritmo), con precios comprobados.
