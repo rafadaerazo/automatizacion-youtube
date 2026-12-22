@@ -1,0 +1,48 @@
+{
+  "locutor": "em_alex",
+  "velocidad": 1.08,
+  "bpm": 104,
+  "lineas": [
+    {
+      "texto": "En 1932, Australia le declaró la guerra a unos pájaros. Y perdió.",
+      "voz": "En mil novecientos treinta y dos, Australia le declaró la guerra a unos pájaros. Y perdió."
+    },
+    {
+      "texto": "Unos 20.000 emús estaban arrasando los campos de trigo.",
+      "voz": "Unos veinte mil emús estaban arrasando los campos de trigo."
+    },
+    {
+      "texto": "El Gobierno mandó soldados con dos ametralladoras y 10.000 balas.",
+      "voz": "El Gobierno mandó soldados con dos ametralladoras y diez mil balas."
+    },
+    {
+      "texto": "Parecía fácil. Pero los emús se dispersaban en grupos pequeños y corrían a casi 50 por hora.",
+      "voz": "Parecía fácil. Pero los emús se dispersaban en grupos pequeños y corrían a casi cincuenta por hora."
+    },
+    {
+      "texto": "Una ametralladora se encasquilló."
+    },
+    {
+      "texto": "Montaron una en un camión, y no consiguió alcanzarlos."
+    },
+    {
+      "texto": "A los pocos días, el ejército se retiró."
+    },
+    {
+      "texto": "Lo intentaron otra vez, y los emús siguieron allí."
+    },
+    {
+      "texto": "¿Quién ganó? Digamos que Australia todavía tiene emús."
+    }
+  ],
+  "publicacion": {
+    "youtube_titulo": "La guerra que Australia perdió contra unos pájaros 🐦 #historia",
+    "tiktok_texto": "En 1932, Australia mandó soldados contra 20.000 emús. Y ganaron los emús 🐦 #historia #curiosidades #datoscuriosos"
+  },
+  "fuentes": [
+    "https://en.wikipedia.org/wiki/Emu_War",
+    "https://www.nationalgeographic.com/history/article/australian-emu-war-history",
+    "https://www.historyhit.com/the-great-emu-war/",
+    "https://www.nationalparks.nsw.gov.au/plants-and-animals/emu"
+  ]
+}
