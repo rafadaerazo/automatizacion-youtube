@@ -25,4 +25,6 @@ with tempfile.TemporaryDirectory() as t:
     assert list(r["videos"]) == ["A"] and r["videos"]["A"]["viewCount"] == 5 and r["videos"]["A"]["retencion"] == [[0.5, 1.0]] and r["suscriptores"] == 3 and "aviso" not in r
     permiso = False; datos.main(); r = json.load(open("datos/youtube.json"))
     assert "403" in r["aviso"] and r["videos"]["A"]["viewCount"] == 5
+    h = open("datos/historial.csv").read().splitlines()
+    assert len(h) == 2 and h[1].endswith(",A,5,0,0,3"), "una línea por vídeo y día"
 print("bien")

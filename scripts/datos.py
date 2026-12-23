@@ -43,6 +43,11 @@ def main():
         sal["aviso"] = "Sin estadísticas avanzadas: " + str(e)[:300]
     os.makedirs("datos", exist_ok=True)
     json.dump(sal, open("datos/youtube.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    # Una línea por vídeo y día; si se lee dos veces el mismo día, vale la última.
+    hoy, f = sal["leido"][:10], "datos/historial.csv"
+    viejas = [x for x in open(f, encoding="utf-8").read().splitlines()[1:] if not x.startswith(hoy)] if os.path.exists(f) else []
+    nuevas = [f"{hoy},{i},{v['viewCount']},{v['likeCount']},{v['commentCount']},{sal['suscriptores']}" for i, v in videos.items()]
+    open(f, "w", encoding="utf-8").write("\n".join(["dia,video,visitas,megusta,comentarios,suscriptores_canal", *viejas, *nuevas]) + "\n")
 
 
 if __name__ == "__main__":
