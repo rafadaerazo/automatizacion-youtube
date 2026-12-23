@@ -1,5 +1,5 @@
 {
- "leido": "2026-12-23T22:19+00:00",
+ "leido": "2026-12-23T22:20+00:00",
  "suscriptores": 95,
  "videos": {
   "ZHqWj1a8BIY": {
@@ -121,14 +121,6 @@
    "viewCount": 59,
    "likeCount": 4,
    "commentCount": 1
-  },
-  "1gIsPWGXjFE": {
-   "titulo": "Transmisión en vivo de Rafadaerazo",
-   "publicado": "2020-08-23T20:10:09Z",
-   "duracion": "P0D",
-   "viewCount": 0,
-   "likeCount": 0,
-   "commentCount": 0
   }
  },
  "aviso": "Sin estadísticas avanzadas: HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project 41432593683 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtubeanalytics.googleapis.com/overview?project=41432593683 then retry. If you enab"
