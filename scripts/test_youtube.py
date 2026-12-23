@@ -1,7 +1,7 @@
 """Prueba scripts/youtube.py contra un servidor simulado: subir, no repetir, parar y error."""
 import http.server, json, os, subprocess, sys, tempfile, threading
 
-visto = []
+visto, canal = [], ["@HistoriasConCafeYT"]
 
 
 class S(http.server.BaseHTTPRequestHandler):
@@ -14,6 +14,11 @@ class S(http.server.BaseHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(json.dumps({"access_token": "t", "id": "ID1"}).encode())
     do_PUT = do_POST
+
+    def do_GET(self):
+        self.send_response(200)
+        self.end_headers()
+        self.wfile.write(json.dumps({"items": [{"snippet": {"customUrl": canal[0]}}]}).encode())
 
     def log_message(self, *a):
         pass
@@ -40,5 +45,7 @@ with tempfile.TemporaryDirectory() as t:
     pon({**lee(), "parar": True}); assert corre().returncode == 0
     assert "publishAt" not in json.loads(visto[-1][2])["status"] and lee()["parado"]
     pon({**q, "fecha": "2020-01-01T00:00:00+01:00"}); r = corre(); assert r.returncode == 1 and "id" not in lee() and "pasado" in lee()["error"]
+    pon({"comprobar": True}); n = len(visto); assert corre().returncode == 0 and lee()["canal"] and len(visto) == n + 1
+    canal[0] = "@otro"; pon(q); n = len(visto); assert corre().returncode == 1 and "id" not in lee() and len(visto) == n + 1, "otro canal: no sube"
     pon(q); r = corre(YT_REFRESH_TOKEN=""); assert r.returncode == 1 and "YT_REFRESH_TOKEN" in r.stderr
 print("bien")

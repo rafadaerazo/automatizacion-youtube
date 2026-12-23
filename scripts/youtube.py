@@ -3,10 +3,12 @@
 {"video": "shorts/.../x.mp4", "miniatura": "shorts/.../x.jpg", "fecha": "2026-12-24T16:00:00+01:00",
  "titulo": "...", "texto": "...", "etiquetas": ["..."]}
 Con "parar": true, un vídeo ya subido pasa a privado y no se publica.
+{"comprobar": true} solo prueba las claves y el canal.
 """
 import datetime as d, glob, json, os, sys, urllib.error, urllib.parse, urllib.request
 
 API = os.environ.get("YT_API", "https://www.googleapis.com")
+CANAL = "@historiasconcafeyt"
 AUTH = os.environ.get("YT_AUTH", "https://oauth2.googleapis.com/token")
 
 
@@ -25,7 +27,12 @@ def token():
         sys.exit("Faltan secretos en GitHub: " + ", ".join(faltan))
     c = {"client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
          "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}
-    return "Bearer " + pide(AUTH, urllib.parse.urlencode(c).encode())[1]["access_token"]
+    auth = "Bearer " + pide(AUTH, urllib.parse.urlencode(c).encode())[1]["access_token"]
+    canales = pide(f"{API}/youtube/v3/channels?part=snippet&mine=true", metodo="GET", Authorization=auth)[1].get("items", [])
+    # La cuenta puede tener varios canales: nunca publicar en otro.
+    if [x["snippet"].get("customUrl", "").lower() for x in canales] != [CANAL]:
+        raise RuntimeError(f"las claves no son del canal {CANAL}")
+    return auth
 
 
 def estado(**mas):
@@ -52,10 +59,14 @@ def main():
         q = json.load(open(ruta, encoding="utf-8"))
 
         def guarda(**mas):
+            q.pop("error", None)
             q.update(mas)
             json.dump(q, open(ruta, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         try:
-            if q.get("parar"):
+            if q.get("comprobar"):
+                auth = auth or token()
+                guarda(canal=CANAL)
+            elif q.get("parar"):
                 if q.get("id") and not q.get("parado"):
                     auth = auth or token()
                     pide(f"{API}/youtube/v3/videos?part=status", json.dumps({"id": q["id"], "status": estado()}).encode(),
