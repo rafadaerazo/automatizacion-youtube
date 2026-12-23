@@ -26,6 +26,8 @@ En cada vídeo nuevo, aplica al menos una mejora de esta lista y apunta el resul
 - Al salir la curva del 002 (1-3 días): localizar el segundo de la caída y mirar qué escena y frase hay ahí.
 - Largos: se ve de media el 33-39 % (unos 2 minutos). La caída fuerte llega antes del 30 %: poner la pregunta y lo mejor en los primeros 30 segundos, sin presentación.
 
+- Estilos que mejor retuvieron (fotogramas públicos, 23-12): Pasteles, ilustración antigua realista (Flow + ElevenLabs, de pago por créditos: no repetir); 38 minutos (95 %) y 001 emús (106 %), collage de papeles, mapas y recortes, que se puede hacer gratis. Alternativa si el 003 en 3D baja del 60 %: proponer al usuario un collage animado con el humor y la voz actuales, comparando los dos.
+
 ## Ritmo y espacio
 - Un short al día desde el 23-12-2026 (petición del usuario). Resumen semanal los domingos.
 - Cada short ocupa unos 17 MB en el repo. Antes de llegar a 1 GB (unos dos meses), proponer otra forma de guardar los MP4.
