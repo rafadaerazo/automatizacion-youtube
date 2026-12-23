@@ -4,7 +4,6 @@ Sigue este orden salvo que un dato no se confirme. Si el usuario manda una image
 
 | Fecha | Tema | Título en la miniatura | Cuidado con los datos |
 |---|---|---|---|
-| 23-12 | Wojtek, el oso alistado en el ejército polaco (Montecassino, 1944) | ¡UN OSO SOLDADO! / ¡Y FUE REAL! | Alistado como soldado y ascendido a cabo. Lo de cargar munición viene de testigos: decir "según sus compañeros" |
 | 24-12 | Plaga del baile (Estrasburgo, 1518) | ¡NO PODÍAN PARAR! / ¡LA PLAGA DEL BAILE! | Entre 50 y 400 personas. Muertes y causa discutidas |
 | 25-12 | Tregua de Navidad (1914) | ¡PARARON LA GUERRA! / ¡POR NAVIDAD! | Tregua e intercambio de regalos, documentados. No en todo el frente. Partido de fútbol: pruebas débiles |
 | 26-12 | El estafador que vendió la torre Eiffel (Victor Lustig, París, 1925) | ¡VENDIÓ LA TORRE EIFFEL! / ¡Y NO ERA SUYA! | Las cifras varían: no dar precio. Segunda venta: "se cuenta que" |

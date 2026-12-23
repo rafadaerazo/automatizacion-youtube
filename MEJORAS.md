@@ -16,6 +16,10 @@ En cada vídeo nuevo, aplica al menos una mejora de esta lista y apunta el resul
 ## Aprendido
 - 001: la palabra "emús" al final de frase la transcribió mal el comprobador; revisar siempre los finales.
 
+- 002 (primer short 3D): para revisar rápido, renderizar una secuencia con `--sequence --every-nth-frame=18 --scale=0.25` y montar una hoja. Dejar la cabeza de los personajes por debajo del rótulo (que ocupa y=245-370).
+- 002 dura 45 s, algo más de los 30-40 previstos: comparar retención con el 001 y acortar si cae.
+- Pendiente: manos con dedos, más objetos de fondo y efectos de sonido según la acción (sello, golpes).
+
 ## Ritmo y espacio
 - Un short al día desde el 23-12-2026 (petición del usuario). Resumen semanal los domingos.
 - Cada short ocupa unos 17 MB en el repo. Antes de llegar a 1 GB (unos dos meses), proponer otra forma de guardar los MP4.

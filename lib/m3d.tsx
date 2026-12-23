@@ -125,3 +125,20 @@ export const Escena3D: React.FC<{montar: Montar}> = ({montar}) => {
   useLayoutEffect(() => { const q = st.current!; q.a(f / fps, q.c); q.r.render(q.s, q.c); }, [f]);
   return <canvas ref={ref} width={width} height={height} style={{position: 'absolute', width, height}} />;
 };
+
+// ---------- Utilidades de escena ----------
+export const mira = (c: THREE.PerspectiveCamera, x: number, y: number, z: number, a = 0, b = 1.7, d = 0) => { c.position.set(x, y, z); c.lookAt(a, b, d); };
+/** 0 a 1 entre `en` y `en + dur`, con frenada. */
+export const paso = (t: number, en: number, dur = 0.25) => { const k = Math.min(1, Math.max(0, (t - en) / dur)); return 1 - (1 - k) ** 3; };
+export const Oficial = (p: THREE.Object3D) => {
+  const m = Soldado(p, {ropa: '#4c5a70', gorra: 'nada', pelo: '#2a2a2a', bigote: true});
+  pieza(cil(0.62, 0.5, 0.16, 12), '#3a465a', 0, 0.98, 0, m.cab); pieza(cil(0.5, 0.5, 0.16, 12), '#20242c', 0, 0.84, 0, m.cab);
+  pieza(caja(0.62, 0.04, 0.3), '#15171b', 0, 0.79, 0.5, m.cab).rotation.x = 0.2; pieza(bola(0.08, 1), '#e8c24a', 0, 0.9, 0.5, m.cab); return m;
+};
+export const Botella = (p: THREE.Object3D) => { const g = new THREE.Group(); p.add(g); pieza(cil(0.13, 0.13, 0.42), '#f4f0e6', 0, 0, 0, g); pieza(cil(0.05, 0.12, 0.14), '#dfe9ea', 0, 0.28, 0, g); pieza(cil(0.05, 0.05, 0.16), '#dfe9ea', 0, 0.42, 0, g); pieza(cil(0.135, 0.135, 0.18), '#b3201d', 0, -0.02, 0, g); return g; };
+export const Barco = (p: THREE.Object3D) => {
+  const g = new THREE.Group(); p.add(g); const C = '#7d8a94', D = '#626e78';
+  pieza(caja(15, 2.6, 3), C, 0, 1.1, 0, g); pieza(caja(15.05, 0.5, 3.05), '#8e2f27', 0, 0.1, 0, g); const pr = pieza(cil(0.01, 2.1, 3, 4), C, 8.2, 1.1, 0, g); pr.rotation.z = -Math.PI / 2; pr.scale.z = 1;
+  pieza(caja(5, 1.6, 2.2), '#d9dde0', -1, 3.2, 0, g); pieza(caja(3, 1.2, 1.8), '#d9dde0', -1, 4.6, 0, g); [-2.2, 0.2].forEach((x) => { pieza(cil(0.45, 0.5, 2, 10), D, x, 6, 0, g); pieza(cil(0.47, 0.47, 0.4, 10), '#25211d', x, 6.9, 0, g); });
+  for (let i = 0; i < 9; i++) { const v = pieza(cil(0.2, 0.2, 0.1, 10), '#25303a', -6 + i * 1.5, 1.4, 1.52, g); v.rotation.x = Math.PI / 2; } return g;
+};

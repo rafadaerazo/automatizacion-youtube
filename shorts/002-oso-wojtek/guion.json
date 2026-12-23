@@ -1,0 +1,101 @@
+{
+ "locutor": "super:8",
+ "velocidad": 1.16,
+ "tono": 1,
+ "bpm": 104,
+ "lineas": [
+  {
+   "texto": "El ejército polaco alistó a un oso. Sí, sí. Un oso.",
+   "pausa": 0.3,
+   "rotulo": "SEGUNDA GUERRA MUNDIAL",
+   "color": "#b3201d"
+  },
+  {
+   "texto": "Irán, 1942. Unos soldados se encuentran un cachorro huérfano, y claro, se lo quedan.",
+   "voz": "Irán, mil novecientos cuarenta y dos. Unos soldados se encuentran un cachorro huérfano, y claro, se lo quedan.",
+   "pausa": 0.12,
+   "rotulo": "IRÁN, 1942",
+   "color": "#24507a",
+   "velocidad": 1.22
+  },
+  {
+   "texto": "Le dan leche condensada en una botella de vodka. Y el bicho crece. Y crece.",
+   "pausa": 0.25,
+   "rotulo": "MENÚ DEL DÍA",
+   "color": "#8a4b9c"
+  },
+  {
+   "texto": "Se llama Wojtek, y le encanta pelearse en broma con la tropa. Adivina quién gana.",
+   "pausa": 0.3,
+   "rotulo": "OSO 1 - TROPA 0",
+   "color": "#b3201d"
+  },
+  {
+   "texto": "Pero en 1944 hay que embarcar hacia Italia, y hay un problema.",
+   "voz": "Pero en mil novecientos cuarenta y cuatro hay que embarcar hacia Italia, y hay un problema.",
+   "velocidad": 1.08,
+   "pausa": 0.1,
+   "rotulo": "EGIPTO, 1944",
+   "color": "#24507a"
+  },
+  {
+   "texto": "¡Aquí no suben mascotas!",
+   "locutor": "super:7",
+   "velocidad": 1.15,
+   "pausa": 0.3,
+   "rotulo": "",
+   "color": ""
+  },
+  {
+   "texto": "Pues nada, lo apuntan de soldado. Con su rango y todo.",
+   "pausa": 0.3,
+   "rotulo": "PROBLEMA RESUELTO",
+   "color": "#4d6b2c"
+  },
+  {
+   "texto": "Ejem... Adelante, soldado.",
+   "locutor": "super:7",
+   "velocidad": 1.05,
+   "pausa": 0.25,
+   "rotulo": "",
+   "color": ""
+  },
+  {
+   "texto": "En Montecassino, según sus compañeros, hasta cargaba cajas de munición. Y lo ascendieron a cabo.",
+   "pausa": 0.12,
+   "rotulo": "MONTECASSINO",
+   "color": "#4d6b2c"
+  },
+  {
+   "texto": "La compañía puso un oso en su escudo.",
+   "pausa": 0.25,
+   "rotulo": "EL ESCUDO",
+   "color": "#b3201d"
+  },
+  {
+   "texto": "Acabó en el zoo de Edimburgo, y sus compañeros iban a verlo y le hablaban en polaco.",
+   "velocidad": 1.05,
+   "pausa": 0.45,
+   "rotulo": "EDIMBURGO, 1947",
+   "color": "#24507a"
+  },
+  {
+   "texto": "Un oso llegó a cabo. ¿Y a ti, cuándo te ascienden?",
+   "pausa": 0.2,
+   "rotulo": "CABO WOJTEK",
+   "color": "#b3201d"
+  }
+ ],
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Wojtek_(bear)",
+  "https://www.smithsonianmag.com/smart-news/meet-bear-who-earned-rank-corporal-polish-army-180956579/",
+  "https://eng.ipn.gov.pl/en/news/9982,On-15-November-1947-Wojtek-the-bear-was-moved-from-the-Anders-Army-to-the-Edinbu.html",
+  "https://www.forcesnews.com/feature/wojtek-bear-how-cigarette-eating-ammunition-carrying-bear-helped-boost-morale-polish",
+  "https://blog.historicenvironment.scot/2018/05/wojtek-the-bear-that-went-to-war"
+ ],
+ "publicacion": {
+  "youtube_titulo": "El oso que se alistó en el ejército polaco 🐻",
+  "youtube_texto": "¿Un oso en el ejército? Pues sí, y llegó a cabo 🐻\n\nSe llamaba Wojtek y acompañó a los soldados polacos en la Segunda Guerra Mundial, desde Irán hasta la batalla de Montecassino (Italia, 1944).\n\nLo que no cabía en el vídeo: su nombre viene de Wojciech y suele traducirse como «guerrero alegre». Y desde 2015 tiene su propia estatua en pleno centro de Edimburgo 🗿\n\nLo de cargar munición lo contaron sus compañeros, así que ahí nos fiamos de la tropa 😉\n\n¿Tú lo querrías en tu equipo o saldrías corriendo? 👇\n\nFuentes:\nhttps://www.smithsonianmag.com/smart-news/meet-bear-who-earned-rank-corporal-polish-army-180956579/\nhttps://blog.historicenvironment.scot/2018/05/wojtek-the-bear-that-went-to-war\n\n#Wojtek #SegundaGuerraMundial #Historia #Curiosidades #HistoriasConCafé",
+  "tiktok_texto": "No dejaban subir mascotas al barco, así que alistaron al oso. Problema resuelto 🐻🫡\n\nWojtek, el soldado más peludo de la Segunda Guerra Mundial. ¿Quién ganaría en una pelea: tú o él? 👇\n\n#Wojtek #SegundaGuerraMundial #Historia #Curiosidades #HistoriasConCafé"
+ }
+}
