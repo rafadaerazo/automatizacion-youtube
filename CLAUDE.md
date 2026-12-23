@@ -62,3 +62,11 @@ Primero cumplir los requisitos de monetización; después, consolidar el canal. 
 - Después, actualiza `ESTADO.md`.
 
 No puedes oír el audio: dilo siempre. Comprueba la voz con un transcriptor (p. ej. sherpa-onnx con Whisper small, en GitHub) y corrige lo que salga mal.
+
+## Vídeo largo semanal (petición del usuario, 23-12-2026)
+- Uno por semana, solo en YouTube: horizontal 1920x1080, unos 8 minutos, hecho entero por Claude igual que los shorts. Se prepara el sábado y sale el domingo a la mejor hora. Mismas normas de datos, voz, revisión y 4 horas de margen.
+- Una sola historia contada a fondo, con giros, escenas propias y una pregunta abierta desde el inicio. Nunca una recopilación de shorts ni relleno para llegar a 8 minutos: si da para 6, que dure 6.
+- Carpeta `largos/NNN-nombre`, reutilizando `lib/` y `scripts/voz.py`. Renderiza por partes en segundo plano y únelas. Antes del render completo, prueba 20 segundos.
+- GitHub no admite archivos de 100 MB o más: mantén el MP4 por debajo de 95 MB sin que se note en la imagen.
+- YouTube: `type: video`, `privacy: public`, `madeForKids: false`, `EDUCATION`. Descripción con capítulos (el primero en 0:00), fuentes y hashtags. Miniatura horizontal 1280x720, menos de 2 MB; manda también el prompt para Flow.
+- Cuenta en el límite de Metricool (20 al mes). Si no cabe todo, tienen prioridad el largo y los shorts de YouTube; se queda fuera TikTok. Avisa siempre al usuario.
