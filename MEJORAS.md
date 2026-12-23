@@ -20,6 +20,8 @@ En cada vídeo nuevo, aplica al menos una mejora de esta lista y apunta el resul
 - 002 dura 45 s, algo más de los 30-40 previstos: comparar retención con el 001 y acortar si cae.
 - Pendiente: manos con dedos, más objetos de fondo y efectos de sonido según la acción (sello, golpes).
 
+- Retención en YouTube (23-12): el 001 (33 s) se vio de media 35 s, más del 100 %; el 002 (45 s), 20 s, un 44 %. El 002 tuvo más me gusta por visita, pero retuvo mucho peor. Cambiaron a la vez duración, estilo, voz y tema: no se sabe cuál pesa más. En el 003 se mantienen el 3D y la voz y se acorta a 25-32 s, para aislar la duración. Si con eso sigue baja, revisar ritmo y voz.
+
 ## Ritmo y espacio
 - Un short al día desde el 23-12-2026 (petición del usuario). Resumen semanal los domingos.
 - Cada short ocupa unos 17 MB en el repo. Antes de llegar a 1 GB (unos dos meses), proponer otra forma de guardar los MP4.
