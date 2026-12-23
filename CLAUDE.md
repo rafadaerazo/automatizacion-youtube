@@ -47,7 +47,7 @@ Primero cumplir los requisitos de monetización; después, consolidar el canal. 
 - Deja al menos 4 horas entre enviarle el vídeo y la publicación, para que pueda pararlo. Si dice que no, pásalo a borrador (`draft: true`) enseguida.
 - Si queda una duda seria (dato sin confirmar, voz mal transcrita, dibujo confuso, tema delicado), NO lo programes: pregunta.
 - Hora: cada red a su mejor hora, aunque no coincidan (decisión del usuario, 23-12-2026). Consulta en Metricool los valores de ese día para cada red, por separado, y elige la hora más alta que respete las 4 horas. Cuando haya estadísticas propias suficientes, mandan ellas.
-- Se programa con Metricool (conector), marca con YouTube y TikTok de Historias con Café, hora de Madrid.
+- YouTube se programa con la subida propia (ver "Subida propia a YouTube"); TikTok, con Metricool (conector), marca con YouTube y TikTok de Historias con Café, hora de Madrid.
 - El vídeo se pasa con `https://raw.githubusercontent.com/rafadaerazo/automatizacion-youtube/main/shorts/NNN-nombre/NNN-nombre.mp4`.
 - YouTube: `type: short`, `privacy: public`, `madeForKids: false`, categoría `EDUCATION`. TikTok: `isAigc: true` y `title` obligatorio (vale el de YouTube).
 - Textos (petición del usuario, 22-12-2026: descripciones trabajadas y con hashtags). Escríbelos para cada vídeo, nunca copiados del anterior:
@@ -69,11 +69,13 @@ No puedes oír el audio: dilo siempre. Comprueba la voz con un transcriptor (p. 
 - Carpeta `largos/NNN-nombre`, reutilizando `lib/` y `scripts/voz.py`. Renderiza por partes en segundo plano y únelas. Antes del render completo, prueba 20 segundos.
 - GitHub no admite archivos de 100 MB o más: mantén el MP4 por debajo de 95 MB sin que se note en la imagen.
 - YouTube: `type: video`, `privacy: public`, `madeForKids: false`, `EDUCATION`. Descripción con capítulos (el primero en 0:00), fuentes y hashtags. Miniatura horizontal 1280x720, menos de 2 MB; manda también el prompt para Flow.
-- Cuenta en el límite de Metricool (20 al mes). Si no cabe todo, tienen prioridad el largo y los shorts de YouTube; se queda fuera TikTok. Avisa siempre al usuario.
+- Se sube con la subida propia, así que no gasta publicaciones de Metricool.
 
 ## Subida propia a YouTube, sin Metricool (petición del usuario, 23-12-2026)
 - `scripts/youtube.py`, que ejecuta GitHub Actions al subir un archivo a `cola/`. Usa tres secretos de GitHub que pone el usuario: `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`. Nunca se piden por el chat ni se guardan en el repo.
-- Hasta que el usuario confirme que los ha puesto y una subida haya salido bien, YouTube sigue por Metricool. Nunca por las dos vías a la vez: se duplicaría.
+- Claves puestas y comprobadas con el canal real el 23-12-2026: desde el 24-12, YouTube va por aquí. Si una subida falla, usa Metricool para ese vídeo. Nunca por las dos vías a la vez: se duplicaría.
+- Primera subida real pendiente: al hacerla, comprueba el `id`, y tras la hora prevista, que se haya publicado (la página del vídeo o las estadísticas de Metricool).
+- El script se niega a subir si las claves no son del canal. Para probarlas sin publicar: `cola/000-prueba.json` con `{"comprobar": true}`; bórralo después.
 - Programar: crea `cola/NNN-nombre.json` (formato al principio del script), commit y push. A los pocos minutos, `git pull`: si tiene `id`, está subido en privado con su hora; si tiene `error`, corrígelo o usa Metricool.
 - "Páralo": añade `"parar": true` al mismo archivo, push y comprueba que aparece `parado`.
 - Prueba tras cambiar el script: `python3 scripts/test_youtube.py`.
