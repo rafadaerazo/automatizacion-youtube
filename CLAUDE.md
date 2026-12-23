@@ -80,3 +80,6 @@ No puedes oír el audio: dilo siempre. Comprueba la voz con un transcriptor (p. 
 - "Páralo": añade `"parar": true` al mismo archivo, push y comprueba que aparece `parado`.
 - Prueba tras cambiar el script: `python3 scripts/test_youtube.py`.
 - TikTok no deja publicar en público a apps de uso privado: sigue con Metricool, que así dedica sus 20 publicaciones al mes solo a TikTok.
+- Reparto en TikTok (el usuario confirmó Metricool para TikTok el 23-12-2026; le preocupa que se agote): el límite se renueva cada mes natural. Antes de programar, cuenta las publicaciones del mes. En diciembre caben todas. Desde enero, como mucho 5 por semana y 20 al mes, en los días con más actividad según Metricool. Nunca gastar las 20 a principios de mes.
+- Los días sin TikTok: YouTube sale igual, y al usuario se le manda el vídeo con el texto de TikTok listo para copiar, por si quiere subirlo a mano. Sin insistir.
+- Si Metricool cambia o quita su plan gratuito, avisa enseguida; el plan B son los borradores de TikTok con una app propia (llegan sin texto y publica el usuario). No contratar nada.
