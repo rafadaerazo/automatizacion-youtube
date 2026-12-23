@@ -5,7 +5,8 @@
  "bpm": 104,
  "lineas": [
   {
-   "texto": "El ejército polaco alistó a un oso."
+   "texto": "El ejército polaco alistó a un oso.",
+   "pausa": 0.35
   },
   {
    "texto": "¿Pero quién ha metido un oso en el camión?",

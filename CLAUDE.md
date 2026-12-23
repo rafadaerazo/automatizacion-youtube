@@ -27,6 +27,11 @@ El repositorio es PÚBLICO: nunca guardes claves, correos ni datos personales.
 - Voz de narrador grave y seca, frases muy cortas (unas 155 palabras por minuto) y personajes que interrumpen con otra voz (`locutor`, `tono` y `velocidad` por línea en `guion.json`). Los diálogos inventados son chistes evidentes, nunca datos. Sin palabrotas.
 - Rótulo de color arriba y subtítulo con la palabra activa resaltada. Que el rótulo no tape caras.
 - Narrador: `super:8`, `velocidad` 1.12, `tono` 1 (Supertonic 3): la voz libre más parecida a la referencia de 29 comparadas; la segunda, `super:9`. Bajar el tono la aleja. Dice bien "Wojtek" sin cambiar la grafía. El usuario descartó `piper:davefx` como narrador.
+- El usuario eligió esta voz (la "D") el 23-12-2026 y pide que suene menos a IA y más fluida. En cada guion:
+  - Escribe como se habla: "pues", "y claro", "total, que", preguntas al espectador. Léelo como si lo contaras en un bar; fuera frases de enciclopedia.
+  - Mezcla frases de 2-4 palabras con otras de 12-15. Las que van seguidas, juntas en la misma línea para que la entonación no se corte.
+  - `pausa` por línea (segundos): 0.03-0.08 si la idea sigue, 0.3-0.5 antes del chiste o del dato fuerte. `velocidad` por línea: 1.05 en lo serio, 1.2 en lo atropellado.
+  - Genera 2 versiones de las frases que salgan raras al transcribirlas y quédate con la mejor.
 - Otras voces para personajes: `piper:davefx` (CC0), `piper:sharvard` (CC BY 3.0: añadir "Voz: Sharvard corpus, CC BY 3.0" en la descripción si se usa). Nunca clonar la voz de otra persona.
 - Objetos y personajes nuevos que sirvan para otros vídeos, a `lib/m3d.tsx`. Bigotes con puntas, nunca cuadrados. Renderizar 35 s tarda unos 7 minutos: lánzalo en segundo plano.
 

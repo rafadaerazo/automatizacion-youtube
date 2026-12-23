@@ -22,7 +22,7 @@ def decir(texto, loc, vel, tono):
             _p['super'] = s.OfflineTts(s.OfflineTtsConfig(model=s.OfflineTtsModelConfig(num_threads=4, supertonic=s.OfflineTtsSupertonicModelConfig(
                 duration_predictor=c + 'duration_predictor' + f, text_encoder=c + 'text_encoder' + f, vector_estimator=c + 'vector_estimator' + f, vocoder=c + 'vocoder' + f,
                 tts_json=c + 'tts.json', unicode_indexer=c + 'unicode_indexer.bin', voice_style=c + 'voice.bin'))))
-        q = s.GenerationConfig(); q.sid = int(loc[6:]); q.speed = vel / tono; q.num_steps = 12; q.extra = {'lang': 'es'}
+        q = s.GenerationConfig(); q.sid = int(loc[6:]); q.speed = vel / tono; q.num_steps = 24; q.extra = {'lang': 'es'}
         x = _p['super'].generate(texto, q); return a24(np.array(x.samples), x.sample_rate, tono)
     if not loc.startswith('piper:'):
         return kokoro().create(texto, voice=loc, speed=vel, lang='es', trim=False)[0]
@@ -36,7 +36,7 @@ for l in g['lineas']:
     a = decir(l.get('voz', l['texto']), l.get('locutor', g.get('locutor', 'em_alex')), l.get('velocidad', g.get('velocidad', 1.08)), l.get('tono', g.get('tono', 1)))
     v = np.where(np.abs(a) > .004)[0]
     a = a[max(0, v[0] - int(sr * .06)):v[-1] + int(sr * .1)]
-    a = np.concatenate([a, np.zeros(int(sr * .14), dtype=a.dtype)])
+    a = np.concatenate([a, np.zeros(int(sr * l.get('pausa', .14)), dtype=a.dtype)])
     T.append([t, t + len(a) / sr]); t += len(a) / sr; out.append(a)
 sf.write(d / 'public/voz.wav', np.concatenate(out), sr)
 (d / 'src/tiempos.json').write_text(json.dumps(T))
