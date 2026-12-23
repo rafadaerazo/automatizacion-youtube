@@ -5,7 +5,7 @@ cd "$(dirname "$0")/.."
 mkdir -p .cache/kokoro .cache/piper .cache/super
 U=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
 npm install --no-audit --no-fund &
-( [ -d .cache/venv ] || python3 -m venv .cache/venv; .cache/venv/bin/pip -q install kokoro-onnx soundfile numpy piper-tts sherpa-onnx ) &
+( [ -d .cache/venv ] || python3 -m venv .cache/venv; .cache/venv/bin/pip -q install kokoro-onnx soundfile numpy piper-tts sherpa-onnx "earshot @ git+https://github.com/Leonxlnx/earshot@613c86743cc912c1dbbbf7a8c54ac472184b5b05" ) &
 for f in kokoro-v1.0.onnx voices-v1.0.bin; do
   [ -s ".cache/kokoro/$f" ] || { curl -fsSL -o ".cache/kokoro/$f.part" "$U/$f" && mv ".cache/kokoro/$f.part" ".cache/kokoro/$f"; } &
 done

@@ -42,6 +42,12 @@ Primero cumplir los requisitos de monetización; después, consolidar el canal. 
 - Otras voces para personajes: `piper:davefx` (CC0), `piper:sharvard` (CC BY 3.0: añadir "Voz: Sharvard corpus, CC BY 3.0" en la descripción si se usa). Nunca clonar la voz de otra persona.
 - Objetos y personajes nuevos que sirvan para otros vídeos, a `lib/m3d.tsx`. Bigotes con puntas, nunca cuadrados. Renderizar 35 s tarda unos 7 minutos: lánzalo en segundo plano.
 
+## Efectos de sonido (earshot, revisado el 23-12-2026)
+- En `guion.json`, por frase: `"efectos": [["a church bell", 0.4, 0.5]]` = petición en inglés (o id, como `step/pebbles`), segundos desde el inicio de la frase, volumen. `scripts/voz.py` los crea y los mezcla en `fondo.wav`. Son libres para uso comercial y sin atribución.
+- Volumen 0.2-0.6; con 1 satura. Pocos: 1 por escena como mucho, solo donde se ve la acción, y nunca tapando una palabra importante.
+- Lee lo que imprime: si dice `makes no X` o `not understood`, ha puesto otra cosa; pide otro sonido o quítalo. Catálogo: `.cache/venv/bin/earshot sounds --search PALABRA`.
+- La versión está fijada en `scripts/preparar.sh`; antes de cambiarla, revisa el código.
+
 ## Publicar
 - El usuario autorizó el 22-12-2026 publicar los shorts nuevos de este canal sin aprobar cada uno. Vale solo para estos shorts, en el YouTube y el TikTok de Historias con Café.
 - Deja al menos 4 horas entre enviarle el vídeo y la publicación, para que pueda pararlo. Si dice que no, pásalo a borrador (`draft: true`) enseguida.

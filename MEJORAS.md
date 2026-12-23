@@ -18,7 +18,7 @@ En cada vídeo nuevo, aplica al menos una mejora de esta lista y apunta el resul
 
 - 002 (primer short 3D): para revisar rápido, renderizar una secuencia con `--sequence --every-nth-frame=18 --scale=0.25` y montar una hoja. Dejar la cabeza de los personajes por debajo del rótulo (que ocupa y=245-370).
 - 002 dura 45 s, algo más de los 30-40 previstos: comparar retención con el 001 y acortar si cae.
-- Pendiente: manos con dedos, más objetos de fondo y efectos de sonido según la acción (sello, golpes).
+- Pendiente: manos con dedos y más objetos de fondo.
 
 - Retención en YouTube (23-12): el 001 (33 s) se vio de media 35 s, más del 100 %; el 002 (45 s), 20 s, un 44 %. El 002 tuvo más me gusta por visita, pero retuvo mucho peor. Cambiaron a la vez duración, estilo, voz y tema: no se sabe cuál pesa más. En el 003 se mantienen el 3D y la voz y se acorta a 25-32 s, para aislar la duración. Si con eso sigue baja, revisar ritmo y voz.
 

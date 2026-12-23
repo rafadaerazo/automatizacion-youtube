@@ -1,5 +1,5 @@
 """Genera voz.wav, fondo.wav y tiempos.json de un short. Uso: .cache/venv/bin/python scripts/voz.py shorts/NNN-nombre"""
-import json, pathlib, sys
+import json, pathlib, subprocess, sys, tempfile
 import numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
 raiz = pathlib.Path(__file__).resolve().parent.parent
@@ -63,6 +63,16 @@ for i, (a, _) in enumerate(T):
     if i: add(whoosh(), a - .15, .35)
     add(drum(.5, 52), a + (.35 if i else 0), .45)
 add(drum(.7, 42), T[0][1] - .95, .8)
+# Efectos por frase: "efectos": [["a church bell", 0.4, 0.8]] = petición en inglés o id de earshot, segundos desde el inicio de la frase, volumen
+with tempfile.TemporaryDirectory() as tmp:
+    for l, (a, _) in zip(g['lineas'], T):
+        for j, (que, en, gan) in enumerate(l.get('efectos', [])):
+            f = f'{tmp}/{a:.2f}-{j}.wav'; ident = '/' in que and ' ' not in que
+            x = subprocess.run([sys.executable, '-m', 'earshot', 'make', *(['--sound'] if ident else []), que, '-o', f], capture_output=True, text=True)
+            if x.returncode: sys.exit(f'Efecto "{que}": {x.stderr or x.stdout}')
+            print(f'{a + en:.1f} s', x.stdout.replace(f, que).strip(), sep=' | ')
+            s, fs = sf.read(f, always_2d=True); s = s.mean(1)
+            add(np.interp(np.arange(int(len(s) * sr / fs)) * fs / sr, np.arange(len(s)), s), a + en, gan)
 o *= np.minimum(1, (D - t) / .8)
 sf.write(d / 'public/fondo.wav', np.clip(o, -1, 1), sr)
 print(f'{len(T)} frases, {D:.1f} s')
