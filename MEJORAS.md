@@ -28,6 +28,8 @@ En cada vídeo nuevo, aplica al menos una mejora de esta lista y apunta el resul
 
 - Estilos que mejor retuvieron (fotogramas públicos, 23-12): Pasteles, ilustración antigua realista (Flow + ElevenLabs, de pago por créditos: no repetir); 38 minutos (95 %) y 001 emús (106 %), collage de papeles, mapas y recortes, que se puede hacer gratis. Alternativa si el 003 en 3D baja del 60 %: proponer al usuario un collage animado con el humor y la voz actuales, comparando los dos.
 
+- Ganchos (hipótesis, sin demostrar): 001 y 002 empezaban los dos por el final. El 001 ("declaró la guerra a unos pájaros. Y perdió") deja abierto cómo pudo perder; el 002 ("alistó a un oso") ya cuenta toda la gracia. Puede explicar parte de la caída del 002.
+
 ## Ritmo y espacio
 - Un short al día desde el 23-12-2026 (petición del usuario). Resumen semanal los domingos.
 - Cada short ocupa unos 17 MB en el repo. Antes de llegar a 1 GB (unos dos meses), proponer otra forma de guardar los MP4.

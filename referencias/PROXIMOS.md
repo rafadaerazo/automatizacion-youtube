@@ -11,6 +11,14 @@ Sigue este orden salvo que un dato no se confirme. Si el usuario manda una image
 | 28-12 | El gran bulo de la Luna (The Sun, 1835), por el Día de los Inocentes | ¡HOMBRES EN LA LUNA! / ¡Y LO CREYERON! | Seis artículos desde el 25-8-1835. No afirmar cuándo lo confesaron: las fuentes discrepan |
 | 29-12 | El robot ajedrecista de 1770 (El Turco, de Kempelen) | ¡ROBOT DE 1770! / ¡TENÍA TRUCO! | Maestro escondido dentro. Lo de Napoleón: las fuentes discrepan en fecha y lugar |
 
+Ganchos propuestos (borradores: contrasta los datos antes de usarlos):
+- 24-12, pregunta: "¿Por qué cientos de personas no podían parar de bailar?" (o "decenas", según lo que digan las fuentes)
+- 25-12, rompe lo que creen: "Primera Guerra Mundial. Los enemigos salen de las trincheras... y se hacen regalos."
+- 26-12, final primero: "Este hombre vendió la torre Eiffel. Y no era suya."
+- 27-12, rompe lo que creen: "El caballo más listo de Alemania no sabía sumar. Y aun así acertaba."
+- 28-12, número: "En 1835, un periódico publicó seis artículos sobre la vida en la Luna. Y coló."
+- 29-12, pregunta: "¿Cómo podía haber un robot que jugaba al ajedrez... en 1770?"
+
 ## Miniaturas del usuario
 Las que mande se guardan en `referencias/miniaturas/AAAA-MM-DD.jpg` y ese día se copian como miniatura del short.
 Entra un día por semana: cada domingo recibe los temas y prompts de miércoles a martes.

@@ -28,6 +28,18 @@ Primero cumplir los requisitos de monetización; después, consolidar el canal. 
 11. Añade la fila en `ESTADO.md`, haz commit y push a `main`.
 12. Prográmalo (ver Publicar) y envía el MP4 y la miniatura al usuario con título, texto de TikTok, fuentes, dudas sobre los datos y la hora a la que saldrá.
 
+## Ganchos (consejos que pasó el usuario, 23-12-2026)
+Escribe 3 comienzos de tipos distintos y quédate con el más fuerte. Tipos:
+1. Final primero: el resultado más impactante, y luego cómo se llegó ahí.
+2. Pregunta que pica: "¿por qué...?" con un dato raro que casi nadie sepa contestar.
+3. Lo que nadie cuenta: solo si de verdad es poco conocido. Es el más gastado: úsalo poco.
+4. Número concreto: cifra exacta y contrastada, nunca inventada ni redondeada para impresionar.
+5. Rompe lo que creen: contradice una creencia común que sea falsa de verdad.
+- El gancho deja SIEMPRE una pregunta sin contestar, y se contesta al final. Si la primera frase ya cuenta toda la gracia, no queda motivo para seguir.
+- Se entiende en 2 segundos, sin saludo ni presentación, y la primera imagen muestra lo mismo que dice la voz.
+- Lo que promete, el vídeo lo cumple. No repitas tipo dos días seguidos.
+- Apunta el tipo en `ESTADO.md` ("gancho: número") para comparar cuál retiene más cuando haya al menos 3 vídeos de cada uno.
+
 ## Estilo 3D (petición del usuario)
 - Referencia: un TikTok de muñecos 3D cabezones con humor. Se copia el tipo de animación y el ritmo, NO sus personajes, historias, textos ni voz: los nuestros son propios.
 - Un plano nuevo cada 1-3 segundos: general, primer plano, detalle. Gestos exagerados, miradas entre personajes y movimiento siempre.
