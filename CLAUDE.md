@@ -39,7 +39,7 @@ El repositorio es PÚBLICO: nunca guardes claves, correos ni datos personales.
 - El usuario autorizó el 22-12-2026 publicar los shorts nuevos de este canal sin aprobar cada uno. Vale solo para estos shorts, en el YouTube y el TikTok de Historias con Café.
 - Deja al menos 4 horas entre enviarle el vídeo y la publicación, para que pueda pararlo. Si dice que no, pásalo a borrador (`draft: true`) enseguida.
 - Si queda una duda seria (dato sin confirmar, voz mal transcrita, dibujo confuso, tema delicado), NO lo programes: pregunta.
-- Hora: YouTube y TikTok SIEMPRE a la misma hora (petición del usuario, 23-12-2026). Consulta en Metricool los valores por hora de cada red, divide cada uno entre el máximo de su red ese día, súmalos y elige la hora con más suma que respete las 4 horas. Cuando haya estadísticas propias suficientes, mandan ellas.
+- Hora: cada red a su mejor hora, aunque no coincidan (decisión del usuario, 23-12-2026). Consulta en Metricool los valores de ese día para cada red, por separado, y elige la hora más alta que respete las 4 horas. Cuando haya estadísticas propias suficientes, mandan ellas.
 - Se programa con Metricool (conector), marca con YouTube y TikTok de Historias con Café, hora de Madrid.
 - El vídeo se pasa con `https://raw.githubusercontent.com/rafadaerazo/automatizacion-youtube/main/shorts/NNN-nombre/NNN-nombre.mp4`.
 - YouTube: `type: short`, `privacy: public`, `madeForKids: false`, categoría `EDUCATION`. TikTok: `isAigc: true` y `title` obligatorio (vale el de YouTube).
