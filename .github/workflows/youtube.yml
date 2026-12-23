@@ -1,0 +1,31 @@
+name: Subir a YouTube
+on:
+  push:
+    branches: [main]
+    paths: ['cola/*.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: youtube
+jobs:
+  subir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - run: python3 scripts/youtube.py
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      # Si el id no se guardara, la siguiente ejecución subiría el vídeo otra vez.
+      - if: always()
+        run: |
+          git config user.name github-actions
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add cola
+          git diff --cached --quiet && exit 0
+          git commit -m "Guarda el resultado de la subida a YouTube"
+          for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep 5; done
+          exit 1

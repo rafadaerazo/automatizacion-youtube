@@ -1,0 +1,79 @@
+"""Sube a YouTube los vídeos de cola/*.json y guarda su id en el mismo archivo.
+
+{"video": "shorts/.../x.mp4", "miniatura": "shorts/.../x.jpg", "fecha": "2026-12-24T16:00:00+01:00",
+ "titulo": "...", "texto": "...", "etiquetas": ["..."]}
+Con "parar": true, un vídeo ya subido pasa a privado y no se publica.
+"""
+import datetime as d, glob, json, os, sys, urllib.error, urllib.parse, urllib.request
+
+API = os.environ.get("YT_API", "https://www.googleapis.com")
+AUTH = os.environ.get("YT_AUTH", "https://oauth2.googleapis.com/token")
+
+
+def pide(url, datos=None, metodo="POST", **cab):
+    r = urllib.request.Request(url, datos, {k.replace("_", "-"): v for k, v in cab.items()}, method=metodo)
+    try:
+        with urllib.request.urlopen(r, timeout=600) as x:
+            return x.headers, json.loads(x.read() or b"{}")
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"HTTP {e.code}: {e.read().decode(errors='replace')[:500]}") from None
+
+
+def token():
+    faltan = [k for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN") if not os.environ.get(k)]
+    if faltan:
+        sys.exit("Faltan secretos en GitHub: " + ", ".join(faltan))
+    c = {"client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
+         "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}
+    return "Bearer " + pide(AUTH, urllib.parse.urlencode(c).encode())[1]["access_token"]
+
+
+def estado(**mas):
+    return {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "embeddable": True, **mas}
+
+
+def subir(q, auth):
+    fecha = d.datetime.fromisoformat(q["fecha"])
+    if fecha <= d.datetime.now(d.timezone.utc):
+        raise RuntimeError("la fecha ya ha pasado")
+    meta = {"snippet": {"title": q["titulo"], "description": q["texto"], "tags": q.get("etiquetas", []),
+                        "categoryId": "27", "defaultLanguage": "es", "defaultAudioLanguage": "es"},
+            "status": estado(publishAt=fecha.astimezone(d.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))}
+    video = open(q["video"], "rb").read()
+    cab, _ = pide(f"{API}/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status", json.dumps(meta).encode(),
+                  Authorization=auth, Content_Type="application/json; charset=UTF-8",
+                  X_Upload_Content_Type="video/mp4", X_Upload_Content_Length=str(len(video)))
+    return pide(cab["Location"], video, "PUT", Authorization=auth, Content_Type="video/mp4")[1]["id"]
+
+
+def main():
+    auth, fallos = None, 0
+    for ruta in sorted(glob.glob("cola/*.json")):
+        q = json.load(open(ruta, encoding="utf-8"))
+
+        def guarda(**mas):
+            q.update(mas)
+            json.dump(q, open(ruta, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        try:
+            if q.get("parar"):
+                if q.get("id") and not q.get("parado"):
+                    auth = auth or token()
+                    pide(f"{API}/youtube/v3/videos?part=status", json.dumps({"id": q["id"], "status": estado()}).encode(),
+                         "PUT", Authorization=auth, Content_Type="application/json")
+                    guarda(parado=True)
+            elif not q.get("id"):
+                auth = auth or token()
+                guarda(id=subir(q, auth))
+                if q.get("miniatura"):
+                    pide(f"{API}/upload/youtube/v3/thumbnails/set?videoId={q['id']}", open(q["miniatura"], "rb").read(),
+                         Authorization=auth, Content_Type="image/jpeg")
+            print(ruta, "bien")
+        except (RuntimeError, OSError, KeyError, ValueError) as e:
+            fallos += 1
+            guarda(error=str(e))
+            print(ruta, "ERROR", e)
+    sys.exit(bool(fallos))
+
+
+if __name__ == "__main__":
+    main()

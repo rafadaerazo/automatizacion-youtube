@@ -1,0 +1,44 @@
+"""Prueba scripts/youtube.py contra un servidor simulado: subir, no repetir, parar y error."""
+import http.server, json, os, subprocess, sys, tempfile, threading
+
+visto = []
+
+
+class S(http.server.BaseHTTPRequestHandler):
+    def do_POST(self):
+        cuerpo = self.rfile.read(int(self.headers["Content-Length"]))
+        visto.append((self.command, self.path.split("?")[0], cuerpo))
+        self.send_response(200)
+        if self.path.startswith("/upload/youtube/v3/videos"):
+            self.send_header("Location", f"http://127.0.0.1:{self.server.server_port}/sesion")
+        self.end_headers()
+        self.wfile.write(json.dumps({"access_token": "t", "id": "ID1"}).encode())
+    do_PUT = do_POST
+
+    def log_message(self, *a):
+        pass
+
+
+s = http.server.ThreadingHTTPServer(("127.0.0.1", 0), S)
+threading.Thread(target=s.serve_forever, daemon=True).start()
+u = f"http://127.0.0.1:{s.server_port}"
+env = {**os.environ, "YT_API": u, "YT_AUTH": u + "/token", "YT_CLIENT_ID": "a", "YT_CLIENT_SECRET": "b", "YT_REFRESH_TOKEN": "c", "no_proxy": "127.0.0.1"}
+guion = os.path.abspath("scripts/youtube.py")
+with tempfile.TemporaryDirectory() as t:
+    os.mkdir(t + "/cola")
+    open(t + "/v.mp4", "wb").write(b"video"); open(t + "/m.jpg", "wb").write(b"foto")
+    q = {"video": "v.mp4", "miniatura": "m.jpg", "fecha": "2099-01-01T16:00:00+01:00", "titulo": "Ñ 🐻", "texto": "x"}
+    f = t + "/cola/1.json"
+    pon = lambda x: json.dump(x, open(f, "w"))
+    lee = lambda: json.load(open(f))
+    corre = lambda **e: subprocess.run([sys.executable, guion], cwd=t, env={**env, **e}, capture_output=True, text=True)
+    pon(q); r = corre(); assert r.returncode == 0, r
+    meta = json.loads(visto[1][2])
+    assert meta["status"]["publishAt"] == "2099-01-01T15:00:00Z" and meta["status"]["privacyStatus"] == "private"
+    assert meta["snippet"]["title"] == "Ñ 🐻" and visto[2][2] == b"video" and visto[3][2] == b"foto" and lee()["id"] == "ID1"
+    n = len(visto); assert corre().returncode == 0 and len(visto) == n, "no debe subirlo dos veces"
+    pon({**lee(), "parar": True}); assert corre().returncode == 0
+    assert "publishAt" not in json.loads(visto[-1][2])["status"] and lee()["parado"]
+    pon({**q, "fecha": "2020-01-01T00:00:00+01:00"}); r = corre(); assert r.returncode == 1 and "id" not in lee() and "pasado" in lee()["error"]
+    pon(q); r = corre(YT_REFRESH_TOKEN=""); assert r.returncode == 1 and "YT_REFRESH_TOKEN" in r.stderr
+print("bien")

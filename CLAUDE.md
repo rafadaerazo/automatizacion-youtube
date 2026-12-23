@@ -70,3 +70,11 @@ No puedes oír el audio: dilo siempre. Comprueba la voz con un transcriptor (p. 
 - GitHub no admite archivos de 100 MB o más: mantén el MP4 por debajo de 95 MB sin que se note en la imagen.
 - YouTube: `type: video`, `privacy: public`, `madeForKids: false`, `EDUCATION`. Descripción con capítulos (el primero en 0:00), fuentes y hashtags. Miniatura horizontal 1280x720, menos de 2 MB; manda también el prompt para Flow.
 - Cuenta en el límite de Metricool (20 al mes). Si no cabe todo, tienen prioridad el largo y los shorts de YouTube; se queda fuera TikTok. Avisa siempre al usuario.
+
+## Subida propia a YouTube, sin Metricool (petición del usuario, 23-12-2026)
+- `scripts/youtube.py`, que ejecuta GitHub Actions al subir un archivo a `cola/`. Usa tres secretos de GitHub que pone el usuario: `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`. Nunca se piden por el chat ni se guardan en el repo.
+- Hasta que el usuario confirme que los ha puesto y una subida haya salido bien, YouTube sigue por Metricool. Nunca por las dos vías a la vez: se duplicaría.
+- Programar: crea `cola/NNN-nombre.json` (formato al principio del script), commit y push. A los pocos minutos, `git pull`: si tiene `id`, está subido en privado con su hora; si tiene `error`, corrígelo o usa Metricool.
+- "Páralo": añade `"parar": true` al mismo archivo, push y comprueba que aparece `parado`.
+- Prueba tras cambiar el script: `python3 scripts/test_youtube.py`.
+- TikTok no deja publicar en público a apps de uso privado: sigue con Metricool, que así dedica sus 20 publicaciones al mes solo a TikTok.
