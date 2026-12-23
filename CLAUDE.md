@@ -90,3 +90,8 @@ No puedes oír el audio: dilo siempre. Comprueba la voz con un transcriptor (p. 
 - Los reels por esta vía duran de 3 a 90 segundos. El vídeo largo, solo en YouTube.
 - Texto propio, distinto al de YouTube y TikTok: 1-3 frases con gancho y pregunta, 3-5 hashtags. Hora: 18:00 salvo que haya datos propios.
 - "Páralo": `"parar": true` en su archivo; borra el reel programado. Sin miniatura propia por ahora: se ve el primer fotograma o el que elija Facebook.
+
+## Estadísticas propias (23-12-2026)
+- `datos/youtube.json` se actualiza solo cada mañana (`scripts/datos.py`): visitas, me gusta, comentarios y suscriptores. Léelo tras el `git pull` antes de cada guion y en el resumen semanal. Para actualizarlo al momento: cambia el contenido de `datos/leer`, commit y push.
+- Si tiene `aviso`, faltan la duración media y la retención: hay que activar YouTube Analytics API y el permiso `yt-analytics.readonly` (lo hace el usuario). Con `retencion`, cada par es [parte del vídeo, espectadores que quedan].
+- El canal tenía vídeos desde septiembre de 2026: compara los nuevos con ellos y no repitas sus temas.

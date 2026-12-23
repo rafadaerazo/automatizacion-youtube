@@ -5,7 +5,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import datos
 
 datos.token = lambda: ("t", "")
-V = lambda i, p: {"id": i, "snippet": {"title": i, "publishedAt": "x"}, "contentDetails": {"duration": "PT30S"}, "statistics": {"viewCount": "5"}, "status": {"privacyStatus": p}}
+V = lambda i, p: {"id": i, "snippet": {"title": i, "publishedAt": "2026-10-01"}, "contentDetails": {"duration": "PT30S"}, "statistics": {"viewCount": "5"}, "status": {"privacyStatus": p}}
 permiso = True
 
 
