@@ -86,7 +86,7 @@ No puedes oír el audio: dilo siempre. Comprueba la voz con un transcriptor (p. 
 
 ## Facebook (petición del usuario, 23-12-2026)
 - Cada short, también como reel en la Página de Facebook del canal, automático y sin Metricool: `scripts/facebook.py`, mismo sistema que YouTube, con `cola-fb/NNN-nombre.json` y el secreto `FB_PAGE_TOKEN`, que pone el usuario.
-- PENDIENTE de activar: hasta que el usuario ponga la clave y una prueba salga bien, no crees archivos en `cola-fb/`; el usuario los sube a mano.
+- NO ACTIVO (23-12-2026): el canal de Facebook es un perfil, no una Página, y Facebook no deja publicar en perfiles por API. El usuario no quiere crear una Página. No crees archivos en `cola-fb/`: envíale el texto de Facebook junto a cada short para que lo suba él.
 - Los reels por esta vía duran de 3 a 90 segundos. El vídeo largo, solo en YouTube.
 - Texto propio, distinto al de YouTube y TikTok: 1-3 frases con gancho y pregunta, 3-5 hashtags. Hora: 18:00 salvo que haya datos propios.
 - "Páralo": `"parar": true` en su archivo; borra el reel programado. Sin miniatura propia por ahora: se ve el primer fotograma o el que elija Facebook.
