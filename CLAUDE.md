@@ -3,6 +3,13 @@
 Canal de historia y datos curiosos, en español. Vídeos animados, sin cara, con voz generada.
 El repositorio es PÚBLICO: nunca guardes claves, correos ni datos personales.
 
+## Objetivo (usuario, 23-12-2026)
+Primero cumplir los requisitos de monetización; después, consolidar el canal. Comprobado el 23-12-2026, revisar si cambia:
+- YouTube, primer nivel (sin anuncios): 500 suscriptores, 3 vídeos en 90 días y 3 M de visitas de Shorts en 90 días o 3.000 horas en 365 días.
+- YouTube, anuncios, solicitudes desde el 1-2-2027: 1.000 suscriptores y 20 M de visitas de Shorts en 90 días u 8.000 horas en 365 días (hasta entonces, 10 M o 4.000 horas). Las visitas de Shorts en su feed no suman horas.
+- YouTube rechaza contenido en serie o de plantilla: cada vídeo necesita guion, enfoque y escenas propios.
+- TikTok Creator Rewards: 10.000 seguidores, 100.000 visitas en 30 días, vídeos de 1 minuto o más. Según varios blogs, España no está incluida; sin confirmar en la web oficial. No alargar vídeos solo por esto.
+
 ## Pasos
 1. Lee `ESTADO.md` y no repitas tema. Lee también `MEJORAS.md` y aplica lo aprendido.
 2. Usa el siguiente tema de `referencias/PROXIMOS.md`; si no hay, elige un hecho real, sorprendente y dibujable con siluetas, mapas, objetos o animales. Varía época y país. Evita tragedias recientes, política actual y caras de personas reales. Si Metricool tiene estadísticas, prioriza lo que mejor funciona.
