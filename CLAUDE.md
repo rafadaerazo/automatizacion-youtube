@@ -8,9 +8,9 @@ El repositorio es PÚBLICO: nunca guardes claves, correos ni datos personales.
 2. Usa el siguiente tema de `referencias/PROXIMOS.md`; si no hay, elige un hecho real, sorprendente y dibujable con siluetas, mapas, objetos o animales. Varía época y país. Evita tragedias recientes, política actual y caras de personas reales. Si Metricool tiene estadísticas, prioriza lo que mejor funciona.
 3. Contrasta cada dato con búsqueda web en al menos dos fuentes fiables. Lo que no se confirme, fuera. Si es una versión popular exagerada, dilo.
 4. `scripts/preparar.sh`.
-5. Copia la carpeta del último short a `shorts/NNN-nombre` y borra su MP4 y `PROMPTS_FLOW.md`. Escribe `guion.json`: 8-10 frases, 30-40 segundos, gancho en la primera, una sola idea, cierre con gracia. En `voz`, los números en letras.
+5. Estilo desde el 23-12-2026: muñecos 3D de pocas caras (`lib/m3d.tsx`; ejemplo en `shorts/000-prueba`), ver "Estilo 3D". Copia la carpeta del último short 3D (o `000-prueba`) a `shorts/NNN-nombre` y borra su MP4 y `PROMPTS_FLOW.md`. Escribe `guion.json`: 8-10 frases, 30-40 segundos, gancho en la primera, una sola idea, cierre con gracia. En `voz`, los números en letras.
 6. `.cache/venv/bin/python scripts/voz.py shorts/NNN-nombre`
-7. Reescribe las escenas de `src/index.tsx` (una por frase). Reutiliza Desk, Card, Stamp, Big, Hazard, Count y Subs, pero dibuja figuras nuevas y cambia colores y composición: dos shorts seguidos no deben parecer el mismo. En `Subs`, `hab` calcula cuánto dura cada número hablado: adáptalo a los números del guion.
+7. Reescribe las escenas de `src/index.tsx` (una por frase). Reutiliza las piezas de `lib/m3d.tsx`, Subs y Rotulo, pero dibuja figuras nuevas y cambia colores y composición: dos shorts seguidos no deben parecer el mismo. En `Subs`, `hab` calcula cuánto dura cada número hablado: adáptalo a los números del guion.
 8. Revisa fotogramas de todas las escenas con `scripts/render.sh CARPETA FOTOGRAMA foto.png` y mira las imágenes. Corrige textos cortados o tapados y dibujos irreconocibles. Nada importante por debajo de y=1620.
 9. `scripts/render.sh shorts/NNN-nombre`
 10. Miniatura OBLIGATORIA: si existe `referencias/miniaturas/FECHA.jpg` para hoy, revísala y úsala (cópiala como `NNN-nombre.jpg`, menos de 2 MB). Si no, rediseña `Portada` en `src/index.tsx` y genera `scripts/render.sh shorts/NNN-nombre portada`. Mírala también reducida a 150 px de ancho.
@@ -20,6 +20,14 @@ El repositorio es PÚBLICO: nunca guardes claves, correos ni datos personales.
     - Texto y figura principal entre y=240 y y=1680, porque las cuadrículas recortan los bordes.
 11. Añade la fila en `ESTADO.md`, haz commit y push a `main`.
 12. Prográmalo (ver Publicar) y envía el MP4 y la miniatura al usuario con título, texto de TikTok, fuentes, dudas sobre los datos y la hora a la que saldrá.
+
+## Estilo 3D (petición del usuario)
+- Referencia: un TikTok de muñecos 3D cabezones con humor. Se copia el tipo de animación y el ritmo, NO sus personajes, historias, textos ni voz: los nuestros son propios.
+- Un plano nuevo cada 1-3 segundos: general, primer plano, detalle. Gestos exagerados, miradas entre personajes y movimiento siempre.
+- Voz de narrador grave y seca, frases muy cortas (unas 155 palabras por minuto) y personajes que interrumpen con otra voz (`locutor`, `tono` y `velocidad` por línea en `guion.json`). Los diálogos inventados son chistes evidentes, nunca datos. Sin palabrotas.
+- Rótulo de color arriba y subtítulo con la palabra activa resaltada. Que el rótulo no tape caras.
+- Voces: `piper:davefx` (CC0), `piper:sharvard` (CC BY 3.0: añadir "Voz: Sharvard corpus, CC BY 3.0" en la descripción si se usa). Nunca clonar la voz de otra persona.
+- Objetos y personajes nuevos que sirvan para otros vídeos, a `lib/m3d.tsx`. Bigotes con puntas, nunca cuadrados. Renderizar 35 s tarda unos 7 minutos: lánzalo en segundo plano.
 
 ## Publicar
 - El usuario autorizó el 22-12-2026 publicar los shorts nuevos de este canal sin aprobar cada uno. Vale solo para estos shorts, en el YouTube y el TikTok de Historias con Café.

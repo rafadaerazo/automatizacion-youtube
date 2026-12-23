@@ -5,10 +5,23 @@ from kokoro_onnx import Kokoro
 raiz = pathlib.Path(__file__).resolve().parent.parent
 d = pathlib.Path(sys.argv[1])
 g = json.loads((d / 'guion.json').read_text())
-k = Kokoro(str(raiz / '.cache/kokoro/kokoro-v1.0.onnx'), str(raiz / '.cache/kokoro/voices-v1.0.bin'))
-out, T, t = [], [], 0.0
+_k, _p = [], {}
+def kokoro():
+    if not _k: _k.append(Kokoro(str(raiz / '.cache/kokoro/kokoro-v1.0.onnx'), str(raiz / '.cache/kokoro/voices-v1.0.bin')))
+    return _k[0]
+def decir(texto, loc, vel, tono):
+    """loc: voz de Kokoro (em_alex) o 'piper:davefx'. tono < 1 = más grave. Siempre a 24000 Hz."""
+    if not loc.startswith('piper:'):
+        return kokoro().create(texto, voice=loc, speed=vel, lang='es', trim=False)[0]
+    from piper import PiperVoice, SynthesisConfig
+    n = loc[6:]
+    v = _p.setdefault(n, None) or _p.__setitem__(n, PiperVoice.load(str(raiz / f'.cache/piper/{n}.onnx'))) or _p[n]
+    c = [x for x in v.synthesize(texto, SynthesisConfig(speaker_id=0 if n == 'sharvard' else None, length_scale=tono / vel, noise_scale=.8, noise_w_scale=.9))]
+    a = np.concatenate([x.audio_float_array for x in c]); m = int(len(a) * 24000 / c[0].sample_rate / tono)
+    return np.interp(np.linspace(0, len(a) - 1, m), np.arange(len(a)), a).astype('float32') * .9
+sr, out, T, t = 24000, [], [], 0.0
 for l in g['lineas']:
-    a, sr = k.create(l.get('voz', l['texto']), voice=g.get('locutor', 'em_alex'), speed=g.get('velocidad', 1.08), lang='es', trim=False)
+    a = decir(l.get('voz', l['texto']), l.get('locutor', g.get('locutor', 'em_alex')), l.get('velocidad', g.get('velocidad', 1.08)), l.get('tono', g.get('tono', 1)))
     v = np.where(np.abs(a) > .004)[0]
     a = a[max(0, v[0] - int(sr * .06)):v[-1] + int(sr * .1)]
     a = np.concatenate([a, np.zeros(int(sr * .14), dtype=a.dtype)])

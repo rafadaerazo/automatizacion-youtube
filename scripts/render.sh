@@ -4,7 +4,7 @@
 #      scripts/render.sh shorts/NNN-nombre portada       -> miniatura NNN-nombre.jpg
 set -euo pipefail
 cd "$(dirname "$0")/.."
-D=${1%/}; N=$(basename "$D"); O=(--public-dir="$D/public" --log=error)
+D=${1%/}; N=$(basename "$D"); O=(--public-dir="$D/public" --log=error --gl=swangle)
 B=/opt/pw-browsers/headless_shell_as_downloaded/chrome-headless-shell
 [ -x "$B" ] && O+=(--browser-executable="$B")
 if [ "${2:-}" = portada ]; then npx remotion still "$D/src/index.tsx" Portada "$D/$N.jpg" --image-format=jpeg --jpeg-quality=88 "${O[@]}"; ls -l "$D/$N.jpg"; exit; fi
