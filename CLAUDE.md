@@ -46,6 +46,10 @@ Primero cumplir los requisitos de monetización; después, consolidar el canal. 
 - En `guion.json`, por frase: `"efectos": [["a church bell", 0.4, 0.5]]` = petición en inglés (o id, como `step/pebbles`), segundos desde el inicio de la frase, volumen. `scripts/voz.py` los crea y los mezcla en `fondo.wav`. Son libres para uso comercial y sin atribución.
 - Volumen 0.2-0.6; con 1 satura. Pocos: 1 por escena como mucho, solo donde se ve la acción, y nunca tapando una palabra importante.
 - Lee lo que imprime: si dice `makes no X` o `not understood`, ha puesto otra cosa; pide otro sonido o quítalo. Catálogo: `.cache/venv/bin/earshot sounds --search PALABRA`.
+- Comprueba cada efecto con `scripts/escucha.sh match sonido.wav "a church bell"`: `strong` vale; con `no match`, cámbialo. `weak` es dudoso (una campana correcta salió así).
+- Con el MP4 terminado, `scripts/escucha.sh timeline video.mp4`: volumen, silencios raros, golpes que no caen en su corte (`NO HIT`) y tramos donde no reconoce voz. Es una pista, no un oído: no juzga la pronunciación, la gracia ni si queda bonito. La voz se sigue comprobando con el transcriptor, y al usuario se le sigue diciendo que no has oído el audio.
+- La primera ejecución instala unos 7 GB y tarda unos minutos: lánzala en segundo plano al empezar.
+- Imágenes libres para collages y vídeos largos: `https://api.openverse.org/v1/images/?q=...&license=cc0,pdm`. Sin registro limita mucho las búsquedas (el 23-12 rechazó todas). Comprueba siempre la licencia en la página original. Si está bloqueado, sigue sin ella.
 - La versión está fijada en `scripts/preparar.sh`; antes de cambiarla, revisa el código.
 
 ## Publicar
