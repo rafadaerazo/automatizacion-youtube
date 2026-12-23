@@ -22,6 +22,10 @@ En cada vídeo nuevo, aplica al menos una mejora de esta lista y apunta el resul
 
 - Retención en YouTube (23-12): el 001 (33 s) se vio de media 35 s, más del 100 %; el 002 (45 s), 20 s, un 44 %. El 002 tuvo más me gusta por visita, pero retuvo mucho peor. Cambiaron a la vez duración, estilo, voz y tema: no se sabe cuál pesa más. En el 003 se mantienen el 3D y la voz y se acorta a 25-32 s, para aislar la duración. Si con eso sigue baja, revisar ritmo y voz.
 
+- Retención de los shorts anteriores (leída el 23-12), porcentaje medio visto: Pasteles (49 s) 129 %, 38 minutos (61 s) 95 %, orina en Roma (73 s) 76 %, mentira de la II Guerra (61 s) 75 %, primer asesinato (57 s) 55 %. Vídeos más largos que el 002 retuvieron mucho mejor, así que la duración sola NO explica su 44 %: sospechar también del arranque, el ritmo, la voz o el 3D. En todos, la mayor caída está en el primer 30 %.
+- Al salir la curva del 002 (1-3 días): localizar el segundo de la caída y mirar qué escena y frase hay ahí.
+- Largos: se ve de media el 33-39 % (unos 2 minutos). La caída fuerte llega antes del 30 %: poner la pregunta y lo mejor en los primeros 30 segundos, sin presentación.
+
 ## Ritmo y espacio
 - Un short al día desde el 23-12-2026 (petición del usuario). Resumen semanal los domingos.
 - Cada short ocupa unos 17 MB en el repo. Antes de llegar a 1 GB (unos dos meses), proponer otra forma de guardar los MP4.
