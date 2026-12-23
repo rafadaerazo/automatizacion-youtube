@@ -42,7 +42,7 @@ El repositorio es PÚBLICO: nunca guardes claves, correos ni datos personales.
 - Hora: consulta en Metricool la mejor hora de ese día para cada red, por separado, y elige la más alta que respete las 4 horas. Cuando haya estadísticas propias suficientes, mandan ellas.
 - Se programa con Metricool (conector), marca con YouTube y TikTok de Historias con Café, hora de Madrid.
 - El vídeo se pasa con `https://raw.githubusercontent.com/rafadaerazo/automatizacion-youtube/main/shorts/NNN-nombre/NNN-nombre.mp4`.
-- YouTube: `type: short`, `privacy: public`, `madeForKids: false`, categoría `EDUCATION`. TikTok: `isAigc: true`.
+- YouTube: `type: short`, `privacy: public`, `madeForKids: false`, categoría `EDUCATION`. TikTok: `isAigc: true` y `title` obligatorio (vale el de YouTube).
 - Textos (petición del usuario, 22-12-2026: descripciones trabajadas y con hashtags). Escríbelos para cada vídeo, nunca copiados del anterior:
   - Título de YouTube: menos de 60 caracteres, gancho y palabra clave al principio, sin destripar el final. Sin hashtags.
   - Descripción de YouTube: primera frase con gancho y las palabras que la gente buscaría (nombre, lugar, año); 2-3 frases con un dato que no salga en el vídeo, también contrastado; una pregunta fácil de contestar; "Fuentes:" con 2 enlaces; al final 3-5 hashtags.
