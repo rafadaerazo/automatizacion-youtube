@@ -9,16 +9,28 @@ _k, _p = [], {}
 def kokoro():
     if not _k: _k.append(Kokoro(str(raiz / '.cache/kokoro/kokoro-v1.0.onnx'), str(raiz / '.cache/kokoro/voices-v1.0.bin')))
     return _k[0]
+def a24(a, de, tono):
+    """Pasa a 24000 Hz; filtra antes si hay que bajar la frecuencia de muestreo."""
+    m = int(len(a) * 24000 / de / tono); F = np.fft.rfft(a); F[int(len(F) * min(1, m / len(a))):] = 0; a = np.fft.irfft(F, len(a))
+    return np.interp(np.linspace(0, len(a) - 1, m), np.arange(len(a)), a).astype('float32')
 def decir(texto, loc, vel, tono):
-    """loc: voz de Kokoro (em_alex) o 'piper:davefx'. tono < 1 = más grave. Siempre a 24000 Hz."""
+    """loc: voz de Kokoro (em_alex) 'super:8' (Supertonic, 0-9) o 'piper:davefx'. tono < 1 = más grave. Siempre a 24000 Hz."""
+    if loc.startswith('super:'):
+        import sherpa_onnx as s
+        if 'super' not in _p:
+            c, f = str(raiz / '.cache/super') + '/', '.int8.onnx'
+            _p['super'] = s.OfflineTts(s.OfflineTtsConfig(model=s.OfflineTtsModelConfig(num_threads=4, supertonic=s.OfflineTtsSupertonicModelConfig(
+                duration_predictor=c + 'duration_predictor' + f, text_encoder=c + 'text_encoder' + f, vector_estimator=c + 'vector_estimator' + f, vocoder=c + 'vocoder' + f,
+                tts_json=c + 'tts.json', unicode_indexer=c + 'unicode_indexer.bin', voice_style=c + 'voice.bin'))))
+        q = s.GenerationConfig(); q.sid = int(loc[6:]); q.speed = vel / tono; q.num_steps = 12; q.extra = {'lang': 'es'}
+        x = _p['super'].generate(texto, q); return a24(np.array(x.samples), x.sample_rate, tono)
     if not loc.startswith('piper:'):
         return kokoro().create(texto, voice=loc, speed=vel, lang='es', trim=False)[0]
     from piper import PiperVoice, SynthesisConfig
     n = loc[6:]
     v = _p.setdefault(n, None) or _p.__setitem__(n, PiperVoice.load(str(raiz / f'.cache/piper/{n}.onnx'))) or _p[n]
     c = [x for x in v.synthesize(texto, SynthesisConfig(speaker_id=0 if n == 'sharvard' else None, length_scale=tono / vel, noise_scale=.8, noise_w_scale=.9))]
-    a = np.concatenate([x.audio_float_array for x in c]); m = int(len(a) * 24000 / c[0].sample_rate / tono)
-    return np.interp(np.linspace(0, len(a) - 1, m), np.arange(len(a)), a).astype('float32') * .9
+    return a24(np.concatenate([x.audio_float_array for x in c]), c[0].sample_rate, tono) * .9
 sr, out, T, t = 24000, [], [], 0.0
 for l in g['lineas']:
     a = decir(l.get('voz', l['texto']), l.get('locutor', g.get('locutor', 'em_alex')), l.get('velocidad', g.get('velocidad', 1.08)), l.get('tono', g.get('tono', 1)))

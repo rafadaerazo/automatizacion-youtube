@@ -26,7 +26,8 @@ El repositorio es PÚBLICO: nunca guardes claves, correos ni datos personales.
 - Un plano nuevo cada 1-3 segundos: general, primer plano, detalle. Gestos exagerados, miradas entre personajes y movimiento siempre.
 - Voz de narrador grave y seca, frases muy cortas (unas 155 palabras por minuto) y personajes que interrumpen con otra voz (`locutor`, `tono` y `velocidad` por línea en `guion.json`). Los diálogos inventados son chistes evidentes, nunca datos. Sin palabrotas.
 - Rótulo de color arriba y subtítulo con la palabra activa resaltada. Que el rótulo no tape caras.
-- Voces: `piper:davefx` (CC0), `piper:sharvard` (CC BY 3.0: añadir "Voz: Sharvard corpus, CC BY 3.0" en la descripción si se usa). Nunca clonar la voz de otra persona.
+- Narrador: `super:8`, `velocidad` 1.12, `tono` 1 (Supertonic 3): la voz libre más parecida a la referencia de 29 comparadas; la segunda, `super:9`. Bajar el tono la aleja. Dice bien "Wojtek" sin cambiar la grafía. El usuario descartó `piper:davefx` como narrador.
+- Otras voces para personajes: `piper:davefx` (CC0), `piper:sharvard` (CC BY 3.0: añadir "Voz: Sharvard corpus, CC BY 3.0" en la descripción si se usa). Nunca clonar la voz de otra persona.
 - Objetos y personajes nuevos que sirvan para otros vídeos, a `lib/m3d.tsx`. Bigotes con puntas, nunca cuadrados. Renderizar 35 s tarda unos 7 minutos: lánzalo en segundo plano.
 
 ## Publicar
