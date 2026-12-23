@@ -12,8 +12,8 @@ CANAL = "@historiasconcafeyt"
 AUTH = os.environ.get("YT_AUTH", "https://oauth2.googleapis.com/token")
 
 
-def pide(url, datos=None, metodo="POST", **cab):
-    r = urllib.request.Request(url, datos, {k.replace("_", "-"): v for k, v in cab.items()}, method=metodo)
+def pide(url, datos=None, metodo="POST", literales={}, **cab):
+    r = urllib.request.Request(url, datos, {**{k.replace("_", "-"): v for k, v in cab.items()}, **literales}, method=metodo)
     try:
         with urllib.request.urlopen(r, timeout=600) as x:
             return x.headers, json.loads(x.read() or b"{}")
@@ -32,17 +32,22 @@ def token():
     # La cuenta puede tener varios canales: nunca publicar en otro.
     if [x["snippet"].get("customUrl", "").lower() for x in canales] != [CANAL]:
         raise RuntimeError(f"las claves no son del canal {CANAL}")
-    return auth
+    return auth, CANAL
 
 
 def estado(**mas):
     return {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "embeddable": True, **mas}
 
 
-def subir(q, auth):
+def cuando(q):
     fecha = d.datetime.fromisoformat(q["fecha"])
     if fecha <= d.datetime.now(d.timezone.utc):
         raise RuntimeError("la fecha ya ha pasado")
+    return fecha
+
+
+def subir(q, auth):
+    fecha = cuando(q)
     meta = {"snippet": {"title": q["titulo"], "description": q["texto"], "tags": q.get("etiquetas", []),
                         "categoryId": "27", "defaultLanguage": "es", "defaultAudioLanguage": "es"},
             "status": estado(publishAt=fecha.astimezone(d.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))}
@@ -53,9 +58,21 @@ def subir(q, auth):
     return pide(cab["Location"], video, "PUT", Authorization=auth, Content_Type="video/mp4")[1]["id"]
 
 
-def main():
+def parar(q, auth):
+    pide(f"{API}/youtube/v3/videos?part=status", json.dumps({"id": q["id"], "status": estado()}).encode(),
+         "PUT", Authorization=auth, Content_Type="application/json")
+
+
+def miniatura(q, auth):
+    if q.get("miniatura"):
+        pide(f"{API}/upload/youtube/v3/thumbnails/set?videoId={q['id']}", open(q["miniatura"], "rb").read(),
+             Authorization=auth, Content_Type="image/jpeg")
+
+
+def recorre(carpeta, entrar, subir, parar, despues=lambda q, auth: None):
+    """Procesa los pendientes de la carpeta. Guarda el id nada más subir, para no repetir la subida."""
     auth, fallos = None, 0
-    for ruta in sorted(glob.glob("cola/*.json")):
+    for ruta in sorted(glob.glob(carpeta + "/*.json")):
         q = json.load(open(ruta, encoding="utf-8"))
 
         def guarda(**mas):
@@ -64,20 +81,18 @@ def main():
             json.dump(q, open(ruta, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         try:
             if q.get("comprobar"):
-                auth = auth or token()
-                guarda(canal=CANAL)
+                if not q.get("canal"):
+                    auth = auth or entrar()
+                    guarda(canal=auth[1])
             elif q.get("parar"):
                 if q.get("id") and not q.get("parado"):
-                    auth = auth or token()
-                    pide(f"{API}/youtube/v3/videos?part=status", json.dumps({"id": q["id"], "status": estado()}).encode(),
-                         "PUT", Authorization=auth, Content_Type="application/json")
+                    auth = auth or entrar()
+                    parar(q, auth[0])
                     guarda(parado=True)
             elif not q.get("id"):
-                auth = auth or token()
-                guarda(id=subir(q, auth))
-                if q.get("miniatura"):
-                    pide(f"{API}/upload/youtube/v3/thumbnails/set?videoId={q['id']}", open(q["miniatura"], "rb").read(),
-                         Authorization=auth, Content_Type="image/jpeg")
+                auth = auth or entrar()
+                guarda(id=subir(q, auth[0]))
+                despues(q, auth[0])
             print(ruta, "bien")
         except (RuntimeError, OSError, KeyError, ValueError) as e:
             fallos += 1
@@ -87,4 +102,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    recorre("cola", token, subir, parar, miniatura)

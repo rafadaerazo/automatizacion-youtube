@@ -83,3 +83,10 @@ No puedes oír el audio: dilo siempre. Comprueba la voz con un transcriptor (p. 
 - Reparto en TikTok (el usuario confirmó Metricool para TikTok el 23-12-2026; le preocupa que se agote): el límite se renueva cada mes natural. Antes de programar, cuenta las publicaciones del mes. En diciembre caben todas. Desde enero, como mucho 5 por semana y 20 al mes, en los días con más actividad según Metricool. Nunca gastar las 20 a principios de mes.
 - Los días sin TikTok: YouTube sale igual, y al usuario se le manda el vídeo con el texto de TikTok listo para copiar, por si quiere subirlo a mano. Sin insistir.
 - Si Metricool cambia o quita su plan gratuito, avisa enseguida; el plan B son los borradores de TikTok con una app propia (llegan sin texto y publica el usuario). No contratar nada.
+
+## Facebook (petición del usuario, 23-12-2026)
+- Cada short, también como reel en la Página de Facebook del canal, automático y sin Metricool: `scripts/facebook.py`, mismo sistema que YouTube, con `cola-fb/NNN-nombre.json` y el secreto `FB_PAGE_TOKEN`, que pone el usuario.
+- PENDIENTE de activar: hasta que el usuario ponga la clave y una prueba salga bien, no crees archivos en `cola-fb/`; el usuario los sube a mano.
+- Los reels por esta vía duran de 3 a 90 segundos. El vídeo largo, solo en YouTube.
+- Texto propio, distinto al de YouTube y TikTok: 1-3 frases con gancho y pregunta, 3-5 hashtags. Hora: 18:00 salvo que haya datos propios.
+- "Páralo": `"parar": true` en su archivo; borra el reel programado. Sin miniatura propia por ahora: se ve el primer fotograma o el que elija Facebook.

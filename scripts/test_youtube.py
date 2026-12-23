@@ -1,4 +1,4 @@
-"""Prueba scripts/youtube.py contra un servidor simulado: subir, no repetir, parar y error."""
+"""Prueba youtube.py y facebook.py contra un servidor simulado: subir, no repetir, parar y error."""
 import http.server, json, os, subprocess, sys, tempfile, threading
 
 visto, canal = [], ["@HistoriasConCafeYT"]
@@ -12,13 +12,19 @@ class S(http.server.BaseHTTPRequestHandler):
         if self.path.startswith("/upload/youtube/v3/videos"):
             self.send_header("Location", f"http://127.0.0.1:{self.server.server_port}/sesion")
         self.end_headers()
-        self.wfile.write(json.dumps({"access_token": "t", "id": "ID1"}).encode())
+        self.wfile.write(json.dumps({"access_token": "t", "id": "ID1", "video_id": "V1", "upload_url": f"http://127.0.0.1:{self.server.server_port}/sube", "success": True}).encode())
     do_PUT = do_POST
+
+    def do_DELETE(self):
+        visto.append(("DELETE", self.path, b""))
+        self.send_response(200)
+        self.end_headers()
+        self.wfile.write(b'{"success": true}')
 
     def do_GET(self):
         self.send_response(200)
         self.end_headers()
-        self.wfile.write(json.dumps({"items": [{"snippet": {"customUrl": canal[0]}}]}).encode())
+        self.wfile.write(json.dumps({"items": [{"snippet": {"customUrl": canal[0]}}], "id": "P1", "name": "Pagina", "category": "x"}).encode())
 
     def log_message(self, *a):
         pass
@@ -48,4 +54,12 @@ with tempfile.TemporaryDirectory() as t:
     pon({"comprobar": True}); n = len(visto); assert corre().returncode == 0 and lee()["canal"] and len(visto) == n + 1
     canal[0] = "@otro"; pon(q); n = len(visto); assert corre().returncode == 1 and "id" not in lee() and len(visto) == n + 1, "otro canal: no sube"
     pon(q); r = corre(YT_REFRESH_TOKEN=""); assert r.returncode == 1 and "YT_REFRESH_TOKEN" in r.stderr
+
+    guion, f = os.path.join(os.path.dirname(guion), "facebook.py"), t + "/cola-fb/1.json"
+    os.mkdir(t + "/cola-fb"); env.update(FB_API=u, FB_PAGE_TOKEN="p")
+    pon({"comprobar": True}); r = corre(); assert r.returncode == 0 and lee()["canal"] == "Pagina (P1)", r
+    pon(q); n = len(visto); r = corre(); assert r.returncode == 0 and lee()["id"] == "V1", r
+    assert visto[n][1] == "/P1/video_reels" and visto[n + 1][2] == b"video" and b"SCHEDULED" in visto[n + 2][2] and b"4070962800" in visto[n + 2][2]
+    n = len(visto); assert corre().returncode == 0 and len(visto) == n
+    pon({**lee(), "parar": True}); assert corre().returncode == 0 and visto[-1][:2] == ("DELETE", "/V1") and lee()["parado"]
 print("bien")
