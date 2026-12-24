@@ -99,6 +99,7 @@ No puedes oír el audio: dilo siempre. Comprueba la voz con un transcriptor (p. 
 - Primera subida real: el 003, el 24-12-2026, aceptada con `id`. Tras cada hora prevista, comprueba que se haya publicado (`datos/youtube.json` solo muestra los públicos).
 - El script se niega a subir si las claves no son del canal. Para probarlas sin publicar: `cola/000-prueba.json` con `{"comprobar": true}`; bórralo después.
 - Programar: crea `cola/NNN-nombre.json` (formato al principio del script), commit y push. A los pocos minutos, `git pull`: si tiene `id`, está subido en privado con su hora; si tiene `error`, corrígelo o usa Metricool.
+- Miniatura: el script espera a que YouTube procese el vídeo y luego la pone; antes de eso la vertical no se aplicaba (pasó con el 003). Comprueba que `miniatura_puesta` incluye `shortsAspectRatio` y, ya publicado, mira la imagen real de la pestaña Shorts: la dirección `sardefault.jpg?...` que sale en el HTML de `youtube.com/@Historiasconcafeyt/shorts` (`oar2` y `frame0` son fotogramas automáticos, no sirven). Dentro del visor de Shorts nunca se ve la miniatura.
 - "Páralo": añade `"parar": true` al mismo archivo, push y comprueba que aparece `parado`.
 - Prueba tras cambiar el script: `python3 scripts/test_youtube.py`.
 - TikTok no deja publicar en público a apps de uso privado: sigue con Metricool, que así dedica sus 20 publicaciones al mes solo a TikTok.
