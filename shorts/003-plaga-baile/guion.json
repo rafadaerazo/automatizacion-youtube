@@ -1,0 +1,101 @@
+{
+ "locutor": "super:8",
+ "velocidad": 1.18,
+ "tono": 1,
+ "bpm": 126,
+ "lineas": [
+  {
+   "texto": "¿Por qué esta gente no podía parar de bailar?",
+   "pausa": 0.2,
+   "rotulo": "LA PLAGA DEL BAILE",
+   "color": "#6b2d8c"
+  },
+  {
+   "texto": "Estrasburgo, 1518. Una mujer sale a la calle a bailar. Y no para en días.",
+   "voz": "Estrasburgo, mil quinientos dieciocho. Una mujer sale a la calle a bailar. Y no para en días.",
+   "pausa": 0.06,
+   "velocidad": 1.23,
+   "rotulo": "ESTRASBURGO, 1518",
+   "color": "#24507a",
+   "efectos": [
+    [
+     "a church bell",
+     0.1,
+     0.25
+    ]
+   ]
+  },
+  {
+   "texto": "En una semana, ya son más de treinta. ¿Qué recetan los médicos?",
+   "pausa": 0.3,
+   "rotulo": "SE CONTAGIA",
+   "color": "#b3201d"
+  },
+  {
+   "texto": "¡Que bailen más!",
+   "locutor": "super:7",
+   "velocidad": 1.1,
+   "pausa": 0.3,
+   "rotulo": "",
+   "color": ""
+  },
+  {
+   "texto": "En serio. Les montan un escenario, y hasta contratan una banda.",
+   "pausa": 0.25,
+   "rotulo": "LA RECETA",
+   "color": "#4d6b2c",
+   "efectos": [
+    [
+     "hit/wood",
+     0.9,
+     0.6
+    ]
+   ]
+  },
+  {
+   "texto": "¿Resultado? Se apuntan más. Hasta 400, según las crónicas.",
+   "voz": "¿Resultado? Se apuntan más. Hasta cuatrocientos, según las crónicas.",
+   "pausa": 0.2,
+   "rotulo": "¡SORPRESA!",
+   "color": "#b3201d",
+   "efectos": [
+    [
+     "a busy cafe crowd murmuring, 4 seconds",
+     0.0,
+     0.5
+    ]
+   ]
+  },
+  {
+   "texto": "Total, que prohíben la música y se los llevan a un santuario. Y allí, por lo visto, se les pasa.",
+   "pausa": 0.25,
+   "velocidad": 1.22,
+   "rotulo": "SE ACABÓ LA FIESTA",
+   "color": "#24507a"
+  },
+  {
+   "texto": "¿La causa? Aún se discute. Quizá, histeria colectiva.",
+   "pausa": 0.3,
+   "rotulo": "EL MISTERIO",
+   "color": "#6b2d8c"
+  },
+  {
+   "texto": "Así que, si alguien se arranca a bailar en la cena, pregúntate:",
+   "pausa": 0.05,
+   "rotulo": "¿Y EN TU CASA?",
+   "color": "#4d6b2c"
+  }
+ ],
+ "fuentes": [
+  "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/",
+  "https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania",
+  "https://www.history.com/articles/what-was-the-dancing-plague-of-1518",
+  "https://en.wikipedia.org/wiki/Dancing_plague_of_1518"
+ ],
+ "publicacion": {
+  "youtube_titulo": "La plaga del baile: no podían parar 💃",
+  "youtube_texto": "¿Te imaginas ponerte a bailar y no poder parar en días? Pasó en Estrasburgo, en el verano de 1518 💃\n\nEmpezó una sola mujer, a la que las crónicas llaman Frau Troffea. Y la ciudad entera acabó patas arriba.\n\nLo que no cabía en el vídeo: los médicos le echaron la culpa a la «sangre recalentada», y el ayuntamiento acabó prohibiendo casi toda la música y el baile hasta septiembre 🥁\n\nOjo con las cifras: según la fuente, bailaron entre 50 y 400 personas. Se habla también de muertos, pero nadie sabe cuántos hubo de verdad.\n\n¿Tú qué crees que fue: histeria colectiva o algo más raro? 👇\n\nFuentes:\nhttps://publicdomainreview.org/essay/the-dancing-plague-of-1518/\nhttps://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania\n\n#PlagaDelBaile #Estrasburgo #Historia #Curiosidades #HistoriasConCafé",
+  "tiktok_texto": "Una mujer se pone a bailar, se le suman decenas y nadie puede parar... ¿Y qué recetaron los médicos? Más baile 💃🥁\n\nEstrasburgo, 1518: la plaga del baile. ¿Quién de tu familia sería el primero en caer? Etiquétalo 👇\n\n#PlagaDelBaile #Estrasburgo #Historia #Curiosidades #HistoriasConCafé",
+  "facebook_texto": "En 1518, una mujer se puso a bailar en plena calle y no paró en días. Y lo peor: se fue apuntando gente 😳💃\n\nLo que recetaron los médicos no tiene desperdicio. ¿Conocías la plaga del baile? 👇\n\n#PlagaDelBaile #Historia #Curiosidades #HistoriasConCafé"
+ }
+}

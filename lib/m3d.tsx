@@ -40,12 +40,12 @@ const extremidad = (p: THREE.Object3D, x: number, y: number, r: number, l: numbe
   return {a, b};
 };
 
-export const Soldado = (p: THREE.Object3D, o: {piel?: string; ropa?: string; pelo?: string; bigote?: boolean; gorra?: 'boina' | 'casco' | 'nada'} = {}) => {
+export const Soldado = (p: THREE.Object3D, o: {piel?: string; ropa?: string; pelo?: string; bigote?: boolean; gorra?: 'boina' | 'casco' | 'nada'; civil?: boolean} = {}) => {
   const {piel = '#e8b48c', ropa = '#8d8152', pelo = '#5b3a22', gorra = 'boina'} = o;
   const g = grupo(p), cad = grupo(g, 0, 0.95, 0);
   pieza(cil(0.3, 0.36, 0.78, 10), ropa, 0, 0.42, 0, cad).scale.z = 0.75;
   pieza(cil(0.375, 0.375, 0.1, 10), '#4d3a22', 0, 0.1, 0, cad).scale.z = 0.77;
-  [-1, 1].forEach((s) => pieza(caja(0.19, 0.17, 0.04), '#766b41', s * 0.16, 0.56, 0.245, cad));
+  if (!o.civil) [-1, 1].forEach((s) => pieza(caja(0.19, 0.17, 0.04), '#766b41', s * 0.16, 0.56, 0.245, cad));
   const cab = grupo(cad, 0, 0.88, 0); pieza(cil(0.12, 0.13, 0.16), piel, 0, 0, 0, cab);
   const cr = pieza(bola(0.47), piel, 0, 0.44, 0, cab); cr.scale.y = 1.05;
   [-1, 1].forEach((s) => pieza(bola(0.1, 1), piel, s * 0.47, 0.42, 0, cab));
@@ -141,4 +141,44 @@ export const Barco = (p: THREE.Object3D) => {
   pieza(caja(15, 2.6, 3), C, 0, 1.1, 0, g); pieza(caja(15.05, 0.5, 3.05), '#8e2f27', 0, 0.1, 0, g); const pr = pieza(cil(0.01, 2.1, 3, 4), C, 8.2, 1.1, 0, g); pr.rotation.z = -Math.PI / 2; pr.scale.z = 1;
   pieza(caja(5, 1.6, 2.2), '#d9dde0', -1, 3.2, 0, g); pieza(caja(3, 1.2, 1.8), '#d9dde0', -1, 4.6, 0, g); [-2.2, 0.2].forEach((x) => { pieza(cil(0.45, 0.5, 2, 10), D, x, 6, 0, g); pieza(cil(0.47, 0.47, 0.4, 10), '#25211d', x, 6.9, 0, g); });
   for (let i = 0; i < 9; i++) { const v = pieza(cil(0.2, 0.2, 0.1, 10), '#25303a', -6 + i * 1.5, 1.4, 1.52, g); v.rotation.x = Math.PI / 2; } return g;
+};
+
+// ---------- Ciudad antigua ----------
+/** Vecino de otra época, sobre el cuerpo de Soldado: falda o túnica larga, delantal, pañuelo, sombrero, melena y barba. */
+export const Vecino = (p: THREE.Object3D, o: {piel?: string; ropa?: string; falda?: string; delantal?: boolean; panuelo?: string; sombrero?: string; pelo?: string; melena?: boolean; barba?: string; zapato?: string} = {}) => {
+  const {ropa = '#7a4a2e', pelo = '#5b3a22'} = o, m = Soldado(p, {gorra: 'nada', civil: true, ropa, pelo, piel: o.piel});
+  pieza(cil(0.345, 0.42, 0.82, 10), ropa, 0, 0.42, 0, m.cad).scale.z = 0.86; pieza(cil(0.43, 0.43, 0.08, 10), '#3b2a1c', 0, 0.06, 0, m.cad).scale.z = 0.88;
+  if (o.falda) { pieza(cil(0.4, 0.74, 0.78, 12), o.falda, 0, 0.62, 0, m.g); if (o.delantal) { const d = pieza(caja(0.5, 0.62, 0.03), '#efe6d2', 0, 0.62, 0.56, m.g); d.rotation.x = -0.4; } }
+  if (o.melena) { pieza(bola(0.42, 1), pelo, 0, 0.18, -0.24, m.cab).scale.set(1.15, 1.25, 0.7); [-1, 1].forEach((q) => { [0, 1, 2].forEach((k) => pieza(bola(0.13 - k * 0.015, 1), pelo, q * (0.47 + k * 0.02), 0.2 - k * 0.19, 0.16 + k * 0.05, m.cab)); const f = pieza(bola(0.2, 1), pelo, q * 0.2, 0.82, 0.31, m.cab); f.scale.set(1.25, 0.55, 0.6); f.rotation.z = -q * 0.45; }); }
+  if (o.panuelo) { pieza(new THREE.SphereGeometry(0.54, 11, 6, 0, Math.PI * 2, 0, 1.42), o.panuelo, 0, 0.5, -0.07, m.cab); pieza(new THREE.ConeGeometry(0.2, 0.42, 6), o.panuelo, 0, 0.12, -0.55, m.cab).rotation.x = 2.7; }
+  if (o.sombrero) { pieza(cil(0.6, 0.56, 0.16, 12), o.sombrero, 0, 0.86, -0.03, m.cab); pieza(cil(0.42, 0.52, 0.2, 10), o.sombrero, 0, 1.0, -0.03, m.cab); }
+  if (o.barba) { const b = pieza(new THREE.ConeGeometry(0.3, 0.72, 8), o.barba, 0, -0.12, 0.3, m.cab); b.rotation.x = Math.PI - 0.12; b.scale.z = 0.6; }
+  if (o.zapato) [m.pi, m.pd].forEach((q) => pieza(caja(0.31, 0.19, 0.5), o.zapato!, 0, -0.45, 0.1, q.b));
+  return m;
+};
+/** Casa de entramado de madera con tejado a dos aguas. */
+export const Casa = (p: THREE.Object3D, x: number, z: number, ry = 0, w = 3, h = 4, c = '#efe0c0', tejado = '#8c3b2a') => {
+  const g = new THREE.Group(); g.position.set(x, 0, z); g.rotation.y = ry; p.add(g); const V = '#5a3a22';
+  pieza(caja(w, h, 2.6), c, 0, h / 2, 0, g); [0, 0.5, 1].forEach((k) => pieza(caja(w + 0.08, 0.16, 0.08), V, 0, 0.1 + k * (h - 0.2), 1.31, g)); [-0.5, 0, 0.5].forEach((k) => pieza(caja(0.16, h, 0.08), V, k * (w - 0.16), h / 2, 1.31, g));
+  [-1, 1].forEach((s) => { const d = pieza(caja(0.13, h * 0.58, 0.07), V, s * w * 0.25, h * 0.75, 1.31, g); d.rotation.z = s * 0.62; pieza(caja(0.55, 0.7, 0.1), '#4b6a78', s * w * 0.25, h * 0.72, 1.34, g); });
+  pieza(caja(0.8, 1.5, 0.1), '#6d4527', -w * 0.25, 0.75, 1.34, g); pieza(caja(0.55, 0.6, 0.1), '#4b6a78', w * 0.25, h * 0.27, 1.34, g);
+  const f = new THREE.Shape([new THREE.Vector2(-w / 2 - 0.3, 0), new THREE.Vector2(w / 2 + 0.3, 0), new THREE.Vector2(0, w * 0.75)]); pieza(new THREE.ExtrudeGeometry(f, {depth: 3, bevelEnabled: false}), tejado, 0, h, -1.5, g); return g;
+};
+/** Plaza con casas, adoquines y la catedral de una sola torre al fondo. */
+export const Plaza = (s: THREE.Scene, o: {cielo?: string; suelo?: string; sol?: string; ancho?: number} = {}) => {
+  const {cielo = '#f2a65e', suelo = '#a58f7c', sol = '#ffd9a0', ancho = 5.4} = o; s.background = new THREE.Color(cielo); s.fog = new THREE.Fog(cielo, 18, 60);
+  const pl = pieza(new THREE.PlaneGeometry(120, 120), suelo, 0, 0, 0, s); pl.rotation.x = -Math.PI / 2; pl.castShadow = false;
+  for (let i = 0; i < 70; i++) { const a = pieza(caja(0.5 + (i % 3) * 0.12, 0.03, 0.34), i % 2 ? '#93806f' : '#b7a28d', ((i * 7) % 23 - 11) * 0.62, 0.01, 4.5 - ((i * 5) % 19) * 0.75, s); a.castShadow = false; }
+  const C = ['#efe0c0', '#e6c49a', '#d9d3bd', '#e9b99a'], R = ['#8c3b2a', '#6f3b4a', '#9a5230'];
+  for (let i = 0; i < 4; i++) [-1, 1].forEach((q, j) => Casa(s, q * (ancho + (i % 2) * 0.3), -1.5 - i * 3.4, -q * 1.1, 3, 3.6 + ((i + j) % 3) * 0.7, C[(i + j) % 4], R[(i + 2 * j) % 3]));
+  [-4.4, -1.4, 1.8, 5].forEach((x, i) => Casa(s, x, -16 - (i % 2), 0, 3, 4 + (i % 3) * 0.6, C[(i + 1) % 4], R[i % 3]));
+  const k = new THREE.Group(); k.position.set(-1.6, 0, -25); s.add(k); const P = '#b5705a'; pieza(caja(7, 9, 5), P, 0, 4.5, 0, k); pieza(caja(2.8, 5, 2.8), P, -2, 11, 0.8, k); pieza(new THREE.ConeGeometry(1.7, 7, 8), '#9c5d4b', -2, 17, 0.8, k); const v = pieza(cil(1.1, 1.1, 0.2, 12), '#6d8fa3', 0, 6, 2.55, k); v.rotation.x = Math.PI / 2;
+  luces(s, sol);
+};
+/** Baile desatado para cualquier muñeco; `i` lo desfasa. */
+export const baila = (m: ReturnType<typeof Soldado>, t: number, i = 0, v = 9) => {
+  const u = t * v + i * 1.9, s = Math.sin(u), q = Math.sin(u / 2);
+  m.g.position.y = Math.abs(s) * 0.2; m.cad.rotation.set(0, q * 0.35, s * 0.13); m.cab.rotation.set(0, -q * 0.2, -s * 0.2);
+  m.pi.a.rotation.set(-Math.max(0, s) * 0.95, 0, -0.12); m.pi.b.rotation.x = Math.max(0, s) * 0.9; m.pd.a.rotation.set(-Math.max(0, -s) * 0.95, 0, 0.12); m.pd.b.rotation.x = Math.max(0, -s) * 0.9;
+  m.bi.a.rotation.set(0, 0, -1.7 - s * 0.75); m.bd.a.rotation.set(0, 0, 1.7 - s * 0.75); m.bi.b.rotation.set(0, 0, -0.7 - q * 0.5); m.bd.b.rotation.set(0, 0, 0.7 - q * 0.5);
 };

@@ -30,6 +30,9 @@ En cada vídeo nuevo, aplica al menos una mejora de esta lista y apunta el resul
 
 - Ganchos (hipótesis, sin demostrar): 001 y 002 empezaban los dos por el final. El 001 ("declaró la guerra a unos pájaros. Y perdió") deja abierto cómo pudo perder; el 002 ("alistó a un oso") ya cuenta toda la gracia. Puede explicar parte de la caída del 002.
 
+- Revisión del 24-12 por la mañana: el 001 sigue creciendo solo (YouTube, de 1.034 a 1.302 visitas en una noche) y el 002 se ha parado (de 1.238 a 1.272). Encaja con su retención (106 % frente a 44 %). Cambio del 003: 31 s en vez de 45, la gracia en el segundo 10 y un final que lleva a la primera pregunta. Se añadieron también 3 efectos de sonido a petición del usuario. Comprobar a las 24 h con el 001 y el 002 a la misma edad.
+- 003: para la ropa civil, `Vecino` (sin bolsillos militares). Un pañuelo claro parece una calva: usar color fuerte y que asome el pelo.
+
 ## Ritmo y espacio
 - Un short al día desde el 23-12-2026 (petición del usuario). Resumen semanal los domingos.
 - Cada short ocupa unos 17 MB en el repo. Antes de llegar a 1 GB (unos dos meses), proponer otra forma de guardar los MP4.
