@@ -1,7 +1,7 @@
 """Prueba youtube.py y facebook.py contra un servidor simulado: subir, no repetir, parar y error."""
 import http.server, json, os, subprocess, sys, tempfile, threading
 
-visto, canal = [], ["@HistoriasConCafeYT"]
+visto, canal, proceso = [], ["@HistoriasConCafeYT"], []
 
 
 class S(http.server.BaseHTTPRequestHandler):
@@ -22,6 +22,11 @@ class S(http.server.BaseHTTPRequestHandler):
         self.wfile.write(b'{"success": true}')
 
     def do_GET(self):
+        if "processingDetails" in self.path:
+            visto.append(("GET", self.path, b""))
+            self.send_response(200); self.end_headers()
+            self.wfile.write(json.dumps({"items": [{"processingDetails": {"processingStatus": proceso.pop(0) if proceso else "succeeded"}}]}).encode())
+            return
         self.send_response(200)
         self.end_headers()
         self.wfile.write(json.dumps({"items": [{"snippet": {"customUrl": canal[0]}}], "id": "P1", "name": "Pagina", "category": "x"}).encode())
@@ -33,7 +38,7 @@ class S(http.server.BaseHTTPRequestHandler):
 s = http.server.ThreadingHTTPServer(("127.0.0.1", 0), S)
 threading.Thread(target=s.serve_forever, daemon=True).start()
 u = f"http://127.0.0.1:{s.server_port}"
-env = {**os.environ, "YT_API": u, "YT_AUTH": u + "/token", "YT_CLIENT_ID": "a", "YT_CLIENT_SECRET": "b", "YT_REFRESH_TOKEN": "c", "no_proxy": "127.0.0.1"}
+env = {**os.environ, "YT_API": u, "YT_AUTH": u + "/token", "YT_CLIENT_ID": "a", "YT_CLIENT_SECRET": "b", "YT_REFRESH_TOKEN": "c", "no_proxy": "127.0.0.1", "YT_ESPERA": "0"}
 guion = os.path.abspath("scripts/youtube.py")
 with tempfile.TemporaryDirectory() as t:
     os.mkdir(t + "/cola")
@@ -43,11 +48,13 @@ with tempfile.TemporaryDirectory() as t:
     pon = lambda x: json.dump(x, open(f, "w"))
     lee = lambda: json.load(open(f))
     corre = lambda **e: subprocess.run([sys.executable, guion], cwd=t, env={**env, **e}, capture_output=True, text=True)
-    pon(q); r = corre(); assert r.returncode == 0, r
+    proceso[:] = ["processing"] * 2; pon(q); r = corre(); assert r.returncode == 0, r
     meta = json.loads(visto[1][2])
     assert meta["status"]["publishAt"] == "2099-01-01T15:00:00Z" and meta["status"]["privacyStatus"] == "private"
-    assert meta["snippet"]["title"] == "Ñ 🐻" and visto[2][2] == b"video" and visto[3][2] == b"foto" and lee()["id"] == "ID1"
+    assert meta["snippet"]["title"] == "Ñ 🐻" and visto[2][2] == b"video" and [x[0] for x in visto[3:6]] == ["GET"] * 3 and visto[6][2] == b"foto" and lee()["id"] == "ID1" and lee()["miniatura_puesta"]
     n = len(visto); assert corre().returncode == 0 and len(visto) == n, "no debe subirlo dos veces"
+    proceso[:] = ["processing"] * 60; pon({k: v for k, v in lee().items() if k != "miniatura_puesta"}); assert corre().returncode == 1 and lee()["id"] == "ID1" and "procesando" in lee()["error"]
+    n = len(visto); assert corre().returncode == 0 and len(visto) == n + 3 and visto[-1][2] == b"foto" and "error" not in lee(), "reintenta solo la miniatura"
     pon({**lee(), "parar": True}); assert corre().returncode == 0
     assert "publishAt" not in json.loads(visto[-1][2])["status"] and lee()["parado"]
     pon({**q, "fecha": "2020-01-01T00:00:00+01:00"}); r = corre(); assert r.returncode == 1 and "id" not in lee() and "pasado" in lee()["error"]

@@ -2,10 +2,11 @@
 
 {"video": "shorts/.../x.mp4", "miniatura": "shorts/.../x.jpg", "fecha": "2026-12-24T16:00:00+01:00",
  "titulo": "...", "texto": "...", "etiquetas": ["..."]}
+Guarda "miniatura_puesta" al ponerla; si falla, lo reintenta en la siguiente ejecución sin volver a subir el vídeo.
 Con "parar": true, un vídeo ya subido pasa a privado y no se publica.
 {"comprobar": true} solo prueba las claves y el canal.
 """
-import datetime as d, glob, json, os, sys, urllib.error, urllib.parse, urllib.request
+import datetime as d, glob, json, os, sys, time, urllib.error, urllib.parse, urllib.request
 
 API = os.environ.get("YT_API", "https://www.googleapis.com")
 CANAL = "@historiasconcafeyt"
@@ -64,12 +65,20 @@ def parar(q, auth):
 
 
 def miniatura(q, auth):
-    if q.get("miniatura"):
-        pide(f"{API}/upload/youtube/v3/thumbnails/set?videoId={q['id']}", open(q["miniatura"], "rb").read(),
-             Authorization=auth, Content_Type="image/jpeg")
+    """YouTube no aplica la miniatura vertical de un Short si llega antes de terminar de procesar el vídeo."""
+    for _ in range(60):
+        v = pide(f"{API}/youtube/v3/videos?part=processingDetails&id={q['id']}", metodo="GET", Authorization=auth)[1]["items"][0]
+        if v["processingDetails"]["processingStatus"] != "processing":
+            break
+        time.sleep(float(os.environ.get("YT_ESPERA", 10)))
+    else:
+        raise RuntimeError("miniatura sin poner: YouTube sigue procesando el vídeo")
+    r = pide(f"{API}/upload/youtube/v3/thumbnails/set?videoId={q['id']}", open(q["miniatura"], "rb").read(),
+             Authorization=auth, Content_Type="image/jpeg")[1]
+    return sorted((r.get("items") or [{}])[0]) or True
 
 
-def recorre(carpeta, entrar, subir, parar, despues=lambda q, auth: None):
+def recorre(carpeta, entrar, subir, parar, miniatura=None):
     """Procesa los pendientes de la carpeta. Guarda el id nada más subir, para no repetir la subida."""
     auth, fallos = None, 0
     for ruta in sorted(glob.glob(carpeta + "/*.json")):
@@ -89,10 +98,13 @@ def recorre(carpeta, entrar, subir, parar, despues=lambda q, auth: None):
                     auth = auth or entrar()
                     parar(q, auth[0])
                     guarda(parado=True)
-            elif not q.get("id"):
-                auth = auth or entrar()
-                guarda(id=subir(q, auth[0]))
-                despues(q, auth[0])
+            else:
+                if not q.get("id"):
+                    auth = auth or entrar()
+                    guarda(id=subir(q, auth[0]))
+                if miniatura and q.get("miniatura") and not q.get("miniatura_puesta"):
+                    auth = auth or entrar()
+                    guarda(miniatura_puesta=miniatura(q, auth[0]))
             print(ruta, "bien")
         except (RuntimeError, OSError, KeyError, ValueError) as e:
             fallos += 1
