@@ -14,5 +14,13 @@
   "histeria colectiva"
  ],
  "id": "dHw245fbNOc",
- "reintento": 1
+ "reintento": 1,
+ "miniatura_puesta": [
+  "default",
+  "high",
+  "maxres",
+  "medium",
+  "shortsAspectRatio",
+  "standard"
+ ]
 }
