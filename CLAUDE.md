@@ -96,7 +96,7 @@ No puedes oír el audio: dilo siempre. Comprueba la voz con un transcriptor (p. 
 ## Subida propia a YouTube, sin Metricool (petición del usuario, 23-12-2026)
 - `scripts/youtube.py`, que ejecuta GitHub Actions al subir un archivo a `cola/`. Usa tres secretos de GitHub que pone el usuario: `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`. Nunca se piden por el chat ni se guardan en el repo.
 - Claves puestas y comprobadas con el canal real el 23-12-2026: desde el 24-12, YouTube va por aquí. Si una subida falla, usa Metricool para ese vídeo. Nunca por las dos vías a la vez: se duplicaría.
-- Primera subida real pendiente: al hacerla, comprueba el `id`, y tras la hora prevista, que se haya publicado (la página del vídeo o las estadísticas de Metricool).
+- Primera subida real: el 003, el 24-12-2026, aceptada con `id`. Tras cada hora prevista, comprueba que se haya publicado (`datos/youtube.json` solo muestra los públicos).
 - El script se niega a subir si las claves no son del canal. Para probarlas sin publicar: `cola/000-prueba.json` con `{"comprobar": true}`; bórralo después.
 - Programar: crea `cola/NNN-nombre.json` (formato al principio del script), commit y push. A los pocos minutos, `git pull`: si tiene `id`, está subido en privado con su hora; si tiene `error`, corrígelo o usa Metricool.
 - "Páralo": añade `"parar": true` al mismo archivo, push y comprueba que aparece `parado`.
