@@ -182,3 +182,54 @@ export const baila = (m: ReturnType<typeof Soldado>, t: number, i = 0, v = 9) =>
   m.pi.a.rotation.set(-Math.max(0, s) * 0.95, 0, -0.12); m.pi.b.rotation.x = Math.max(0, s) * 0.9; m.pd.a.rotation.set(-Math.max(0, -s) * 0.95, 0, 0.12); m.pd.b.rotation.x = Math.max(0, -s) * 0.9;
   m.bi.a.rotation.set(0, 0, -1.7 - s * 0.75); m.bd.a.rotation.set(0, 0, 1.7 - s * 0.75); m.bi.b.rotation.set(0, 0, -0.7 - q * 0.5); m.bd.b.rotation.set(0, 0, 0.7 - q * 0.5);
 };
+
+
+// ---------- Trincheras nevadas (1914) ----------
+const brilla = (m: THREE.Mesh, c: string, k = 1) => { const q = m.material as THREE.MeshStandardMaterial; q.emissive.set(c); q.emissiveIntensity = k; return m; };
+/** Soldado de 1914: gorra de plato británica o Pickelhaube alemana. Sin cascos de acero, que aún no existían. */
+export const Soldado1914 = (p: THREE.Object3D, o: {bando: 'ingles' | 'aleman'; pelo?: string; piel?: string; bigote?: boolean; gorro?: boolean; jefe?: boolean}) => {
+  const ing = o.bando === 'ingles', ropa = ing ? '#8a6d3b' : '#6f8078', m = Soldado(p, {ropa, gorra: 'nada', pelo: o.pelo ?? (ing ? '#5b3a22' : '#c99a4a'), piel: o.piel, bigote: o.bigote}), g = grupo(m.cab);
+  if (ing) { pieza(cil(0.62, 0.5, 0.17, 12), '#7a5f31', 0, 0.99, -0.02, g); pieza(cil(0.5, 0.5, 0.15, 12), '#5f4925', 0, 0.85, -0.02, g); pieza(caja(0.6, 0.04, 0.28), '#3b2a16', 0, 0.8, 0.5, g).rotation.x = 0.22; pieza(bola(0.07, 1), '#e8c24a', 0, 0.9, 0.49, g); }
+  else { pieza(new THREE.SphereGeometry(0.55, 12, 6, 0, Math.PI * 2, 0, 1.5), '#2b2f33', 0, 0.62, -0.02, g); pieza(cil(0.58, 0.6, 0.05, 14), '#1b1d20', 0, 0.67, 0.02, g); pieza(caja(0.6, 0.04, 0.24), '#1b1d20', 0, 0.68, 0.53, g).rotation.x = 0.3; const a = pieza(bola(0.15, 1), '#e8c24a', 0, 0.87, 0.47, g); a.scale.set(1.2, 1, 0.35); pieza(cil(0.13, 0.17, 0.07, 10), '#e8c24a', 0, 1.18, -0.02, g); pieza(new THREE.ConeGeometry(0.065, 0.36, 8), '#e8c24a', 0, 1.36, -0.02, g); }
+  g.visible = o.gorro !== false; g.position.y = ing ? 0 : 0.06;
+  for (let i = 0; i < 3; i++) pieza(bola(0.04, 1), '#e8c24a', 0, 0.7 - i * 0.17, 0.27, m.cad);
+  if (o.jefe) [-1, 1].forEach((q) => pieza(caja(0.26, 0.06, 0.2), '#e8c24a', q * 0.38, 0.84, 0, m.cad));
+  return {...m, gorro: g};
+};
+/** Parapeto de sacos terreros con nieve encima. */
+export const Sacos = (p: THREE.Object3D, z: number, ancho = 9, filas = 3, x0 = 0) => {
+  const g = grupo(p, x0, 0, z);
+  for (let f = 0; f < filas; f++) for (let i = 0; i * 0.62 < ancho; i++) { const s = pieza(bola(0.36, 1), (i + f) % 3 ? '#a8946c' : '#96835e', -ancho / 2 + i * 0.62 + (f % 2) * 0.31, 0.2 + f * 0.33, Math.sin(i * 5 + f) * 0.05, g); s.scale.set(1.02, 0.56, 0.8); s.rotation.z = Math.sin(i * 7 + f * 3) * 0.08; }
+  for (let i = 0; i * 0.62 < ancho; i++) { const s = pieza(bola(0.34, 1), '#f4f8fb', -ancho / 2 + i * 0.62 + (filas % 2 ? 0 : 0.31), 0.12 + filas * 0.33, 0, g); s.scale.set(1.05, 0.3, 0.8); }
+  return g;
+};
+/** Abeto con velas; devuelve las llamas para encenderlas. */
+export const Abeto = (p: THREE.Object3D, x: number, y: number, z: number, e = 1) => {
+  const g = grupo(p, x, y, z); g.scale.setScalar(e); pieza(cil(0.08, 0.1, 0.4), '#5a3a22', 0, 0.2, 0, g); [0, 1, 2].forEach((i) => pieza(new THREE.ConeGeometry(0.62 - i * 0.15, 0.75, 9), '#2f6b45', 0, 0.65 + i * 0.42, 0, g));
+  return [...Array(9)].map((_, i) => { const a = i * 2.4, k = Math.floor(i / 3), r = 0.56 - k * 0.15, y2 = 0.42 + k * 0.42, c = Math.cos(a) * r, d = Math.abs(Math.sin(a)) * r + 0.05; pieza(cil(0.035, 0.035, 0.16, 6), '#f6efe0', c, y2, d, g); const f = brilla(pieza(bola(0.07, 1), '#ffd36b', c, y2 + 0.15, d, g), '#ffb020', 1.6); f.scale.y = 1.7; f.castShadow = false; return f; });
+};
+/** Tierra de nadie nevada: devuelve la función que hace caer la nieve. */
+export const Nevada = (s: THREE.Scene, o: {cielo?: string; suelo?: string; sol?: string; luz?: number; copos?: number} = {}) => {
+  const {cielo = '#a9cfe6', suelo = '#e3edf4', sol = '#fff0d8', luz = 1, copos = 90} = o; s.background = new THREE.Color(cielo); s.fog = new THREE.Fog(cielo, 16, 52);
+  const pl = pieza(new THREE.PlaneGeometry(120, 120, 60, 60), suelo, 0, 0, 0, s); pl.rotation.x = -Math.PI / 2; pl.castShadow = false; const q = pl.geometry.attributes.position; for (let i = 0; i < q.count; i++) { const d = Math.hypot(q.getX(i), q.getY(i)); if (d > 7) q.setZ(i, Math.abs(Math.sin(i * 12.9)) * 0.55); } pl.geometry.computeVertexNormals();
+  for (let i = 0; i < 9; i++) { const x = (i - 4) * 3.4 + Math.sin(i * 5) * 1.2, z = -13 - (i % 3) * 4, a = grupo(s, x, 0, z); pieza(cil(0.13, 0.24, 3.4, 6), '#4d4038', 0, 1.7, 0, a); [[1, 2.5], [-1, 3]].forEach(([k, y]) => { const r = pieza(cil(0.05, 0.1, 1.3, 5), '#4d4038', k * 0.45, y, 0, a); r.rotation.z = -k * 0.9; }); a.rotation.z = Math.sin(i * 3) * 0.1; }
+  luces(s, sol); s.children.forEach((x) => { if (x instanceof THREE.Light) x.intensity *= luz; });
+  const c = [...Array(copos)].map((_, i) => { const m = brilla(pieza(bola(0.035 + (i % 3) * 0.012, 0), '#ffffff', 0, 0, 0, s), '#ffffff', 0.5); m.castShadow = false; return m; });
+  return (t: number) => c.forEach((m, i) => { const y = 7.5 - ((t * (0.7 + (i % 5) * 0.12) + i * 0.83) % 7.5); m.position.set(((i * 1.37) % 9) - 4.5 + Math.sin(t + i) * 0.25, y, ((i * 2.11) % 7) - 4.5); });
+};
+export const Alambrada = (p: THREE.Object3D, x: number, z: number, n = 3, ry = 0) => {
+  const g = grupo(p, x, 0, z); g.rotation.y = ry; for (let i = 0; i < n; i++) [-1, 1].forEach((k) => { pieza(cil(0.05, 0.06, 1.5, 5), '#5a4532', i * 1.5, 0.6, 0, g).rotation.z = k * 0.6; });
+  for (let i = 0; i < n - 1; i++) for (let j = 0; j < 3; j++) { const a = pieza(new THREE.TorusGeometry(0.34, 0.018, 4, 12), '#3a3a3a', 0.4 + i * 1.5 + j * 0.36, 0.75, 0, g); a.rotation.y = 0.7; } return g;
+};
+export const Fusil = (p: THREE.Object3D) => { const g = grupo(p); pieza(caja(0.09, 0.16, 0.6), '#7a4a26', 0, -0.03, -0.62, g); pieza(caja(0.08, 0.1, 1.0), '#8a5a33', 0, 0.02, 0.1, g); pieza(cil(0.028, 0.028, 1.3, 6), '#33363a', 0, 0.08, 0.35, g).rotation.x = Math.PI / 2; return g; };
+export const Tijeras = (p: THREE.Object3D) => {
+  const g = grupo(p), h = [-1, 1].map((k) => { const a = grupo(g); pieza(caja(0.05, 0.5, 0.025), '#cfd8de', 0, 0.25, k * 0.015, a); pieza(new THREE.TorusGeometry(0.085, 0.026, 5, 10), '#b3201d', k * 0.05, -0.12, 0, a); return a; });
+  return {g, abre: (k: number) => h.forEach((a, i) => { a.rotation.z = (i ? 1 : -1) * k; })};
+};
+/** Cartel o sábana con texto. */
+export const Cartel = (p: THREE.Object3D, lineas: string[], w = 2, h = 1.1, fondo = '#f6efe0', tinta = '#1b1410', palo = true) => {
+  const g = grupo(p), c = document.createElement('canvas'); c.width = 1024; c.height = Math.round(1024 * h / w); const x = c.getContext('2d')!; x.fillStyle = fondo; x.fillRect(0, 0, c.width, c.height); x.fillStyle = tinta; x.textAlign = 'center'; x.textBaseline = 'middle';
+  const tam = Math.min(c.height / lineas.length * 0.72, 1700 / Math.max(...lineas.map((l) => l.length))); x.font = `bold ${tam}px sans-serif`; lineas.forEach((l, i) => x.fillText(l, 512, c.height * (i + 0.5) / lineas.length + 6, 960));
+  const tx = new THREE.CanvasTexture(c); tx.colorSpace = THREE.SRGBColorSpace; const m = pieza(caja(w, h, 0.05), fondo, 0, 0, 0, g); (m.material as THREE.MeshStandardMaterial).dispose(); m.material = [0, 1, 2, 3, 4, 5].map((i) => new THREE.MeshStandardMaterial(i === 4 ? {map: tx, roughness: 0.9} : {color: fondo})) as unknown as THREE.Material;
+  if (palo) pieza(cil(0.05, 0.05, 1.5, 6), '#6d4527', 0, -h / 2 - 0.5, -0.05, g); return g;
+};

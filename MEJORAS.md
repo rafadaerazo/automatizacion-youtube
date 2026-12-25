@@ -33,6 +33,11 @@ En cada vídeo nuevo, aplica al menos una mejora de esta lista y apunta el resul
 - Revisión del 24-12 por la mañana: el 001 sigue creciendo solo (YouTube, de 1.034 a 1.302 visitas en una noche) y el 002 se ha parado (de 1.238 a 1.272). Encaja con su retención (106 % frente a 44 %). Cambio del 003: 31 s en vez de 45, la gracia en el segundo 10 y un final que lleva a la primera pregunta. Se añadieron también 3 efectos de sonido a petición del usuario. Comprobar a las 24 h con el 001 y el 002 a la misma edad.
 - 003: para la ropa civil, `Vecino` (sin bolsillos militares). Un pañuelo claro parece una calva: usar color fuerte y que asome el pelo.
 
+- Revisión del 25-12: a la misma edad (unas 16 h y media), el 003 lleva 1.250 visitas y el 002 llevaba 1.272: acortar a 31 s no ha dado más visitas. Me gusta, 11 frente a 20. Los tres primeros shorts nuevos se quedan entre 1.250 y 1.310: parece el tamaño del primer reparto de YouTube, y pasar de ahí depende de la retención. Curva del 003 y del 002, aún sin datos.
+- Curva del 001 (primera disponible): la mayor caída está entre los segundos 5 y 13, de 1,50 a 1,02, justo en las dos frases con cifras ("20.000 emús", "dos ametralladoras y 10.000 balas"). Mejora del 004: ninguna cifra ni explicación entre los segundos 5 y 13; ahí van una acción y un chiste ("¡Otra, otra!"). Comprobar en su curva si la caída de ese tramo es menor.
+- 004: `lib/m3d.tsx` tiene ya soldados de 1914, sacos, abeto con velas, nieve, alambrada, fusil, tijeras y carteles. Un objeto en la mano se ve mejor colocado en la escena y con el brazo estirado hacia él (`alcanza`, en el 004).
+- Para revisar varios fotogramas: empaquetar una vez con `npx remotion bundle` y sacar los `still` de esa carpeta. Varios `scripts/render.sh` a la vez se pisan la caché y se cuelgan.
+
 ## Ritmo y espacio
 - Un short al día desde el 23-12-2026 (petición del usuario). Resumen semanal los domingos.
 - Cada short ocupa unos 17 MB en el repo. Antes de llegar a 1 GB (unos dos meses), proponer otra forma de guardar los MP4.

@@ -1,0 +1,167 @@
+{
+ "locutor": "super:8",
+ "velocidad": 1.21,
+ "tono": 1,
+ "bpm": 104,
+ "lineas": [
+  {
+   "texto": "Un soldado inglés le corta el pelo a un alemán. En plena guerra.",
+   "pausa": 0.2,
+   "rotulo": "¿EN PLENA GUERRA?",
+   "color": "#b3201d",
+   "efectos": [
+    [
+     "scissors/cut",
+     0.1,
+     0.4
+    ]
+   ]
+  },
+  {
+   "texto": "Nochebuena de 1914. Los alemanes ponen velas en la trinchera, y se lían a cantar.",
+   "voz": "Nochebuena de mil novecientos catorce. Los alemanes ponen velas en la trinchera, y se lían a cantar.",
+   "pausa": 0.1,
+   "rotulo": "NOCHEBUENA, 1914",
+   "color": "#24507a",
+   "melodia": {
+    "en": 2.3,
+    "vol": 0.22,
+    "notas": [
+     [
+      79,
+      0.51
+     ],
+     [
+      81,
+      0.17
+     ],
+     [
+      79,
+      0.34
+     ],
+     [
+      76,
+      1.02
+     ],
+     [
+      79,
+      0.51
+     ],
+     [
+      81,
+      0.17
+     ],
+     [
+      79,
+      0.34
+     ],
+     [
+      76,
+      1.02
+     ]
+    ]
+   },
+   "velocidad": 1.24
+  },
+  {
+   "texto": "¿Y los ingleses? Contestan con otro villancico.",
+   "pausa": 0.25,
+   "rotulo": "¿Y LOS OTROS?",
+   "color": "#4d6b2c"
+  },
+  {
+   "texto": "¡Otra, otra!",
+   "locutor": "super:7",
+   "velocidad": 1.1,
+   "pausa": 0.2,
+   "rotulo": "",
+   "color": ""
+  },
+  {
+   "texto": "Por la mañana van saliendo, y se cambian tabaco, comida... ¡y hasta botones!",
+   "pausa": 0.15,
+   "rotulo": "DÍA DE NAVIDAD",
+   "color": "#b3201d",
+   "efectos": [
+    [
+     "step/snow",
+     0.35,
+     0.5
+    ]
+   ]
+  },
+  {
+   "texto": "Y un ametrallador que era peluquero... ¡monta la peluquería!",
+   "pausa": 0.25,
+   "rotulo": "PELUQUERÍA",
+   "color": "#6b2d8c",
+   "efectos": [
+    [
+     "scissors/cut",
+     1.5,
+     0.35
+    ]
+   ],
+   "velocidad": 1.15
+  },
+  {
+   "texto": "Ojo, no fue en todo el frente. Y a los jefes, ni pizca de gracia.",
+   "pausa": 0.2,
+   "velocidad": 1.21,
+   "rotulo": "LOS JEFES",
+   "color": "#24507a"
+  },
+  {
+   "texto": "¿El final? Un capitán inglés pega tres tiros al aire y saca un cartel: Feliz Navidad.",
+   "pausa": 0.15,
+   "rotulo": "26 DE DICIEMBRE",
+   "color": "#b3201d",
+   "velocidad": 1.24,
+   "efectos": [
+    [
+     "shot/pistol",
+     2.0,
+     0.22
+    ],
+    [
+     "shot/pistol",
+     2.3,
+     0.22
+    ],
+    [
+     "shot/pistol",
+     2.6,
+     0.22
+    ]
+   ]
+  },
+  {
+   "texto": "El alemán saca otro: Gracias. Y vuelve la guerra.",
+   "pausa": 0.2,
+   "velocidad": 1.18,
+   "rotulo": "",
+   "color": ""
+  },
+  {
+   "texto": "Y pensar que, el día antes...",
+   "pausa": 0.05,
+   "velocidad": 1.1,
+   "rotulo": "",
+   "color": ""
+  }
+ ],
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Christmas_truce",
+  "https://www.thehistoryreader.com/military-history/december-25-26-1914-war-peace-war/",
+  "https://www.thegazette.co.uk/all-notices/content/287",
+  "https://en.wikipedia.org/wiki/J._C._Dunn",
+  "https://www.nam.ac.uk/explore/christmas-ww1",
+  "https://www.longlongtrail.co.uk/battles/battles-of-the-western-front-in-france-and-flanders/winter-operations-1914-15-western-front/legends-myths-and-realities-the-christmas-truce-1914/"
+ ],
+ "publicacion": {
+  "youtube_titulo": "Le cortó el pelo a su enemigo: Navidad de 1914 ✂️",
+  "youtube_texto": "¿Un corte de pelo en mitad de la Primera Guerra Mundial? Pasó en la tregua de Navidad de 1914 ✂️🎄\n\nNadie la firmó. Empezó con velas y villancicos en las trincheras, y en algunos tramos duró varios días.\n\nLo del peluquero lo contó Bruce Bairnsfather, un oficial británico que estaba allí: vio a uno de sus ametralladores cortándole el pelo a un alemán arrodillado. Él, mientras tanto, cambió botones del abrigo con otro.\n\nLo que no salió en el vídeo: muchos aprovecharon la calma para enterrar a sus compañeros. ¿Y el famoso partido de fútbol? Hay cartas que hablan de balones, pero las pruebas de un gran partido entre los dos bandos son flojas ⚽\n\nEl corte de pelo y los carteles del final pasaron en zonas distintas del frente.\n\n¿Qué le habrías cambiado tú al enemigo? 👇\n\nFuentes:\nhttps://www.thegazette.co.uk/all-notices/content/287\nhttps://en.wikipedia.org/wiki/Christmas_truce\n\n#TreguaDeNavidad #PrimeraGuerraMundial #Historia #Curiosidades #HistoriasConCafé",
+  "tiktok_texto": "Navidad de 1914: enemigos en las trincheras... y uno monta una peluquería ✂️🎄\n\nLa tregua de Navidad de la Primera Guerra Mundial pasó de verdad. ¿Tú te habrías fiado de esas tijeras? 👇\n\n#TreguaDeNavidad #PrimeraGuerraMundial #Historia #Curiosidades #HistoriasConCafé",
+  "facebook_texto": "Hoy hace 112 años, un soldado inglés le cortó el pelo a un alemán en plena guerra ✂️🎄\n\nY no fue lo más raro de aquella Navidad. ¿Conocías la tregua de 1914? 👇\n\n#TreguaDeNavidad #PrimeraGuerraMundial #Historia #HistoriasConCafé"
+ }
+}

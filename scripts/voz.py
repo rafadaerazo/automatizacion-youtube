@@ -73,6 +73,12 @@ with tempfile.TemporaryDirectory() as tmp:
             print(f'{a + en:.1f} s', x.stdout.replace(f, que).strip(), sep=' | ')
             s, fs = sf.read(f, always_2d=True); s = s.mean(1)
             add(np.interp(np.arange(int(len(s) * sr / fs)) * fs / sr, np.arange(len(s)), s), a + en, gan)
+# Melodía de campanillas por frase: "melodia": {"en": segundos, "vol": 0.2, "notas": [[nota MIDI, segundos], ...]}. Solo de dominio público.
+for l, (a, _) in zip(g['lineas'], T):
+    m = l.get('melodia', {}); en = a + m.get('en', 0)
+    for nota, dur in m.get('notas', []):
+        x = np.arange(int(1.6 * sr)) / sr; f = 440 * 2 ** ((nota - 69) / 12)
+        add((np.sin(2 * np.pi * f * x) + .35 * np.sin(2 * np.pi * 3 * f * x) * np.exp(-x * 6)) * np.exp(-x * 2.6) * np.minimum(1, x * 200), en, m['vol']); en += dur
 o *= np.minimum(1, (D - t) / .8)
 sf.write(d / 'public/fondo.wav', np.clip(o, -1, 1), sr)
 print(f'{len(T)} frases, {D:.1f} s')
