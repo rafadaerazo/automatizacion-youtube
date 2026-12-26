@@ -47,3 +47,4 @@ En cada vídeo nuevo, aplica al menos una mejora de esta lista y apunta el resul
 - Límite del plan gratis de Metricool: 20 publicaciones por mes natural, y cada red cuenta aparte.
 - El usuario no quiere Buffer ni otro gestor. Plan: YouTube directo con su API oficial (pública sin auditoría desde el 2-11-2026) y las 20 de Metricool solo para TikTok. Antes del 7-1-2027, darle la guía de Google Cloud paso a paso y resolver cómo guardar el acceso sin exponerlo.
 - TikTok no admite subidas públicas con una herramienta propia sin auditar.
+- 006 (mejora aplicada): la segunda frase es ya una acción (la pregunta al caballo) y la fecha va solo en el rótulo. Primera vez con la voz de Google: cambian voz y arranque a la vez, así que su retención no dirá por sí sola cuál de los dos influye.
