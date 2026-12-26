@@ -1,0 +1,43 @@
+{
+ "locutor": "google:Elio",
+ "bpm": 112,
+ "lineas": [
+  {
+   "quien": "narrador",
+   "texto": "El caballo más listo de Alemania no sabía sumar. Y aun así, acertaba."
+  },
+  {
+   "quien": "personaje",
+   "texto": "A ver, Hans. ¿Tres más dos?"
+  },
+  {
+   "quien": "narrador",
+   "texto": "Cinco golpes con la pata. Y para."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Unos expertos buscan el truco... y no encuentran ninguno. Hasta que un psicólogo le tapa la vista, para que no vea al que pregunta."
+  },
+  {
+   "quien": "personaje",
+   "texto": "¿Tres más dos? Catorce... quince... ¡Para, hombre, para!"
+  },
+  {
+   "quien": "narrador",
+   "texto": "Resulta que Hans no hacía cuentas. Miraba a la gente. Al llegar al golpe correcto, movían un poquito la cabeza, sin darse cuenta. Y él paraba."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Ni su dueño lo sabía."
+  },
+  {
+   "quien": "narrador",
+   "texto": "O sea, que de sumar, nada. Lo que sabía era leerte a ti. Así que sí: era..."
+  }
+ ],
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Clever_Hans",
+  "https://gutenberg.org/ebooks/33936",
+  "https://www.atlasobscura.com/articles/how-counting-horses-and-reading-dogs-convinced-us-animals-could-think"
+ ]
+}
