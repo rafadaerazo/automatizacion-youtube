@@ -1,0 +1,44 @@
+{
+ "locutor": "google:Elio",
+ "bpm": 112,
+ "gancho": 4,
+ "lineas": [
+  {
+   "quien": "narrador",
+   "texto": "Con seis artículos, un periódico llenó la Luna de hombres murciélago."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Primero, cabras azules con un cuerno. Luego, castores a dos patas."
+  },
+  {
+   "quien": "personaje",
+   "texto": "¿Y si les ponemos alas?"
+  },
+  {
+   "quien": "narrador",
+   "texto": "Y ahí van: hombres con alas, que hablan y construyen templos."
+  },
+  {
+   "quien": "narrador",
+   "texto": "¿La prueba? El telescopio de un astrónomo famoso. Que estaba en África, tan tranquilo."
+  },
+  {
+   "quien": "personaje",
+   "texto": "¿Que yo he visto qué?"
+  },
+  {
+   "quien": "narrador",
+   "texto": "Cuentan que hasta unos sabios de Yale fueron a pedir los papeles. No había papeles."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Se lo inventó un periodista. ¿Que cómo coló? Pues..."
+  }
+ ],
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Great_Moon_Hoax",
+  "https://www.history.com/this-day-in-history/august-25/the-great-moon-hoax",
+  "https://blogs.loc.gov/folklife/2014/08/the-great-moon-hoax/"
+ ]
+}

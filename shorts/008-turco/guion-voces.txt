@@ -1,0 +1,19 @@
+EL ROBOT AJEDRECISTA DE 1770: GUION PARA LAS VOCES (short del 29-12-2026)
+Página: https://aistudio.google.com/generate-speech
+
+CÓMO HACERLO
+- Modo de dos voces: Narrador = Elio, Personaje = Finn (alternativa: Enzo).
+- Un solo audio: 1.
+- Entrega y normas: referencias/VOCES.md
+
+ESTILO
+Español de España, acento peninsular. Un amigo que cuenta una historia increíble en un bar: natural, cercano, ágil, con humor. Pausas cortas. Que no suene a anuncio ni a locutor de documental. El Personaje es un noble desconfiado y teatral. La última frase termina en alto, como si siguiera.
+
+===== ROBOT =====
+Narrador: ¿Cómo te gana al ajedrez un robot... hace doscientos cincuenta años?
+Narrador: Coge la pieza, la mueve él solo, y jaque.
+Personaje: ¡Ahí dentro hay alguien!
+Narrador: El dueño abre las puertas y mete una vela. Solo hay engranajes.
+Personaje: Vale, me rindo.
+Narrador: Pues sí que había alguien: un maestro de ajedrez, en un asiento corredizo. Abrías una puerta, y se iba al otro lado.
+Narrador: Vamos, que el robot era un señor muy apretado. Y la gente, durante décadas, preguntando lo mismo:

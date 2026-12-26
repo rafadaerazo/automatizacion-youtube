@@ -1,0 +1,20 @@
+EL GRAN BULO DE LA LUNA: GUION PARA LAS VOCES (short del 28-12-2026)
+Página: https://aistudio.google.com/generate-speech
+
+CÓMO HACERLO
+- Modo de dos voces: Narrador = Elio, Personaje = Finn (alternativa: Enzo).
+- Un solo audio: 1.
+- Entrega y normas: referencias/VOCES.md
+
+ESTILO
+Español de España, acento peninsular. Un amigo que cuenta una historia increíble en un bar: natural, cercano, ágil, con humor. Pausas cortas. Que no suene a anuncio ni a locutor de documental. El Personaje hace de periodista tramposo en la primera frase y de astrónomo indignado en la segunda. La última frase queda en el aire, sin cerrar la entonación.
+
+===== LUNA =====
+Narrador: Con seis artículos, un periódico llenó la Luna de hombres murciélago.
+Narrador: Primero, cabras azules con un cuerno. Luego, castores a dos patas.
+Personaje: ¿Y si les ponemos alas?
+Narrador: Y ahí van: hombres con alas, que hablan y construyen templos.
+Narrador: ¿La prueba? El telescopio de un astrónomo famoso. Que estaba en África, tan tranquilo.
+Personaje: ¿Que yo he visto qué?
+Narrador: Cuentan que hasta unos sabios de Yale fueron a pedir los papeles. No había papeles.
+Narrador: Se lo inventó un periodista. ¿Que cómo coló? Pues...

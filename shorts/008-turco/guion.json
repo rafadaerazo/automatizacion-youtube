@@ -1,0 +1,39 @@
+{
+ "locutor": "google:Elio",
+ "bpm": 112,
+ "gancho": 2,
+ "lineas": [
+  {
+   "quien": "narrador",
+   "texto": "¿Cómo te gana al ajedrez un robot... hace doscientos cincuenta años?"
+  },
+  {
+   "quien": "narrador",
+   "texto": "Coge la pieza, la mueve él solo, y jaque."
+  },
+  {
+   "quien": "personaje",
+   "texto": "¡Ahí dentro hay alguien!"
+  },
+  {
+   "quien": "narrador",
+   "texto": "El dueño abre las puertas y mete una vela. Solo hay engranajes."
+  },
+  {
+   "quien": "personaje",
+   "texto": "Vale, me rindo."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Pues sí que había alguien: un maestro de ajedrez, en un asiento corredizo. Abrías una puerta, y se iba al otro lado."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Vamos, que el robot era un señor muy apretado. Y la gente, durante décadas, preguntando lo mismo:"
+  }
+ ],
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Mechanical_Turk",
+  "https://www.history.com/articles/how-a-phony-18th-century-chess-robot-fooled-the-world"
+ ]
+}

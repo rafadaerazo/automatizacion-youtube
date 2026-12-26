@@ -3,7 +3,7 @@
 Hace falta Claude in Chrome. Si esta sesión no tiene esas herramientas o corre en la nube, para y dilo en la primera línea, con lo que falta activar. Sin claves de API ni conectores.
 
 ## Qué hacer
-1. Pendientes: las carpetas de `largos/` y `shorts/` de este repositorio (https://github.com/rafadaerazo/automatizacion-youtube) que tienen `guion-voces.txt` y no tienen carpeta `voces/`. A 26-12-2026 son, por este orden: `shorts/006-caballo-hans` y `largos/001-robo-gioconda`.
+1. Pendientes: las carpetas de `largos/` y `shorts/` de este repositorio (https://github.com/rafadaerazo/automatizacion-youtube) que tienen `guion-voces.txt` y no tienen carpeta `voces/`. Haz primero `git pull` y empieza por el número más bajo.
 2. Abre una pestaña nueva en https://aistudio.google.com/generate-speech. Usa solo esa página y GitHub. Si pide iniciar sesión, aceptar condiciones o activar la facturación, para y avisa al usuario: lo hace él.
 3. Modo de dos voces: Narrador = Elio, Personaje = Finn (si no está, Enzo). El usuario ya ha elegido Elio: no hace falta muestra ni esperar su sí.
 4. Pega el ESTILO del archivo en las instrucciones y cada bloque como texto, tal cual, sin cambiar ni una palabra. No debe leer en voz alta "Narrador" ni "Personaje".

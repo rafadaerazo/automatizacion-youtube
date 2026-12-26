@@ -4,7 +4,14 @@
  "lineas": [
   {
    "quien": "narrador",
-   "texto": "El caballo más listo de Alemania no sabía sumar. Y aun así, acertaba."
+   "texto": "El caballo más listo de Alemania no sabía sumar. Y aun así, acertaba.",
+   "efectos": [
+    [
+     "crowd/cheer",
+     4.3,
+     0.16
+    ]
+   ]
   },
   {
    "quien": "personaje",
@@ -12,7 +19,34 @@
   },
   {
    "quien": "narrador",
-   "texto": "Cinco golpes con la pata. Y para."
+   "texto": "Cinco golpes con la pata. Y para.",
+   "efectos": [
+    [
+     "hit/wood",
+     0.2,
+     0.4
+    ],
+    [
+     "hit/wood",
+     0.52,
+     0.4
+    ],
+    [
+     "hit/wood",
+     0.84,
+     0.4
+    ],
+    [
+     "hit/wood",
+     1.16,
+     0.4
+    ],
+    [
+     "hit/wood",
+     1.48,
+     0.4
+    ]
+   ]
   },
   {
    "quien": "narrador",
@@ -20,20 +54,147 @@
   },
   {
    "quien": "personaje",
-   "texto": "¿Tres más dos? Catorce... quince... ¡Para, hombre, para!"
+   "texto": "¿Tres más dos? Catorce... quince... ¡Para, hombre, para!",
+   "efectos": [
+    [
+     "hit/wood",
+     0.35,
+     0.22
+    ],
+    [
+     "hit/wood",
+     0.6,
+     0.22
+    ],
+    [
+     "hit/wood",
+     0.85,
+     0.22
+    ],
+    [
+     "hit/wood",
+     1.1,
+     0.22
+    ],
+    [
+     "hit/wood",
+     1.35,
+     0.22
+    ],
+    [
+     "hit/wood",
+     1.7,
+     0.22
+    ],
+    [
+     "hit/wood",
+     2.0,
+     0.22
+    ],
+    [
+     "hit/wood",
+     2.3,
+     0.22
+    ],
+    [
+     "hit/wood",
+     2.66,
+     0.22
+    ],
+    [
+     "hit/wood",
+     2.95,
+     0.22
+    ],
+    [
+     "hit/wood",
+     3.2,
+     0.22
+    ],
+    [
+     "hit/wood",
+     3.45,
+     0.22
+    ],
+    [
+     "hit/wood",
+     3.7,
+     0.22
+    ],
+    [
+     "hit/wood",
+     3.95,
+     0.22
+    ],
+    [
+     "hit/wood",
+     4.2,
+     0.22
+    ],
+    [
+     "hit/wood",
+     4.45,
+     0.22
+    ]
+   ]
   },
   {
    "quien": "narrador",
-   "texto": "Hans no sumaba: miraba a la gente. Al llegar al número bueno, movían un poquito la cabeza, sin darse cuenta. Y él paraba."
+   "texto": "Hans no sumaba: miraba a la gente. Al llegar al número bueno, movían un poquito la cabeza, sin darse cuenta. Y él paraba.",
+   "efectos": [
+    [
+     "hit/wood",
+     2.95,
+     0.25
+    ],
+    [
+     "hit/wood",
+     3.35,
+     0.25
+    ],
+    [
+     "hit/wood",
+     3.75,
+     0.25
+    ],
+    [
+     "hit/wood",
+     4.15,
+     0.25
+    ]
+   ]
   },
   {
    "quien": "narrador",
-   "texto": "O sea, que lo que sabía era leerte a ti. Así que sí: era..."
+   "texto": "O sea, que lo que sabía era leerte a ti. Así que sí: era...",
+   "efectos": [
+    [
+     "horse/neigh",
+     2.2,
+     0.12
+    ]
+   ]
   }
  ],
  "fuentes": [
   "https://en.wikipedia.org/wiki/Clever_Hans",
   "https://gutenberg.org/ebooks/33936",
   "https://www.atlasobscura.com/articles/how-counting-horses-and-reading-dogs-convinced-us-animals-could-think"
- ]
+ ],
+ "publicacion": {
+  "youtube_titulo": "El caballo que acertaba sin saber sumar",
+  "youtube_texto": "Berlín, 1904. Hans, un caballo, contesta a sumas golpeando el suelo con la pata. Y acierta 🐴\n\nSu dueño, Wilhelm von Osten, no hacía trampas: estaba convencido de que le había enseñado matemáticas. Una comisión lo estudió y no encontró ningún truco. Fue el psicólogo Oskar Pfungst quien vio lo que nadie veía, y lo contó en un libro en 1907.\n\nHoy a eso se le llama \"efecto Clever Hans\": dar pistas sin darte cuenta de que las das 👀 Y todavía se tiene en cuenta al diseñar experimentos.\n\n¿Tu perro también te lee la cara? 👇\n\nFuentes:\nhttps://en.wikipedia.org/wiki/Clever_Hans\nhttps://www.atlasobscura.com/articles/how-counting-horses-and-reading-dogs-convinced-us-animals-could-think\n\n#CleverHans #Caballos #Historia #Curiosidades #HistoriasConCafé",
+  "tiktok_texto": "Tres más dos: cinco golpes con la pata. Hasta que le taparon la vista… y se lio 🐴\n\nBerlín, 1904. ¿Tú habrías descubierto el truco? 👀\n\n#CleverHans #Caballos #Historia #Curiosidades #HistoriasConCafé",
+  "facebook_texto": "🐴 Un caballo que sumaba. Bueno… más o menos.\n\nEn 1904, media Alemania hablaba de Hans: le preguntabas una suma y contestaba dando golpes con la pata. Los expertos no encontraban la trampa, y su dueño tampoco sabía que la había 😅\n\n¿Cuál es el animal más listo que has tenido? Te leo 👇\n\n#CleverHans #Historia #Curiosidades #HistoriasConCafé",
+  "etiquetas": [
+   "Clever Hans",
+   "caballo",
+   "Hans el listo",
+   "Berlín",
+   "psicología",
+   "historia",
+   "curiosidades",
+   "1904"
+  ]
+ }
 }
