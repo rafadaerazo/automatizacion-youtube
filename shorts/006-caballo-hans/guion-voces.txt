@@ -3,10 +3,8 @@ Página: https://aistudio.google.com/generate-speech
 
 CÓMO HACERLO
 - Modo de dos voces: Narrador = Elio, Personaje = Finn (alternativa: Enzo).
-- Pega el estilo en las instrucciones y el bloque como texto. Un solo audio, con el nombre: hans.
-- La voz ya está elegida (Elio): no hace falta muestra.
-- No actives la facturación ni aceptes condiciones por el usuario.
-- El usuario arrastra el audio al chat "Automatización YouTube".
+- Un solo audio: 1.
+- Entrega y normas: referencias/VOCES.md
 
 ESTILO
 Español de España, acento peninsular. Un amigo que cuenta una historia increíble en un bar: natural, cercano, ágil, con humor. Que no suene a anuncio ni a locutor de documental. El Personaje es el dueño del caballo, exagerado y teatral. La última frase queda en el aire, sin cerrar la entonación.

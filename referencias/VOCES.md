@@ -1,0 +1,21 @@
+# Encargo para una sesión LOCAL en el PC del usuario: sacar las voces de Google
+
+Hace falta Claude in Chrome. Si esta sesión no tiene esas herramientas o corre en la nube, para y dilo en la primera línea, con lo que falta activar. Sin claves de API ni conectores.
+
+## Qué hacer
+1. Pendientes: las carpetas de `largos/` y `shorts/` de este repositorio (https://github.com/rafadaerazo/automatizacion-youtube) que tienen `guion-voces.txt` y no tienen carpeta `voces/`. A 26-12-2026 son, por este orden: `shorts/006-caballo-hans` y `largos/001-robo-gioconda`.
+2. Abre una pestaña nueva en https://aistudio.google.com/generate-speech. Usa solo esa página y GitHub. Si pide iniciar sesión, aceptar condiciones o activar la facturación, para y avisa al usuario: lo hace él.
+3. Modo de dos voces: Narrador = Elio, Personaje = Finn (si no está, Enzo). El usuario ya ha elegido Elio: no hace falta muestra ni esperar su sí.
+4. Pega el ESTILO del archivo en las instrucciones y cada bloque como texto, tal cual, sin cambiar ni una palabra. No debe leer en voz alta "Narrador" ni "Personaje".
+5. Genera y descarga un audio por bloque: `1`, `2`, `3`... (en un short, `1`). Comprueba que cada archivo existe y que dura más o menos lo que toca: unas 15 letras por segundo. Si sale cortado, repítelo.
+6. Si llegas al límite gratuito de Google, para, entrega lo que haya y di cuándo se puede seguir.
+
+## Cómo entregarlos
+Guárdalos en la carpeta `voces/` del vídeo (por ejemplo, `shorts/006-caballo-hans/voces/1.wav`), en la rama `main`:
+- con git, si este PC puede subir a ese repositorio;
+- si no, con Chrome: `https://github.com/rafadaerazo/automatizacion-youtube/upload/main/CARPETA/voces`, con la sesión de GitHub del usuario ya abierta;
+- si tampoco, déjalos en Descargas y pide al usuario que los arrastre al chat "Automatización YouTube".
+
+El repositorio es público: sube solo los audios. No toques `cola/`, los guiones ni nada más, y no publiques vídeos: del montaje y la publicación se encarga el chat "Automatización YouTube".
+
+Al acabar, di qué audios has subido y cuánto dura cada uno.

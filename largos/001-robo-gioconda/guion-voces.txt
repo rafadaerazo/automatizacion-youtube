@@ -4,10 +4,9 @@ Página: https://aistudio.google.com/generate-speech
 CÓMO HACERLO
 - Modo de dos voces: Narrador = Elio, Personaje = Finn (alternativa: Enzo).
 - Pega el estilo en las instrucciones y cada bloque como texto.
-- Primero solo la MUESTRA. Los siete bloques, cuando el usuario haya dado el sí a la voz.
-- Un audio por bloque, con estos nombres: muestra, 1, 2, 3, 4, 5, 6 y 7.
-- No actives la facturación ni aceptes condiciones por el usuario.
-- Sube los audios al chat "Automatización YouTube": allí se miden, se cuadran las escenas y se monta el vídeo.
+- El usuario ya ha elegido Elio: salta la MUESTRA y genera los siete bloques.
+- Un audio por bloque: 1, 2, 3, 4, 5, 6 y 7.
+- Entrega y normas: referencias/VOCES.md
 
 ESTILO
 Español de España, acento peninsular. Un amigo que cuenta una historia increíble en un bar: natural, cercano, con humor y pausas antes de los chistes. Que no suene a anuncio ni a locutor de documental. El Personaje habla más exagerado y teatral.
