@@ -59,7 +59,7 @@ Escribe 3 comienzos de tipos distintos y quédate con el más fuerte. Tipos:
   - El usuario no quiere copiar textos ni sacar los audios él: el encargo para una sesión LOCAL en su PC está en `referencias/VOCES.md`, y entrega en la carpeta `voces/` de cada vídeo. Haz `git pull` y mira ahí antes de montar.
   - Él arrastra los audios a este chat: mídelos, cuadra las escenas y monta aquí. La primera vez, muestra corta y esperar su sí.
   - Cuando lleguen: `.cache/venv/bin/python scripts/cuadrar.py CARPETA audio1 audio2...` (un audio por capítulo; un short, uno solo) y luego `scripts/voz.py CARPETA --fondo`. `cuadrar.py` transcribe y avisa con REVISAR de lo mal leído: pide otra toma de ese bloque.
-  - Sin audios a tiempo (PC apagado, límite de Google): voz D, y díselo.
+  - Desde el 27-12-2026, todos los vídeos salen con las voces nuevas (decisión del usuario). La voz D ya no se usa sin preguntarle. Si faltan los audios del día siguiente, avísale la víspera con el mensaje para la sesión de su PC; si aun así no llegan, pregúntale antes de publicar.
 - Otras voces para personajes: `piper:davefx` (CC0), `piper:sharvard` (CC BY 3.0: añadir "Voz: Sharvard corpus, CC BY 3.0" en la descripción si se usa). Nunca clonar la voz de otra persona.
 - Objetos y personajes nuevos que sirvan para otros vídeos, a `lib/m3d.tsx`. Bigotes con puntas, nunca cuadrados. Renderizar 35 s tarda unos 7 minutos: lánzalo en segundo plano.
 
