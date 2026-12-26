@@ -4,3 +4,4 @@ __pycache__/
 *.tmp.mp4
 .env*
 shorts/000-prueba/*.mp4
+largos/*/public/

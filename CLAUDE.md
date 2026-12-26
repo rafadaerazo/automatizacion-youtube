@@ -56,6 +56,7 @@ Escribe 3 comienzos de tipos distintos y quédate con el más fuerte. Tipos:
   - Escribe el guion y prepara `guion-voces.txt` en la carpeta del vídeo (estilo, muestra y bloques; modo de dos voces).
   - Si la app de escritorio está abierta, crea con `start_session` (target `local`) una sesión en su PC que genere los audios con Claude in Chrome; él la inicia con un clic. Si no, pásale el archivo.
   - Él arrastra los audios a este chat: mídelos, cuadra las escenas y monta aquí. La primera vez, muestra corta y esperar su sí.
+  - Cuando lleguen: `.cache/venv/bin/python scripts/cuadrar.py CARPETA audio1 audio2...` (un audio por capítulo; un short, uno solo) y luego `scripts/voz.py CARPETA --fondo`. `cuadrar.py` transcribe y avisa con REVISAR de lo mal leído: pide otra toma de ese bloque.
   - Sin audios a tiempo (PC apagado, límite de Google): voz D, y díselo.
 - Otras voces para personajes: `piper:davefx` (CC0), `piper:sharvard` (CC BY 3.0: añadir "Voz: Sharvard corpus, CC BY 3.0" en la descripción si se usa). Nunca clonar la voz de otra persona.
 - Objetos y personajes nuevos que sirvan para otros vídeos, a `lib/m3d.tsx`. Bigotes con puntas, nunca cuadrados. Renderizar 35 s tarda unos 7 minutos: lánzalo en segundo plano.
@@ -95,6 +96,7 @@ No puedes oír el audio: dilo siempre. Comprueba la voz con un transcriptor (p. 
 - Uno por semana, solo en YouTube: horizontal 1920x1080, unos 8 minutos, hecho entero por Claude igual que los shorts. Se prepara el sábado y sale el domingo a la mejor hora. Mismas normas de datos, voz, revisión y 4 horas de margen.
 - Una sola historia contada a fondo, con giros, escenas propias y una pregunta abierta desde el inicio. Nunca una recopilación de shorts ni relleno para llegar a 8 minutos: si da para 6, que dure 6.
 - Carpeta `largos/NNN-nombre`, reutilizando `lib/` y `scripts/voz.py`. Renderiza por partes en segundo plano y únelas. Antes del render completo, prueba 20 segundos.
+- `scripts/render_largo.sh CARPETA` (una hora o más, en segundo plano; se puede repetir y sigue por donde iba); borrador rápido, con escala 0.5 y otra salida. En `guion.json`: `calma` = capítulos sin percusión; `efectos` admite la palabra en la que suena. `python3 scripts/cola_largo.py CARPETA FECHA` escribe el archivo de `cola/` con los capítulos.
 - GitHub no admite archivos de 100 MB o más: mantén el MP4 por debajo de 95 MB sin que se note en la imagen.
 - YouTube: `type: video`, `privacy: public`, `madeForKids: false`, `EDUCATION`. Descripción con capítulos (el primero en 0:00), fuentes y hashtags. Miniatura horizontal 1280x720, menos de 2 MB; manda también el prompt para Flow.
 - Se sube con la subida propia, así que no gasta publicaciones de Metricool.

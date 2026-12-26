@@ -1,4 +1,5 @@
-"""Genera voz.wav, fondo.wav y tiempos.json de un short. Uso: .cache/venv/bin/python scripts/voz.py shorts/NNN-nombre"""
+"""Genera voz.wav, fondo.wav y tiempos.json de un short. Uso: .cache/venv/bin/python scripts/voz.py shorts/NNN-nombre [--fondo]
+Con --fondo no toca la voz: usa voz.wav y tiempos.json de scripts/cuadrar.py (voces de Google) y solo hace el fondo."""
 import json, pathlib, subprocess, sys, tempfile
 import numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
@@ -32,14 +33,15 @@ def decir(texto, loc, vel, tono):
     c = [x for x in v.synthesize(texto, SynthesisConfig(speaker_id=0 if n == 'sharvard' else None, length_scale=tono / vel, noise_scale=.8, noise_w_scale=.9))]
     return a24(np.concatenate([x.audio_float_array for x in c]), c[0].sample_rate, tono) * .9
 sr, out, T, t = 24000, [], [], 0.0
-for l in g['lineas']:
+solo = '--fondo' in sys.argv
+for l in [] if solo else g['lineas']:
     a = decir(l.get('voz', l['texto']), l.get('locutor', g.get('locutor', 'em_alex')), l.get('velocidad', g.get('velocidad', 1.08)), l.get('tono', g.get('tono', 1)))
     v = np.where(np.abs(a) > .004)[0]
     a = a[max(0, v[0] - int(sr * .06)):v[-1] + int(sr * .1)]
     a = np.concatenate([a, np.zeros(int(sr * l.get('pausa', .14)), dtype=a.dtype)])
     T.append([t, t + len(a) / sr]); t += len(a) / sr; out.append(a)
-sf.write(d / 'public/voz.wav', np.concatenate(out), sr)
-(d / 'src/tiempos.json').write_text(json.dumps(T))
+if solo: T = json.loads((d / 'src/tiempos.json').read_text())
+else: sf.write(d / 'public/voz.wav', np.concatenate(out), sr); (d / 'src/tiempos.json').write_text(json.dumps(T))
 
 # Fondo y efectos sintetizados aquí: sin derechos de terceros
 sr = 44100; D = T[-1][1] + 1.0; n = int(D * sr); t = np.arange(n) / sr; r = np.random.default_rng(3); o = np.zeros(n)
@@ -53,20 +55,25 @@ def snare(d=.09):
 def whoosh(d=.35):
     m = int(d * sr); return np.convolve(r.normal(size=m), np.ones(12) / 12, 'same') * np.sin(np.pi * np.arange(m) / m) ** 2
 b = 60 / g.get('bpm', 104)
+# En los largos, los capítulos de "calma" van sin percusión y el golpe suena solo al cambiar de capítulo
+cap = [l.get('cap') for l in g['lineas']]; calma = [T[i] for i, c in enumerate(cap) if c in g.get('calma', [])]
 for i in range(int((D - 1) / (b / 2))):
     s = i % 8
+    if any(x <= i * b / 2 < y for x, y in calma): continue
     if s in (0, 4): add(drum(), i * b / 2, .30)
     if s in (2, 6, 7): add(snare(), i * b / 2, .05)
 for i, (f, gan) in enumerate([(73.4, .05), (110, .035), (146.8, .02)]):
     o += gan * np.sin(2 * np.pi * f * t) * (.7 + .3 * np.sin(2 * np.pi * .12 * t + i))
 for i, (a, _) in enumerate(T):
+    if i and cap[i] and cap[i] == cap[i - 1]: continue
     if i: add(whoosh(), a - .15, .35)
     add(drum(.5, 52), a + (.35 if i else 0), .45)
 add(drum(.7, 42), T[0][1] - .95, .8)
-# Efectos por frase: "efectos": [["a church bell", 0.4, 0.8]] = petición en inglés o id de earshot, segundos desde el inicio de la frase, volumen
+# Efectos por frase: "efectos": [["a church bell", 0.4, 0.8]] = petición en inglés o id de earshot, segundos desde el inicio de la frase (o la palabra en la que suena), volumen
 with tempfile.TemporaryDirectory() as tmp:
-    for l, (a, _) in zip(g['lineas'], T):
+    for l, (a, z) in zip(g['lineas'], T):
         for j, (que, en, gan) in enumerate(l.get('efectos', [])):
+            if isinstance(en, str): en = l['texto'].index(en) / len(l['texto']) * (z - a)
             f = f'{tmp}/{a:.2f}-{j}.wav'; ident = '/' in que and ' ' not in que
             x = subprocess.run([sys.executable, '-m', 'earshot', 'make', *(['--sound'] if ident else []), que, '-o', f], capture_output=True, text=True)
             if x.returncode: sys.exit(f'Efecto "{que}": {x.stderr or x.stdout}')

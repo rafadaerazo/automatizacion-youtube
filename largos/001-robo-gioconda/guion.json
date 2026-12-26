@@ -1,4 +1,11 @@
 {
+ "locutor": "google:Elio",
+ "bpm": 100,
+ "calma": [
+  "LA PARED VACÍA",
+  "EL LADRÓN, EN CASA",
+  "¿POR QUÉ LO HIZO?"
+ ],
  "lineas": [
   {
    "cap": "EL HUECO",
@@ -13,7 +20,14 @@
   {
    "cap": "EL HUECO",
    "quien": "guardia",
-   "texto": "Pues ahí, donde siempre... Ay, madre."
+   "texto": "Pues ahí, donde siempre... Ay, madre.",
+   "efectos": [
+    [
+     "gasp/breath",
+     "Ay",
+     0.35
+    ]
+   ]
   },
   {
    "cap": "EL HUECO",
@@ -48,7 +62,19 @@
   {
    "cap": "EL ROBO",
    "quien": "narrador",
-   "texto": "El caso es que entra en la sala y no hay nadie. Descuelga el cuadro, se mete en una escalera y le quita el marco."
+   "texto": "El caso es que entra en la sala y no hay nadie. Descuelga el cuadro, se mete en una escalera y le quita el marco.",
+   "efectos": [
+    [
+     "step/floorboard",
+     0.3,
+     0.4
+    ],
+    [
+     "step/floorboard",
+     0.9,
+     0.4
+    ]
+   ]
   },
   {
    "cap": "EL ROBO",
@@ -63,17 +89,48 @@
   {
    "cap": "EL ROBO",
    "quien": "narrador",
-   "texto": "Baja las escaleras. Llega a la puerta. Y la puerta... está cerrada con llave."
+   "texto": "Baja las escaleras. Llega a la puerta. Y la puerta... está cerrada con llave.",
+   "efectos": [
+    [
+     "step/floorboard",
+     0.4,
+     0.4
+    ],
+    [
+     "step/floorboard",
+     0.9,
+     0.4
+    ]
+   ]
   },
   {
    "cap": "EL ROBO",
    "quien": "peruggia",
-   "texto": "No, no, no, no..."
+   "texto": "No, no, no, no...",
+   "efectos": [
+    [
+     "knock/door",
+     0.1,
+     0.3
+    ]
+   ]
   },
   {
    "cap": "EL ROBO",
    "quien": "narrador",
-   "texto": "Saca un destornillador y desmonta el pomo. Nada. La puerta sigue cerrada. Y entonces oye pasos."
+   "texto": "Saca un destornillador y desmonta el pomo. Nada. La puerta sigue cerrada. Y entonces oye pasos.",
+   "efectos": [
+    [
+     "hit/wood",
+     "Nada",
+     0.4
+    ],
+    [
+     "step/heels",
+     "pasos",
+     0.4
+    ]
+   ]
   },
   {
    "cap": "EL ROBO",
@@ -93,7 +150,14 @@
   {
    "cap": "EL ROBO",
    "quien": "narrador",
-   "texto": "Era un fontanero del Louvre. Lo tomó por un compañero, y le abrió la puerta."
+   "texto": "Era un fontanero del Louvre. Lo tomó por un compañero, y le abrió la puerta.",
+   "efectos": [
+    [
+     "door/opening",
+     "le abrió",
+     0.45
+    ]
+   ]
   },
   {
    "cap": "EL ROBO",
@@ -103,7 +167,14 @@
   {
    "cap": "LA PARED VACÍA",
    "quien": "narrador",
-   "texto": "El martes salta la alarma. Cierran el museo una semana y lo registran entero. Aparece el marco. La señora, no."
+   "texto": "El martes salta la alarma. Cierran el museo una semana y lo registran entero. Aparece el marco. La señora, no.",
+   "efectos": [
+    [
+     "whistle/referee",
+     "alarma",
+     0.2
+    ]
+   ]
   },
   {
    "cap": "LA PARED VACÍA",
@@ -128,7 +199,14 @@
   {
    "cap": "LA PARED VACÍA",
    "quien": "narrador",
-   "texto": "Hasta entonces era un cuadro admirado por la gente del arte. Ahora salía en los periódicos de medio mundo."
+   "texto": "Hasta entonces era un cuadro admirado por la gente del arte. Ahora salía en los periódicos de medio mundo.",
+   "efectos": [
+    [
+     "paper/page",
+     "Ahora",
+     0.4
+    ]
+   ]
   },
   {
    "cap": "PICASSO, SOSPECHOSO",
@@ -138,7 +216,14 @@
   {
    "cap": "PICASSO, SOSPECHOSO",
    "quien": "narrador",
-   "texto": "Un antiguo secretario suyo había robado del Louvre unas estatuillas antiguas. ¿Y quién tenía dos de ellas en casa, al fondo de un armario? Un pintor de veintinueve años llamado Pablo Picasso."
+   "texto": "Un antiguo secretario suyo había robado del Louvre unas estatuillas antiguas. ¿Y quién tenía dos de ellas en casa, al fondo de un armario? Un pintor de veintinueve años llamado Pablo Picasso.",
+   "efectos": [
+    [
+     "door/creak",
+     "al fondo",
+     0.25
+    ]
+   ]
   },
   {
    "cap": "PICASSO, SOSPECHOSO",
@@ -158,7 +243,14 @@
   {
    "cap": "PICASSO, SOSPECHOSO",
    "quien": "narrador",
-   "texto": "La charla me la invento. El plan, no: pensaron en tirarlas al Sena, y al final se echaron atrás. Las entregaron a un periódico."
+   "texto": "La charla me la invento. El plan, no: pensaron en tirarlas al Sena, y al final se echaron atrás. Las entregaron a un periódico.",
+   "efectos": [
+    [
+     "paper/page",
+     "Las entregaron",
+     0.4
+    ]
+   ]
   },
   {
    "cap": "PICASSO, SOSPECHOSO",
@@ -168,7 +260,14 @@
   {
    "cap": "PICASSO, SOSPECHOSO",
    "quien": "juez",
-   "texto": "¿Conoce usted a este hombre?"
+   "texto": "¿Conoce usted a este hombre?",
+   "efectos": [
+    [
+     "gavel/strike",
+     0.05,
+     0.4
+    ]
+   ]
   },
   {
    "cap": "PICASSO, SOSPECHOSO",
@@ -188,12 +287,26 @@
   {
    "cap": "EL LADRÓN, EN CASA",
    "quien": "narrador",
-   "texto": "¿Y Peruggia, mientras tanto? Pues en París. En su habitación. Con la Gioconda en un baúl de doble fondo."
+   "texto": "¿Y Peruggia, mientras tanto? Pues en París. En su habitación. Con la Gioconda en un baúl de doble fondo.",
+   "efectos": [
+    [
+     "door/creak",
+     "Con la",
+     0.25
+    ]
+   ]
   },
   {
    "cap": "EL LADRÓN, EN CASA",
    "quien": "narrador",
-   "texto": "Como había trabajado en el museo, la policía habló con él. Lo interrogaron, y no les pareció sospechoso."
+   "texto": "Como había trabajado en el museo, la policía habló con él. Lo interrogaron, y no les pareció sospechoso.",
+   "efectos": [
+    [
+     "knock/door",
+     0.2,
+     0.4
+    ]
+   ]
   },
   {
    "cap": "EL LADRÓN, EN CASA",
@@ -228,7 +341,14 @@
   {
    "cap": "FLORENCIA",
    "quien": "narrador",
-   "texto": "Noviembre de 1913. Un anticuario de Florencia, Alfredo Geri, recibe una carta. Alguien dice que tiene la Gioconda. Y firma: Leonardo."
+   "texto": "Noviembre de 1913. Un anticuario de Florencia, Alfredo Geri, recibe una carta. Alguien dice que tiene la Gioconda. Y firma: Leonardo.",
+   "efectos": [
+    [
+     "paper/tear",
+     "recibe",
+     0.3
+    ]
+   ]
   },
   {
    "cap": "FLORENCIA",
@@ -243,7 +363,19 @@
   {
    "cap": "FLORENCIA",
    "quien": "narrador",
-   "texto": "Peruggia cierra la puerta, abre el baúl, saca los trastos, levanta el doble fondo... y ahí está. Sonriendo."
+   "texto": "Peruggia cierra la puerta, abre el baúl, saca los trastos, levanta el doble fondo... y ahí está. Sonriendo.",
+   "efectos": [
+    [
+     "door/shut",
+     0.3,
+     0.35
+    ],
+    [
+     "door/creak",
+     "abre el",
+     0.25
+    ]
+   ]
   },
   {
    "cap": "FLORENCIA",
@@ -258,7 +390,14 @@
   {
    "cap": "FLORENCIA",
    "quien": "narrador",
-   "texto": "Le dicen que tienen que llevársela al museo, para comprobar que es auténtica. Y él acepta. Poco después, llaman a la puerta. Era la policía."
+   "texto": "Le dicen que tienen que llevársela al museo, para comprobar que es auténtica. Y él acepta. Poco después, llaman a la puerta. Era la policía.",
+   "efectos": [
+    [
+     "knock/door",
+     "llaman",
+     0.45
+    ]
+   ]
   },
   {
    "cap": "FLORENCIA",
@@ -278,7 +417,14 @@
   {
    "cap": "¿POR QUÉ LO HIZO?",
    "quien": "juez",
-   "texto": "¿Y por eso intentó usted venderla?"
+   "texto": "¿Y por eso intentó usted venderla?",
+   "efectos": [
+    [
+     "gavel/strike",
+     0.05,
+     0.4
+    ]
+   ]
   },
   {
    "cap": "¿POR QUÉ LO HIZO?",
@@ -298,7 +444,14 @@
   {
    "cap": "¿POR QUÉ LO HIZO?",
    "quien": "narrador",
-   "texto": "El cuadro se paseó por Italia como una estrella, y en enero de 1914 volvió a París. En los dos primeros días fueron a verla unas cien mil personas."
+   "texto": "El cuadro se paseó por Italia como una estrella, y en enero de 1914 volvió a París. En los dos primeros días fueron a verla unas cien mil personas.",
+   "efectos": [
+    [
+     "crowd/cheer",
+     0.4,
+     0.2
+    ]
+   ]
   },
   {
    "cap": "¿POR QUÉ LO HIZO?",
@@ -308,7 +461,19 @@
   {
    "cap": "¿POR QUÉ LO HIZO?",
    "quien": "narrador",
-   "texto": "Así que, si algún día vas al Louvre, y no ves nada porque tienes doscientos móviles delante... ya sabes a quién darle las gracias."
+   "texto": "Así que, si algún día vas al Louvre, y no ves nada porque tienes doscientos móviles delante... ya sabes a quién darle las gracias.",
+   "efectos": [
+    [
+     "shutter/dslr",
+     "doscientos",
+     0.35
+    ],
+    [
+     "shutter/film",
+     "móviles",
+     0.35
+    ]
+   ]
   },
   {
    "cap": "¿POR QUÉ LO HIZO?",
@@ -323,5 +488,21 @@
   "https://www.theartnewspaper.com/2024/02/06/missing-mona-lisa-the-story-behind-the-1911-theft",
   "https://slate.com/human-interest/2011/08/who-stole-the-mona-lisa-the-world-s-most-famous-art-heist-100-years-on.html",
   "https://en.wikipedia.org/wiki/Eduardo_de_Valfierno"
- ]
+ ],
+ "publicacion": {
+  "youtube_titulo": "El hombre que se llevó la Gioconda debajo de la bata",
+  "youtube_texto": "Un lunes de agosto de 1911, un hombre descolgó la Gioconda, se la metió debajo de la bata y salió del Louvre. Y en el museo tardaron un día entero en darse cuenta 🖼️\n\nLo que vino después es todavía más raro: colas para ver una pared vacía, un poeta detenido, Picasso declarando muerto de miedo... y el cuadro más buscado del mundo en el fondo de un baúl 🧳\n\n{CAPITULOS}\n\nQué es seguro y qué no: el robo, la detención de Apollinaire, la carta firmada \"Leonardo\" y la condena están documentados. Cómo entró Peruggia en el museo tiene dos versiones, y lo del pulgar izquierdo es el relato más repetido. Lo del marqués argentino sale de un artículo de 1932 y nadie lo ha probado. Los diálogos son inventados, para contarlo mejor ☕\n\n¿Tú habrías sospechado del señor de la bata? 👇\n\nFuentes:\n{FUENTES}\n\n#Gioconda #Louvre #Historia #Picasso #HistoriasConCafé",
+  "etiquetas": [
+   "Gioconda",
+   "Mona Lisa",
+   "robo de la Gioconda",
+   "Vincenzo Peruggia",
+   "Louvre",
+   "Picasso",
+   "Apollinaire",
+   "historia",
+   "curiosidades",
+   "Leonardo da Vinci"
+  ]
+ }
 }
