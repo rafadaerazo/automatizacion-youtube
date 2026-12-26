@@ -52,6 +52,7 @@ Escribe 3 comienzos de tipos distintos y quédate con el más fuerte. Tipos:
   - Mezcla frases de 2-4 palabras con otras de 12-15. Las que van seguidas, juntas en la misma línea para que la entonación no se corte.
   - `pausa` por línea (segundos): 0.03-0.08 si la idea sigue, 0.3-0.5 antes del chiste o del dato fuerte. `velocidad` por línea: 1.05 en lo serio, 1.2 en lo atropellado.
   - Genera 2 versiones de las frases que salgan raras al transcribirlas y quédate con la mejor.
+- Voces de Google (petición del usuario, 26-12-2026: le parecen más humanas y quiere diálogos entre personajes). Van con la API de Gemini (`generativelanguage.googleapis.com`, cabecera `x-goog-api-key`). Pendiente de que guarde la clave en los ajustes del entorno; sin facturación, para que no cobre. Antes de adoptarlas: enviarle muestras para que elija y comprobar el límite gratuito diario. Hasta entonces, la voz D.
 - Otras voces para personajes: `piper:davefx` (CC0), `piper:sharvard` (CC BY 3.0: añadir "Voz: Sharvard corpus, CC BY 3.0" en la descripción si se usa). Nunca clonar la voz de otra persona.
 - Objetos y personajes nuevos que sirvan para otros vídeos, a `lib/m3d.tsx`. Bigotes con puntas, nunca cuadrados. Renderizar 35 s tarda unos 7 minutos: lánzalo en segundo plano.
 

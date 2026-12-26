@@ -1,0 +1,327 @@
+{
+ "lineas": [
+  {
+   "cap": "EL HUECO",
+   "quien": "narrador",
+   "texto": "París, 1911. Un pintor llega al Louvre, monta el caballete, levanta la vista... y en la pared solo hay cuatro ganchos."
+  },
+  {
+   "cap": "EL HUECO",
+   "quien": "pintor",
+   "texto": "Perdone... ¿y la Gioconda?"
+  },
+  {
+   "cap": "EL HUECO",
+   "quien": "guardia",
+   "texto": "Pues ahí, donde siempre... Ay, madre."
+  },
+  {
+   "cap": "EL HUECO",
+   "quien": "narrador",
+   "texto": "La Gioconda llevaba desaparecida desde el día anterior. Y nadie se había dado cuenta."
+  },
+  {
+   "cap": "EL HUECO",
+   "quien": "narrador",
+   "texto": "La policía la buscó más de dos años. Detuvo a un poeta. Interrogó a Picasso. Y al ladrón lo tuvo delante, le hizo unas preguntas... y se despidió de él."
+  },
+  {
+   "cap": "EL HUECO",
+   "quien": "narrador",
+   "texto": "¿Quién era? ¿Y cómo sale uno del Louvre con la Gioconda debajo de la ropa?"
+  },
+  {
+   "cap": "EL ROBO",
+   "quien": "narrador",
+   "texto": "Lunes, 21 de agosto. Los lunes, el museo cierra. Dentro solo quedan empleados, obreros... y un señor bajito con una bata blanca."
+  },
+  {
+   "cap": "EL ROBO",
+   "quien": "narrador",
+   "texto": "Se llama Vincenzo Peruggia, es italiano, y había trabajado allí. De hecho, probablemente ayudó a montar la vitrina que protegía el cuadro. O sea, que la abría con los ojos cerrados."
+  },
+  {
+   "cap": "EL ROBO",
+   "quien": "narrador",
+   "texto": "¿Cómo entró? Hay dos versiones. Una dice que pasó la noche escondido en un armario. La otra, la suya, que entró por la mañana, saludando, como uno más."
+  },
+  {
+   "cap": "EL ROBO",
+   "quien": "narrador",
+   "texto": "El caso es que entra en la sala y no hay nadie. Descuelga el cuadro, se mete en una escalera y le quita el marco."
+  },
+  {
+   "cap": "EL ROBO",
+   "quien": "narrador",
+   "texto": "Y ojo, que esto no es un lienzo que se enrolla. La Gioconda es una tabla de madera."
+  },
+  {
+   "cap": "EL ROBO",
+   "quien": "peruggia",
+   "texto": "Vale. Debajo de la bata. Con naturalidad."
+  },
+  {
+   "cap": "EL ROBO",
+   "quien": "narrador",
+   "texto": "Baja las escaleras. Llega a la puerta. Y la puerta... está cerrada con llave."
+  },
+  {
+   "cap": "EL ROBO",
+   "quien": "peruggia",
+   "texto": "No, no, no, no..."
+  },
+  {
+   "cap": "EL ROBO",
+   "quien": "narrador",
+   "texto": "Saca un destornillador y desmonta el pomo. Nada. La puerta sigue cerrada. Y entonces oye pasos."
+  },
+  {
+   "cap": "EL ROBO",
+   "quien": "fontanero",
+   "texto": "¡Buenas! ¿Se ha quedado encerrado?"
+  },
+  {
+   "cap": "EL ROBO",
+   "quien": "peruggia",
+   "texto": "Es que... no hay pomo."
+  },
+  {
+   "cap": "EL ROBO",
+   "quien": "fontanero",
+   "texto": "Qué desastre de museo. Espere, que le abro."
+  },
+  {
+   "cap": "EL ROBO",
+   "quien": "narrador",
+   "texto": "Era un fontanero del Louvre. Lo tomó por un compañero, y le abrió la puerta."
+  },
+  {
+   "cap": "EL ROBO",
+   "quien": "narrador",
+   "texto": "Y así salió a la calle el retrato más famoso del mundo. Bueno... más famoso, todavía no. Eso viene ahora."
+  },
+  {
+   "cap": "LA PARED VACÍA",
+   "quien": "narrador",
+   "texto": "El martes salta la alarma. Cierran el museo una semana y lo registran entero. Aparece el marco. La señora, no."
+  },
+  {
+   "cap": "LA PARED VACÍA",
+   "quien": "narrador",
+   "texto": "Y pasa algo rarísimo. Cuando el Louvre vuelve a abrir, la gente hace cola... para ver el hueco."
+  },
+  {
+   "cap": "LA PARED VACÍA",
+   "quien": "senora",
+   "texto": "Disculpe, ¿la cola para no ver la Gioconda?"
+  },
+  {
+   "cap": "LA PARED VACÍA",
+   "quien": "guardia",
+   "texto": "Es esta, señora. Al fondo, a la derecha, no hay nada."
+  },
+  {
+   "cap": "LA PARED VACÍA",
+   "quien": "narrador",
+   "texto": "Miles de personas mirando una pared. Cuentan que entre ellas estaba Franz Kafka. Que, sinceramente, no podía faltar."
+  },
+  {
+   "cap": "LA PARED VACÍA",
+   "quien": "narrador",
+   "texto": "Hasta entonces era un cuadro admirado por la gente del arte. Ahora salía en los periódicos de medio mundo."
+  },
+  {
+   "cap": "PICASSO, SOSPECHOSO",
+   "quien": "narrador",
+   "texto": "La policía necesitaba un culpable. Y lo que encontró fue un poeta: Guillaume Apollinaire."
+  },
+  {
+   "cap": "PICASSO, SOSPECHOSO",
+   "quien": "narrador",
+   "texto": "Un antiguo secretario suyo había robado del Louvre unas estatuillas antiguas. ¿Y quién tenía dos de ellas en casa, al fondo de un armario? Un pintor de veintinueve años llamado Pablo Picasso."
+  },
+  {
+   "cap": "PICASSO, SOSPECHOSO",
+   "quien": "picasso",
+   "texto": "Tenemos que tirarlas al río."
+  },
+  {
+   "cap": "PICASSO, SOSPECHOSO",
+   "quien": "apollinaire",
+   "texto": "¿Al Sena?"
+  },
+  {
+   "cap": "PICASSO, SOSPECHOSO",
+   "quien": "picasso",
+   "texto": "No, al Guadalquivir. ¡Claro que al Sena!"
+  },
+  {
+   "cap": "PICASSO, SOSPECHOSO",
+   "quien": "narrador",
+   "texto": "La charla me la invento. El plan, no: pensaron en tirarlas al Sena, y al final se echaron atrás. Las entregaron a un periódico."
+  },
+  {
+   "cap": "PICASSO, SOSPECHOSO",
+   "quien": "narrador",
+   "texto": "Dio igual. El siete de septiembre detienen a Apollinaire, y llaman a Picasso a declarar."
+  },
+  {
+   "cap": "PICASSO, SOSPECHOSO",
+   "quien": "juez",
+   "texto": "¿Conoce usted a este hombre?"
+  },
+  {
+   "cap": "PICASSO, SOSPECHOSO",
+   "quien": "picasso",
+   "texto": "No lo he visto en mi vida."
+  },
+  {
+   "cap": "PICASSO, SOSPECHOSO",
+   "quien": "apollinaire",
+   "texto": "¡Pablo!"
+  },
+  {
+   "cap": "PICASSO, SOSPECHOSO",
+   "quien": "narrador",
+   "texto": "Eran íntimos amigos. Lo negó, según cuentan, muerto de miedo. Al final los soltaron a los dos: del cuadro no sabían nada."
+  },
+  {
+   "cap": "EL LADRÓN, EN CASA",
+   "quien": "narrador",
+   "texto": "¿Y Peruggia, mientras tanto? Pues en París. En su habitación. Con la Gioconda en un baúl de doble fondo."
+  },
+  {
+   "cap": "EL LADRÓN, EN CASA",
+   "quien": "narrador",
+   "texto": "Como había trabajado en el museo, la policía habló con él. Lo interrogaron, y no les pareció sospechoso."
+  },
+  {
+   "cap": "EL LADRÓN, EN CASA",
+   "quien": "policia",
+   "texto": "¿Ha visto usted algo raro?"
+  },
+  {
+   "cap": "EL LADRÓN, EN CASA",
+   "quien": "peruggia",
+   "texto": "¿Yo? Nada. Nada de nada."
+  },
+  {
+   "cap": "EL LADRÓN, EN CASA",
+   "quien": "policia",
+   "texto": "Pues muchas gracias. Bonito baúl."
+  },
+  {
+   "cap": "EL LADRÓN, EN CASA",
+   "quien": "narrador",
+   "texto": "Lo del baúl es broma. Lo de la huella, no: en el cristal de la vitrina había una huella del ladrón. Y él estaba fichado."
+  },
+  {
+   "cap": "EL LADRÓN, EN CASA",
+   "quien": "narrador",
+   "texto": "¿Entonces? Pues, según la versión más repetida, la huella era del pulgar izquierdo. Y en el archivo solo guardaban las de la mano derecha."
+  },
+  {
+   "cap": "EL LADRÓN, EN CASA",
+   "quien": "narrador",
+   "texto": "Así que durante dos años, el cuadro más buscado del mundo estuvo debajo de unos zapatos viejos y unas herramientas... a la espera."
+  },
+  {
+   "cap": "FLORENCIA",
+   "quien": "narrador",
+   "texto": "Noviembre de 1913. Un anticuario de Florencia, Alfredo Geri, recibe una carta. Alguien dice que tiene la Gioconda. Y firma: Leonardo."
+  },
+  {
+   "cap": "FLORENCIA",
+   "quien": "geri",
+   "texto": "Leonardo. Claro que sí. Y yo soy Miguel Ángel."
+  },
+  {
+   "cap": "FLORENCIA",
+   "quien": "narrador",
+   "texto": "Pero por si acaso, avisa al director de la Galería de los Uffizi, y quedan con él en un hotel."
+  },
+  {
+   "cap": "FLORENCIA",
+   "quien": "narrador",
+   "texto": "Peruggia cierra la puerta, abre el baúl, saca los trastos, levanta el doble fondo... y ahí está. Sonriendo."
+  },
+  {
+   "cap": "FLORENCIA",
+   "quien": "geri",
+   "texto": "Es... es ella."
+  },
+  {
+   "cap": "FLORENCIA",
+   "quien": "peruggia",
+   "texto": "Ya les dije que era ella."
+  },
+  {
+   "cap": "FLORENCIA",
+   "quien": "narrador",
+   "texto": "Le dicen que tienen que llevársela al museo, para comprobar que es auténtica. Y él acepta. Poco después, llaman a la puerta. Era la policía."
+  },
+  {
+   "cap": "FLORENCIA",
+   "quien": "narrador",
+   "texto": "El hotel, por cierto, acabó cambiándose el nombre. Se puso: La Gioconda."
+  },
+  {
+   "cap": "¿POR QUÉ LO HIZO?",
+   "quien": "narrador",
+   "texto": "En el juicio, Peruggia lo tenía clarísimo: él no era un ladrón, era un patriota. Quería devolver a Italia lo que Napoleón le había robado."
+  },
+  {
+   "cap": "¿POR QUÉ LO HIZO?",
+   "quien": "narrador",
+   "texto": "Bonito. Solo hay un problema: Napoleón no la robó. El propio Leonardo se la llevó a Francia, y acabó en manos del rey, casi tres siglos antes de Napoleón."
+  },
+  {
+   "cap": "¿POR QUÉ LO HIZO?",
+   "quien": "juez",
+   "texto": "¿Y por eso intentó usted venderla?"
+  },
+  {
+   "cap": "¿POR QUÉ LO HIZO?",
+   "quien": "peruggia",
+   "texto": "Bueno... los gastos."
+  },
+  {
+   "cap": "¿POR QUÉ LO HIZO?",
+   "quien": "narrador",
+   "texto": "Le cayó un año y quince días. Luego se lo rebajaron, y salió a los siete meses."
+  },
+  {
+   "cap": "¿POR QUÉ LO HIZO?",
+   "quien": "narrador",
+   "texto": "Y seguro que has oído la otra versión: que detrás había un marqués argentino que vendió seis copias falsas. Es una historia estupenda. Pero sale de un artículo de 1932, y nadie ha encontrado pruebas. Ni siquiera de que el marqués existiera."
+  },
+  {
+   "cap": "¿POR QUÉ LO HIZO?",
+   "quien": "narrador",
+   "texto": "El cuadro se paseó por Italia como una estrella, y en enero de 1914 volvió a París. En los dos primeros días fueron a verla unas cien mil personas."
+  },
+  {
+   "cap": "¿POR QUÉ LO HIZO?",
+   "quien": "narrador",
+   "texto": "Peruggia quiso llevarse la Gioconda a casa. Y lo que consiguió fue que medio mundo quisiera ir a verla a París."
+  },
+  {
+   "cap": "¿POR QUÉ LO HIZO?",
+   "quien": "narrador",
+   "texto": "Así que, si algún día vas al Louvre, y no ves nada porque tienes doscientos móviles delante... ya sabes a quién darle las gracias."
+  },
+  {
+   "cap": "¿POR QUÉ LO HIZO?",
+   "quien": "narrador",
+   "texto": "¿Tú habrías sospechado del señor de la bata? Te leo en los comentarios."
+  }
+ ],
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Vincenzo_Peruggia",
+  "https://www.thecollector.com/man-who-stole-mona-lisa-vincenzo-peruggia/",
+  "https://www.history.com/articles/the-heist-that-made-the-mona-lisa-famous",
+  "https://www.theartnewspaper.com/2024/02/06/missing-mona-lisa-the-story-behind-the-1911-theft",
+  "https://slate.com/human-interest/2011/08/who-stole-the-mona-lisa-the-world-s-most-famous-art-heist-100-years-on.html",
+  "https://en.wikipedia.org/wiki/Eduardo_de_Valfierno"
+ ]
+}
