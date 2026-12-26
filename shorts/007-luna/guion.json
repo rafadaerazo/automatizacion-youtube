@@ -9,7 +9,14 @@
   },
   {
    "quien": "narrador",
-   "texto": "Primero, cabras azules con un cuerno. Luego, castores a dos patas."
+   "texto": "Primero, cabras azules con un cuerno. Luego, castores a dos patas.",
+   "efectos": [
+    [
+     "goat/bleat",
+     1.0,
+     0.14
+    ]
+   ]
   },
   {
    "quien": "personaje",
@@ -25,11 +32,25 @@
   },
   {
    "quien": "personaje",
-   "texto": "¿Que yo he visto qué?"
+   "texto": "¿Que yo he visto qué?",
+   "efectos": [
+    [
+     "gasp/breath",
+     0.0,
+     0.25
+    ]
+   ]
   },
   {
    "quien": "narrador",
-   "texto": "Cuentan que hasta unos sabios de Yale fueron a pedir los papeles. No había papeles."
+   "texto": "Cuentan que hasta unos sabios de Yale fueron a pedir los papeles. No había papeles.",
+   "efectos": [
+    [
+     "bell/desk",
+     0.35,
+     0.18
+    ]
+   ]
   },
   {
    "quien": "narrador",
@@ -40,5 +61,21 @@
   "https://en.wikipedia.org/wiki/Great_Moon_Hoax",
   "https://www.history.com/this-day-in-history/august-25/the-great-moon-hoax",
   "https://blogs.loc.gov/folklife/2014/08/the-great-moon-hoax/"
- ]
+ ],
+ "publicacion": {
+  "youtube_titulo": "El bulo de la Luna que se tragó Nueva York",
+  "youtube_texto": "Nueva York, agosto de 1835. El periódico The Sun publica que han visto vida en la Luna: bisontes, castores a dos patas y hombres murciélago 🌙🦇\n\nTodo iba firmado con el nombre de un científico de verdad, John Herschel, que estaba en Sudáfrica y no pintaba nada en la historia. Al principio le hizo gracia. En 1837 ya se quejaba por carta de que no paraban de darle la lata con el bulo 😅\n\nEl autor, según casi todas las fuentes, fue el periodista Richard Adams Locke. ¿Se lo creyó todo el mundo? No: hubo periódicos que se burlaron. Y lo de los sabios de Yale se cuenta mucho, pero puede tener parte de leyenda.\n\nHoy es el Día de los Inocentes: ¿cuál es la mejor que te han colado? 👇\n\nFuentes:\nhttps://en.wikipedia.org/wiki/Great_Moon_Hoax\nhttps://www.history.com/this-day-in-history/august-25/the-great-moon-hoax\n\n#GranBuloDeLaLuna #DíaDeLosInocentes #Historia #Curiosidades #HistoriasConCafé",
+  "tiktok_texto": "Hombres murciélago en la Luna. Lo ponía en el periódico, así que verdad sería 🦇🌙\n\nNueva York, 1835. Y hoy, 28 de diciembre… ¿te la han colado ya? 👀\n\n#DíaDeLosInocentes #Luna #Historia #Curiosidades #HistoriasConCafé",
+  "facebook_texto": "🌙 La mejor inocentada de la historia la publicó un periódico.\n\nEn 1835, The Sun contó que en la Luna vivían hombres murciélago que construían templos. Y mucha gente picó 🦇\n\n¿Cuál es la mejor inocentada que te han hecho? Te leo 👇\n\n#DíaDeLosInocentes #Luna #Historia #Curiosidades #HistoriasConCafé",
+  "etiquetas": [
+   "Great Moon Hoax",
+   "bulo de la Luna",
+   "The Sun",
+   "John Herschel",
+   "Día de los Inocentes",
+   "historia",
+   "curiosidades",
+   "1835"
+  ]
+ }
 }

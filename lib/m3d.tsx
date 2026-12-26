@@ -60,8 +60,8 @@ export const Soldado = (p: THREE.Object3D, o: {piel?: string; ropa?: string; pel
   return {g, cad, cab, gesto: cr2, bi, bd, pi, pd};
 };
 
-export const Oso = (p: THREE.Object3D, o: {gorra?: boolean} = {}) => {
-  const PELO = '#7b4a28', CLARO = '#c08a55';
+export const Oso = (p: THREE.Object3D, o: {gorra?: boolean; pelo?: string; claro?: string; pata?: string} = {}) => {
+  const PELO = o.pelo ?? '#7b4a28', CLARO = o.claro ?? '#c08a55', PATA = o.pata ?? '#5d361c';
   const g = grupo(p), cad = grupo(g, 0, 0.85, 0);
   const tr = pieza(bola(0.78), PELO, 0, 0.62, 0, cad); tr.scale.set(1, 1.22, 0.86);
   const pz = pieza(bola(0.6), CLARO, 0, 0.55, 0.22, cad); pz.scale.set(0.9, 1.1, 0.82);
@@ -71,8 +71,8 @@ export const Oso = (p: THREE.Object3D, o: {gorra?: boolean} = {}) => {
   const n = pieza(bola(0.115, 1), '#17120f', 0, 0.31, 0.8, cab); n.scale.set(1.25, 0.8, 0.7);
   const gesto = cara(cab, 0.555, 0.5, 0.23, 1.15, 0.1, 0.77);
   if (o.gorra) { const q = grupo(cab, 0.04, 0.96, 0.05); q.rotation.z = -0.12; const a = pieza(cil(0.24, 0.36, 0.26, 4), '#7a6f45', 0, 0, 0, q); a.scale.set(0.75, 1, 1.35); a.rotation.y = 0; pieza(caja(0.09, 0.09, 0.03), '#e8c24a', 0, -0.03, 0.42, q); }
-  const bi = extremidad(cad, -0.7, 1.05, 0.23, 0.45, PELO, PELO, '#5d361c'), bd = extremidad(cad, 0.7, 1.05, 0.23, 0.45, PELO, PELO, '#5d361c');
-  const pi = extremidad(g, -0.34, 0.82, 0.27, 0.3, PELO, PELO, '#5d361c', true), pd = extremidad(g, 0.34, 0.82, 0.27, 0.3, PELO, PELO, '#5d361c', true);
+  const bi = extremidad(cad, -0.7, 1.05, 0.23, 0.45, PELO, PELO, PATA), bd = extremidad(cad, 0.7, 1.05, 0.23, 0.45, PELO, PELO, PATA);
+  const pi = extremidad(g, -0.34, 0.82, 0.27, 0.3, PELO, PELO, PATA, true), pd = extremidad(g, 0.34, 0.82, 0.27, 0.3, PELO, PELO, PATA, true);
   return {g, cad, cab, gesto, bi, bd, pi, pd};
 };
 
@@ -252,7 +252,7 @@ export const Trajeado = (p: THREE.Object3D, o: {traje?: string; corbata?: string
     if (n === 'chistera') { pieza(cil(0.7, 0.68, 0.05, 14), '#1b1d22', 0, 0, 0.02, h); pieza(cil(0.5, 0.46, 0.72, 12), '#24262c', 0, 0.38, 0, h); pieza(cil(0.485, 0.49, 0.12, 12), '#b3201d', 0, 0.1, 0, h); } });
   return {...m, hats};
 };
-const viga = (p: THREE.Object3D, a: number[], b: number[], r: number, c: string) => { const A = new THREE.Vector3(...a), B = new THREE.Vector3(...b), d = B.clone().sub(A), m = pieza(caja(r, d.length() + r * 0.5, r), c, 0, 0, 0, p); m.position.copy(A).add(B).multiplyScalar(0.5); m.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.normalize()); return m; };
+export const viga = (p: THREE.Object3D, a: number[], b: number[], r: number, c: string) => { const A = new THREE.Vector3(...a), B = new THREE.Vector3(...b), d = B.clone().sub(A), m = pieza(caja(r, d.length() + r * 0.5, r), c, 0, 0, 0, p); m.position.copy(A).add(B).multiplyScalar(0.5); m.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.normalize()); return m; };
 /** Torre Eiffel de `h` de alto. */
 export const Eiffel = (p: THREE.Object3D, h = 9, c = '#8a5f3d') => {
   const g = grupo(p), Y = [0, 0.09, 0.185, 0.28, 0.375, 0.52, 0.7, 0.9].map((y) => y * h), W = [0.205, 0.165, 0.128, 0.094, 0.07, 0.043, 0.024, 0.012].map((w) => w * h), O = '#6f4a2e';
