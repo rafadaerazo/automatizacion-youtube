@@ -52,7 +52,7 @@ Escribe 3 comienzos de tipos distintos y quédate con el más fuerte. Tipos:
   - Mezcla frases de 2-4 palabras con otras de 12-15. Las que van seguidas, juntas en la misma línea para que la entonación no se corte.
   - `pausa` por línea (segundos): 0.03-0.08 si la idea sigue, 0.3-0.5 antes del chiste o del dato fuerte. `velocidad` por línea: 1.05 en lo serio, 1.2 en lo atropellado.
   - Genera 2 versiones de las frases que salgan raras al transcribirlas y quédate con la mejor.
-- Voces de Google (petición del usuario, 26-12-2026: en cada vídeo, sin API, sin conectores y sin pedirle claves). Se generan en https://aistudio.google.com/generate-speech con su Chrome. Narrador, Elio; alternativas, Finn y Enzo. Este chat corre en la nube y no llega a su Chrome:
+- Voces de Google (petición del usuario, 26-12-2026: en cada vídeo, sin API, sin conectores y sin pedirle claves). Se generan en https://aistudio.google.com/generate-speech con su Chrome. Narrador, Elio (elegida por el usuario el 26-12-2026); personajes, Finn o Enzo. El usuario autorizó ese día usar su PC y su Chrome para sacar las voces cada vez que haga falta. Este chat corre en la nube y no llega a su Chrome:
   - Escribe el guion y prepara `guion-voces.txt` en la carpeta del vídeo (estilo, muestra y bloques; modo de dos voces).
   - Si la app de escritorio está abierta, crea con `start_session` (target `local`) una sesión en su PC que genere los audios con Claude in Chrome; él la inicia con un clic. Si no, pásale el archivo.
   - Él arrastra los audios a este chat: mídelos, cuadra las escenas y monta aquí. La primera vez, muestra corta y esperar su sí.
