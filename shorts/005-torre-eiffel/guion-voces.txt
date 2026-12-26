@@ -1,0 +1,21 @@
+LA TORRE EIFFEL EN VENTA: GUION PARA LAS VOCES (nueva versión del short 005, con otra voz)
+Página: https://aistudio.google.com/generate-speech
+
+CÓMO HACERLO
+- Modo de dos voces: Narrador = Elio, Personaje = Finn (alternativa: Enzo).
+- Un solo audio: 1.
+- Entrega y normas: referencias/VOCES.md
+
+ESTILO
+Español de España, acento peninsular. Un amigo que cuenta una historia increíble en un bar: natural, cercano, ágil, con humor. Pausas cortas. Que no suene a anuncio ni a locutor de documental. El Personaje es un falso jefazo del Gobierno, solemne y exagerado. La última frase termina en alto, como si siguiera.
+
+===== TORRE =====
+Narrador: ¿Cómo vendes la torre Eiffel... si no es tuya?
+Narrador: Fácil: te haces pasar por un jefazo del Gobierno.
+Narrador: Citas a los grandes chatarreros en un hotel de lujo, y sueltas la bomba:
+Personaje: ¡La desmontamos! ¡Se vende como chatarra!
+Narrador: Y cuela, porque mantenerla salía carísimo. Pero el que pica empieza a dudar...
+Narrador: Así que el estafador, Victor Lustig, le pide un soborno.
+Narrador: Y claro, si pide sobornos... ¡es que es funcionario de verdad!
+Narrador: El hombre paga, Lustig sale pitando del país, y la víctima se calla. Por vergüenza, dicen.
+Narrador: Y cuentan que, meses después, volvió a intentarlo. O sea, otra vez:
