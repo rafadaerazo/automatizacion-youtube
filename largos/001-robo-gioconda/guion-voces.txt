@@ -1,0 +1,99 @@
+EL ROBO DE LA GIOCONDA: GUION PARA LAS VOCES
+Página: https://aistudio.google.com/generate-speech
+
+CÓMO HACERLO
+- Modo de dos voces: Narrador = Elio, Personaje = Finn (alternativa: Enzo).
+- Pega el estilo en las instrucciones y cada bloque como texto.
+- Primero solo la MUESTRA. Los siete bloques, cuando el usuario haya dado el sí a la voz.
+- Un audio por bloque, con estos nombres: muestra, 1, 2, 3, 4, 5, 6 y 7.
+- No actives la facturación ni aceptes condiciones por el usuario.
+- Sube los audios al chat "Automatización YouTube": allí se miden, se cuadran las escenas y se monta el vídeo.
+
+ESTILO
+Español de España, acento peninsular. Un amigo que cuenta una historia increíble en un bar: natural, cercano, con humor y pausas antes de los chistes. Que no suene a anuncio ni a locutor de documental. El Personaje habla más exagerado y teatral.
+
+===== MUESTRA =====
+Narrador: Baja las escaleras. Llega a la puerta. Y la puerta... está cerrada con llave.
+Personaje: No, no, no, no...
+Narrador: Saca un destornillador y desmonta el pomo. Nada. La puerta sigue cerrada. Y entonces oye pasos.
+Personaje: ¡Buenas! ¿Se ha quedado encerrado?
+Personaje: Es que... no hay pomo.
+Personaje: Qué desastre de museo. Espere, que le abro.
+Narrador: Era un fontanero del Louvre. Lo tomó por un compañero, y le abrió la puerta.
+
+===== 1. EL HUECO =====
+Narrador: París, 1911. Un pintor llega al Louvre, monta el caballete, levanta la vista... y en la pared solo quedan los ganchos.
+Personaje: Perdone... ¿y la Gioconda?
+Personaje: Pues ahí, donde siempre... Ay, madre.
+Narrador: La Gioconda llevaba desaparecida desde el día anterior. Y nadie se había dado cuenta.
+Narrador: La policía la buscó más de dos años. Detuvo a un poeta. Interrogó a Picasso. Y al ladrón lo tuvo delante, le hizo unas preguntas... y se despidió de él.
+Narrador: ¿Quién era? ¿Y cómo sale uno del Louvre con la Gioconda debajo de la ropa?
+
+===== 2. EL ROBO =====
+Narrador: Lunes, 21 de agosto. Los lunes, el museo cierra. Dentro solo quedan empleados, obreros... y un señor con una bata blanca.
+Narrador: Se llama Vincenzo Peruggia, es italiano, y había trabajado allí. De hecho, probablemente ayudó a montar la vitrina que protegía el cuadro. O sea, que la abría con los ojos cerrados.
+Narrador: ¿Cómo entró? Hay dos versiones. Una dice que pasó la noche escondido en un armario. La otra, la suya, que entró por la mañana, saludando, como uno más.
+Narrador: El caso es que entra en la sala y no hay nadie. Descuelga el cuadro, se mete en una escalera y le quita el marco.
+Narrador: Y ojo, que esto no es un lienzo que se enrolla. La Gioconda es una tabla de madera.
+Personaje: Vale. Debajo de la bata. Con naturalidad.
+Narrador: Baja las escaleras. Llega a la puerta. Y la puerta... está cerrada con llave.
+Personaje: No, no, no, no...
+Narrador: Saca un destornillador y desmonta el pomo. Nada. La puerta sigue cerrada. Y entonces oye pasos.
+Personaje: ¡Buenas! ¿Se ha quedado encerrado?
+Personaje: Es que... no hay pomo.
+Personaje: Qué desastre de museo. Espere, que le abro.
+Narrador: Era un fontanero del Louvre. Lo tomó por un compañero, y le abrió la puerta.
+Narrador: Y así salió a la calle el retrato más famoso del mundo. Bueno... más famoso, todavía no. Eso viene ahora.
+
+===== 3. LA PARED VACÍA =====
+Narrador: El martes salta la alarma. Cierran el museo una semana y lo registran entero. Aparece el marco. La señora, no.
+Narrador: Y pasa algo rarísimo. Cuando el Louvre vuelve a abrir, la gente hace cola... para ver el hueco.
+Personaje: Disculpe, ¿la cola para no ver la Gioconda?
+Personaje: Es esta, señora. Al fondo, a la derecha, no hay nada.
+Narrador: Miles de personas mirando una pared. Cuentan que entre ellas estaba Franz Kafka. Que, sinceramente, no podía faltar.
+Narrador: Hasta entonces era un cuadro admirado por la gente del arte. Ahora salía en los periódicos de medio mundo.
+
+===== 4. PICASSO, SOSPECHOSO =====
+Narrador: La policía necesitaba un culpable. Y lo que encontró fue un poeta: Guillaume Apollinaire.
+Narrador: Un antiguo secretario suyo había robado del Louvre unas estatuillas antiguas. ¿Y quién tenía dos de ellas en casa, al fondo de un armario? Un pintor de veintinueve años llamado Pablo Picasso.
+Personaje: Tenemos que tirarlas al río.
+Personaje: ¿Al Sena?
+Personaje: No, al Guadalquivir. ¡Claro que al Sena!
+Narrador: La charla me la invento. El plan, no: pensaron en tirarlas al Sena, y al final se echaron atrás. Las entregaron a un periódico.
+Narrador: Dio igual. El siete de septiembre detienen a Apollinaire, y llaman a Picasso a declarar.
+Personaje: ¿Conoce usted a este hombre?
+Personaje: No lo he visto en mi vida.
+Personaje: ¡Pablo!
+Narrador: Eran íntimos amigos. Lo negó, según cuentan, muerto de miedo. Al final los soltaron a los dos: del cuadro no sabían nada.
+
+===== 5. EL LADRÓN, EN CASA =====
+Narrador: ¿Y Peruggia, mientras tanto? Pues en París. En su habitación. Con la Gioconda en un baúl de doble fondo.
+Narrador: Como había trabajado en el museo, la policía habló con él. Lo interrogaron, y no les pareció sospechoso.
+Personaje: ¿Ha visto usted algo raro?
+Personaje: ¿Yo? Nada. Nada de nada.
+Personaje: Pues muchas gracias. Bonito baúl.
+Narrador: Lo del baúl es broma. Lo de la huella, no: en el cristal de la vitrina había una huella del ladrón. Y él estaba fichado.
+Narrador: ¿Entonces? Pues, según la versión más repetida, la huella era del pulgar izquierdo. Y en el archivo solo guardaban las de la mano derecha.
+Narrador: Así que durante dos años, el cuadro más buscado del mundo estuvo en el fondo de un baúl.
+
+===== 6. FLORENCIA =====
+Narrador: Noviembre de 1913. Un anticuario de Florencia, Alfredo Geri, recibe una carta. Alguien dice que tiene la Gioconda. Y firma: Leonardo.
+Personaje: Leonardo. Claro que sí. Y yo soy Miguel Ángel.
+Narrador: Pero por si acaso, avisa al director de la Galería de los Uffizi, y quedan con él en un hotel.
+Narrador: Peruggia cierra la puerta, abre el baúl, saca los trastos, levanta el doble fondo... y ahí está. Sonriendo.
+Personaje: Es... es ella.
+Personaje: Ya les dije que era ella.
+Narrador: Le dicen que tienen que llevársela al museo, para comprobar que es auténtica. Y él acepta. Poco después, llaman a la puerta. Era la policía.
+Narrador: El hotel, por cierto, acabó cambiándose el nombre. Se puso: La Gioconda.
+
+===== 7. ¿POR QUÉ LO HIZO? =====
+Narrador: En el juicio, Peruggia lo tenía clarísimo: él no era un ladrón, era un patriota. Quería devolver a Italia lo que Napoleón le había robado.
+Narrador: Bonito. Solo hay un problema: Napoleón no la robó. El propio Leonardo se la llevó a Francia, y acabó en manos del rey, casi tres siglos antes de Napoleón.
+Personaje: ¿Y por eso intentó usted venderla?
+Personaje: Bueno... los gastos.
+Narrador: Le cayó un año y quince días. Luego se lo rebajaron, y salió a los siete meses.
+Narrador: Y seguro que has oído la otra versión: que detrás había un marqués argentino que vendió seis copias falsas. Es una historia estupenda. Pero sale de un artículo de 1932, y nadie ha encontrado pruebas. Ni siquiera de que el marqués existiera.
+Narrador: El cuadro se paseó por Italia como una estrella, y en enero de 1914 volvió a París. En los dos primeros días fueron a verla unas cien mil personas.
+Narrador: Peruggia quiso llevarse la Gioconda a casa. Y lo que consiguió fue que medio mundo quisiera ir a verla a París.
+Narrador: Así que, si algún día vas al Louvre, y no ves nada porque tienes doscientos móviles delante... ya sabes a quién darle las gracias.
+Narrador: ¿Tú habrías sospechado del señor de la bata? Te leo en los comentarios.
