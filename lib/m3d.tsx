@@ -233,3 +233,40 @@ export const Cartel = (p: THREE.Object3D, lineas: string[], w = 2, h = 1.1, fond
   const tx = new THREE.CanvasTexture(c); tx.colorSpace = THREE.SRGBColorSpace; const m = pieza(caja(w, h, 0.05), fondo, 0, 0, 0, g); (m.material as THREE.MeshStandardMaterial).dispose(); m.material = [0, 1, 2, 3, 4, 5].map((i) => new THREE.MeshStandardMaterial(i === 4 ? {map: tx, roughness: 0.9} : {color: fondo})) as unknown as THREE.Material;
   if (palo) pieza(cil(0.05, 0.05, 1.5, 6), '#6d4527', 0, -h / 2 - 0.5, -0.05, g); return g;
 };
+
+
+// ---------- París, años veinte ----------
+const _v = new THREE.Vector3(), _q = new THREE.Quaternion(), ABAJO = new THREE.Vector3(0, -1, 0);
+/** Estira un brazo hacia un punto de la escena y deja ahí el objeto que lleve en la mano. */
+export const alcanza = (m: ReturnType<typeof Soldado>, b: ReturnType<typeof Soldado>['bi'], x: number, y: number, z: number, o?: THREE.Object3D) => { m.g.updateWorldMatrix(true, true); const h = b.a.getWorldPosition(new THREE.Vector3()); _v.set(x, y, z).sub(h).normalize(); o?.position.copy(h).addScaledVector(_v, 0.86); m.cad.getWorldQuaternion(_q); _v.applyQuaternion(_q.invert()); b.a.quaternion.setFromUnitVectors(ABAJO, _v); b.b.rotation.set(0, 0, 0); };
+/** Señor con traje: chaqueta, camisa, corbata y sombrero (fedora, bombín o chistera). */
+export const Trajeado = (p: THREE.Object3D, o: {traje?: string; corbata?: string; pelo?: string; piel?: string; bigote?: boolean; barba?: string; sombrero?: 'fedora' | 'bombin' | 'chistera' | 'nada'; color?: string; gordo?: number} = {}) => {
+  const {traje = '#3d4250', color = '#5a4636', sombrero = 'fedora'} = o, m = Soldado(p, {civil: true, gorra: 'nada', ropa: traje, pelo: o.pelo ?? '#20160f', piel: o.piel, bigote: o.bigote}), k = o.gordo ?? 1;
+  const c = pieza(cil(0.35, 0.43, 0.86, 10), traje, 0, 0.41, 0, m.cad); c.scale.set(k, 1, 0.86 * k); const z = 0.27 * k;
+  const sh = new THREE.Shape([new THREE.Vector2(-0.17, 0.4), new THREE.Vector2(0.17, 0.4), new THREE.Vector2(0, -0.12)]); pieza(new THREE.ExtrudeGeometry(sh, {depth: 0.05, bevelEnabled: false}), '#f7f4ec', 0, 0.42, z + 0.02, m.cad); const co = pieza(new THREE.ConeGeometry(0.065, 0.4, 4), o.corbata ?? '#b3201d', 0, 0.62, z + 0.09, m.cad); co.scale.z = 0.4;
+  [-1, 1].forEach((q) => { const l = pieza(caja(0.1, 0.52, 0.04), traje, q * 0.135, 0.57, z + 0.07, m.cad); l.rotation.z = q * -0.3; }); [0.22, 0.08].forEach((y) => pieza(bola(0.03, 1), '#e8c24a', 0, y, z + 0.12, m.cad)); pieza(caja(0.12, 0.08, 0.03), '#f7f4ec', 0.23, 0.6, z + 0.03, m.cad).rotation.z = 0.2;
+  if (o.barba) { const b = pieza(new THREE.ConeGeometry(0.3, 0.6, 8), o.barba, 0, -0.06, 0.3, m.cab); b.rotation.x = Math.PI - 0.12; b.scale.z = 0.6; }
+  const hats: Record<string, THREE.Group> = {}; (['fedora', 'bombin', 'chistera'] as const).forEach((n) => { const h = grupo(m.cab, 0, 0.8, -0.03); hats[n] = h; h.visible = n === sombrero;
+    if (n === 'fedora') { pieza(cil(0.76, 0.72, 0.05, 14), color, 0, 0, 0.03, h); pieza(cil(0.4, 0.51, 0.38, 10), color, 0, 0.2, 0, h); pieza(cil(0.515, 0.525, 0.1, 10), '#1b1410', 0, 0.07, 0, h); }
+    if (n === 'bombin') { pieza(cil(0.68, 0.66, 0.05, 14), color, 0, 0, 0.02, h); pieza(new THREE.SphereGeometry(0.5, 11, 6, 0, Math.PI * 2, 0, 1.57), color, 0, 0.0, 0, h); pieza(cil(0.51, 0.515, 0.08, 11), '#1b1410', 0, 0.06, 0, h); }
+    if (n === 'chistera') { pieza(cil(0.7, 0.68, 0.05, 14), '#1b1d22', 0, 0, 0.02, h); pieza(cil(0.5, 0.46, 0.72, 12), '#24262c', 0, 0.38, 0, h); pieza(cil(0.485, 0.49, 0.12, 12), '#b3201d', 0, 0.1, 0, h); } });
+  return {...m, hats};
+};
+const viga = (p: THREE.Object3D, a: number[], b: number[], r: number, c: string) => { const A = new THREE.Vector3(...a), B = new THREE.Vector3(...b), d = B.clone().sub(A), m = pieza(caja(r, d.length() + r * 0.5, r), c, 0, 0, 0, p); m.position.copy(A).add(B).multiplyScalar(0.5); m.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.normalize()); return m; };
+/** Torre Eiffel de `h` de alto. */
+export const Eiffel = (p: THREE.Object3D, h = 9, c = '#8a5f3d') => {
+  const g = grupo(p), Y = [0, 0.09, 0.185, 0.28, 0.375, 0.52, 0.7, 0.9].map((y) => y * h), W = [0.205, 0.165, 0.128, 0.094, 0.07, 0.043, 0.024, 0.012].map((w) => w * h), O = '#6f4a2e';
+  for (let i = 0; i < Y.length - 1; i++) { const r = h * (0.019 - i * 0.0016); for (let q = 0; q < 4; q++) { const sx = q % 2 ? 1 : -1, sz = q < 2 ? 1 : -1; viga(g, [sx * W[i], Y[i], sz * W[i]], [sx * W[i + 1], Y[i + 1], sz * W[i + 1]], r, c); if (i < 4) { const e = 0.45; viga(g, [sx * W[i] * e, Y[i], sz * W[i]], [sx * W[i + 1] * (i === 3 ? 0.1 : e), Y[i + 1], sz * W[i + 1]], r * 0.75, c); viga(g, [sx * W[i], Y[i], sz * W[i]], [sx * W[i + 1] * e, Y[i + 1], sz * W[i + 1]], r * 0.45, O); viga(g, [sx * W[i] * e, Y[i], sz * W[i]], [sx * W[i + 1], Y[i + 1], sz * W[i + 1]], r * 0.45, O); } }
+    if (i >= 4) [1, -1].forEach((s) => { viga(g, [-W[i], Y[i], s * W[i]], [W[i + 1], Y[i + 1], s * W[i + 1]], r * 0.5, O); viga(g, [W[i], Y[i], s * W[i]], [-W[i + 1], Y[i + 1], s * W[i + 1]], r * 0.5, O); }); }
+  [[2, 1.18], [4, 1.35], [7, 2.6]].forEach(([i, k]) => { pieza(caja(W[i] * 2 * k, h * 0.022, W[i] * 2 * k), c, 0, Y[i], 0, g); pieza(caja(W[i] * 2 * k * 0.94, h * 0.012, W[i] * 2 * k * 0.94), '#c08a55', 0, Y[i] + h * 0.017, 0, g); });
+  const a = pieza(new THREE.TorusGeometry(h * 0.115, h * 0.009, 5, 14, Math.PI), c, 0, h * 0.055, W[1] * 1.02, g); a.scale.y = 0.95; pieza(cil(h * 0.014, h * 0.02, h * 0.05, 8), c, 0, h * 0.93, 0, g); pieza(cil(h * 0.002, h * 0.006, h * 0.09, 5), O, 0, h * 0.99, 0, g); return g;
+};
+/** Calle de París con edificios claros, tejados grises y farolas. */
+export const Paris = (s: THREE.Scene, o: {cielo?: string; suelo?: string; sol?: string; luz?: number; ancho?: number; ventana?: string} = {}) => {
+  const {cielo = '#f7b27a', suelo = '#b9a58c', sol = '#ffdcae', luz = 1, ancho = 5.6, ventana = '#5c7384'} = o; s.background = new THREE.Color(cielo); s.fog = new THREE.Fog(cielo, 20, 70); const pl = pieza(new THREE.PlaneGeometry(140, 140), suelo, 0, 0, 0, s); pl.rotation.x = -Math.PI / 2; pl.castShadow = false;
+  for (let i = 0; i < 4; i++) [-1, 1].forEach((q) => { const g = grupo(s, q * (ancho + i * 0.5), 0, -3 - i * 4.4), h = 4.4 + ((i * 2 + q) % 3) * 0.5; g.rotation.y = -q * 1.05; pieza(caja(4, h, 3), i % 2 ? '#ead9bd' : '#f0e4cc', 0, h / 2, 0, g); const te = pieza(cil(2.0, 2.75, 1.1, 4), '#66707c', 0, h + 0.55, 0, g); te.rotation.y = Math.PI / 4; te.scale.z = 0.78; for (let y = 0; y < 3; y++) for (let x = 0; x < 3; x++) { pieza(caja(0.55, 0.85, 0.08), ventana, -1.25 + x * 1.25, 0.95 + y * 1.35, 1.52, g); pieza(caja(0.75, 0.08, 0.16), '#4a4f57', -1.25 + x * 1.25, 0.5 + y * 1.35, 1.58, g); } });
+  luces(s, sol); s.children.forEach((x) => { if (x instanceof THREE.Light) x.intensity *= luz; });
+};
+export const Farola = (p: THREE.Object3D, x: number, z: number, luz = 0) => { const g = grupo(p, x, 0, z); pieza(cil(0.06, 0.1, 2.9, 8), '#2f3a3a', 0, 1.45, 0, g); pieza(cil(0.16, 0.2, 0.2, 8), '#2f3a3a', 0, 0.1, 0, g); const f = pieza(cil(0.2, 0.13, 0.4, 6), '#ffe9a8', 0, 3.1, 0, g); if (luz) { brilla(f, '#ffcf5a', 1.6); const l = new THREE.PointLight('#ffc45e', luz, 10, 1.3); l.position.set(0, 3, 0.5); g.add(l); } pieza(new THREE.ConeGeometry(0.27, 0.22, 6), '#2f3a3a', 0, 3.4, 0, g); return g; };
+export const Maleta = (p: THREE.Object3D) => { const g = grupo(p); pieza(caja(0.8, 0.52, 0.26), '#8a4f2a', 0, 0, 0, g); [-0.27, 0.27].forEach((x) => pieza(caja(0.08, 0.54, 0.28), '#5a3018', x, 0, 0, g)); pieza(new THREE.TorusGeometry(0.11, 0.028, 5, 10, Math.PI), '#5a3018', 0, 0.26, 0, g); return g; };
+export const Billete = (p: THREE.Object3D) => { const g = grupo(p); pieza(caja(0.46, 0.24, 0.015), '#8fbf86', 0, 0, 0, g); pieza(cil(0.075, 0.075, 0.02, 12), '#4d7d4a', 0, 0, 0.005, g).rotation.x = Math.PI / 2; return g; };

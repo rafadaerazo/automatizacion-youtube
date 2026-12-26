@@ -36,6 +36,7 @@ Escribe 3 comienzos de tipos distintos y quédate con el más fuerte. Tipos:
 4. Número concreto: cifra exacta y contrastada, nunca inventada ni redondeada para impresionar.
 5. Rompe lo que creen: contradice una creencia común que sea falsa de verdad.
 - El gancho deja SIEMPRE una pregunta sin contestar, y se contesta al final. Si la primera frase ya cuenta toda la gracia, no queda motivo para seguir.
+- La segunda frase empuja la historia con una acción o contesta al gancho; nunca vuelve atrás a explicar. Fecha y lugar, en el rótulo (en el 001 y el 002 la gente se iba justo ahí, segundos 5 a 10).
 - Se entiende en 2 segundos, sin saludo ni presentación, y la primera imagen muestra lo mismo que dice la voz.
 - Lo que promete, el vídeo lo cumple. No repitas tipo dos días seguidos.
 - Apunta el tipo en `ESTADO.md` ("gancho: número") para comparar cuál retiene más cuando haya al menos 3 vídeos de cada uno.

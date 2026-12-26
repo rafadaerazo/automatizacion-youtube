@@ -1,0 +1,107 @@
+{
+ "locutor": "super:8",
+ "velocidad": 1.2,
+ "tono": 1,
+ "bpm": 116,
+ "lineas": [
+  {
+   "texto": "¿Cómo vendes la torre Eiffel... si no es tuya?",
+   "rotulo": "¿EN VENTA?",
+   "color": "#b3201d",
+   "pausa": 0.15,
+   "velocidad": 1.1
+  },
+  {
+   "texto": "Fácil: te haces pasar por un jefazo del Gobierno.",
+   "rotulo": "PARÍS, 1925",
+   "color": "#24507a",
+   "pausa": 0.1,
+   "efectos": [
+    [
+     "stamp/press",
+     1.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "texto": "Citas a los grandes chatarreros en un hotel de lujo, y sueltas la bomba:",
+   "rotulo": "LA REUNIÓN",
+   "color": "#1f6b5a",
+   "pausa": 0.15
+  },
+  {
+   "texto": "¡La desmontamos! ¡Se vende como chatarra!",
+   "rotulo": "",
+   "color": "",
+   "locutor": "super:7",
+   "velocidad": 1.15,
+   "pausa": 0.25,
+   "efectos": [
+    [
+     "gasp/breath",
+     2.0,
+     0.3
+    ]
+   ]
+  },
+  {
+   "texto": "Y cuela, porque mantenerla salía carísimo. Pero el que pica empieza a dudar...",
+   "rotulo": "¿Y SI ES MENTIRA?",
+   "color": "#6b2d8c",
+   "pausa": 0.2
+  },
+  {
+   "texto": "Así que el estafador, Victor Lustig, le pide un soborno.",
+   "rotulo": "LA JUGADA",
+   "color": "#b3201d",
+   "pausa": 0.25,
+   "efectos": [
+    [
+     "coin/flip",
+     2.4,
+     0.4
+    ]
+   ],
+   "velocidad": 1.15
+  },
+  {
+   "texto": "Y claro, si pide sobornos... ¡es que es funcionario de verdad!",
+   "rotulo": "",
+   "color": "#4d6b2c",
+   "pausa": 0.2
+  },
+  {
+   "texto": "El hombre paga, Lustig sale pitando del país, y la víctima se calla. Por vergüenza, dicen.",
+   "rotulo": "ADIÓS",
+   "color": "#24507a",
+   "pausa": 0.2,
+   "efectos": [
+    [
+     "train/horn",
+     0.9,
+     0.18
+    ]
+   ]
+  },
+  {
+   "texto": "Y cuentan que, meses después, volvió a intentarlo. O sea, otra vez:",
+   "rotulo": "¿OTRA VEZ?",
+   "color": "#6b2d8c",
+   "pausa": 0.05
+  }
+ ],
+ "fuentes": [
+  "https://www.smithsonianmag.com/history/the-smoothest-con-man-that-ever-lived-29861908/",
+  "https://www.unjourdeplusaparis.com/en/paris-reportage/incroyable-escroquerie-homme-qui-a-vendu-la-tour-eiffel",
+  "https://www.mentalfloss.com/article/12809/smooth-operator-how-victor-lustig-sold-eiffel-tower",
+  "https://www.toureiffel.paris/en/news/history-and-culture/who-sold-eiffel-tower",
+  "https://parissecret.com/en/victor-lustig-eiffel-tower/"
+ ],
+ "publicacion": {
+  "youtube_titulo": "¿Cómo vendes la torre Eiffel si no es tuya?",
+  "youtube_texto": "París, 1925. Un estafador llamado Victor Lustig le vendió la torre Eiffel a un chatarrero. Y no, no era suya 🗼\n\nEl papel con membrete del ministerio era falso. El hotel de lujo, no: citó a los chatarreros en el Crillon, uno de los más elegantes de París. Y eligió a su víctima con mucho ojo: André Poisson, un recién llegado que se moría por hacerse un hueco entre los empresarios de la ciudad 🎩\n\nQue no denunció por vergüenza es lo que cuentan los relatos. ¿Y volvió a venderla? Ahí las fuentes no se ponen de acuerdo: unas cuentan que repitió el timo meses después y otras creen que esa segunda venta es leyenda.\n\n¿Tú habrías picado? 👇\n\nFuentes:\nhttps://www.smithsonianmag.com/history/the-smoothest-con-man-that-ever-lived-29861908/\nhttps://parissecret.com/en/victor-lustig-eiffel-tower/\n\n#TorreEiffel #VictorLustig #Historia #Curiosidades #HistoriasConCafé",
+  "tiktok_texto": "Vendió la torre Eiffel como chatarra. Y lo mejor es cómo convenció al que ya empezaba a sospechar 🗼💸\n\nParís, 1925, y un caradura con sombrero. ¿Habrías picado? 👀\n\n#TorreEiffel #París #Historia #Curiosidades #HistoriasConCafé",
+  "facebook_texto": "🗼 Se vende torre Eiffel. Poco uso, buenas vistas.\n\nEn 1925, un estafador se hizo pasar por un alto cargo del Gobierno y se la colocó a un chatarrero de París. Cuentan que al pobre hombre le dio tanta vergüenza que ni lo denunció 🙈\n\n¿Cuál es el timo más descarado que te han intentado colar? Te leo 👇\n\n#TorreEiffel #Historia #Curiosidades #HistoriasConCafé"
+ }
+}
