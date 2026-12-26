@@ -4,11 +4,9 @@ Sigue este orden salvo que un dato no se confirme. Si el usuario manda una image
 
 | Fecha | Tema | Título en la miniatura | Cuidado con los datos |
 |---|---|---|---|
-| 28-12 | El gran bulo de la Luna (The Sun, 1835), por el Día de los Inocentes | ¡HOMBRES EN LA LUNA! / ¡Y LO CREYERON! | Seis artículos desde el 25-8-1835. No afirmar cuándo lo confesaron: las fuentes discrepan |
 | 29-12 | El robot ajedrecista de 1770 (El Turco, de Kempelen) | ¡ROBOT DE 1770! / ¡TENÍA TRUCO! | Maestro escondido dentro. Lo de Napoleón: las fuentes discrepan en fecha y lugar |
 
 Ganchos propuestos (borradores: contrasta los datos antes de usarlos):
-- 28-12, número: "En 1835, un periódico publicó seis artículos sobre la vida en la Luna. Y coló."
 - 29-12, pregunta: "¿Cómo podía haber un robot que jugaba al ajedrez... en 1770?"
 
 ## Miniaturas del usuario
