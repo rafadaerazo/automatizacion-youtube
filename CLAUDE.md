@@ -52,7 +52,11 @@ Escribe 3 comienzos de tipos distintos y quédate con el más fuerte. Tipos:
   - Mezcla frases de 2-4 palabras con otras de 12-15. Las que van seguidas, juntas en la misma línea para que la entonación no se corte.
   - `pausa` por línea (segundos): 0.03-0.08 si la idea sigue, 0.3-0.5 antes del chiste o del dato fuerte. `velocidad` por línea: 1.05 en lo serio, 1.2 en lo atropellado.
   - Genera 2 versiones de las frases que salgan raras al transcribirlas y quédate con la mejor.
-- Voces de Google (petición del usuario, 26-12-2026: le parecen más humanas y quiere diálogos). Se generan en https://aistudio.google.com/generate-speech desde el Chrome del usuario, sin clave de API ni conector: no volver a pedírselos. Narrador, Elio; alternativas, Finn y Enzo. Desde la nube no se llega a su Chrome: prepara el guion en `guion-voces.txt` (dos voces, un bloque por capítulo), él sube los audios y aquí se mide, se cuadra y se monta. Primero, siempre una muestra corta y esperar su sí. Sin audios, para los shorts diarios sigue la voz D.
+- Voces de Google (petición del usuario, 26-12-2026: en cada vídeo, sin API, sin conectores y sin pedirle claves). Se generan en https://aistudio.google.com/generate-speech con su Chrome. Narrador, Elio; alternativas, Finn y Enzo. Este chat corre en la nube y no llega a su Chrome:
+  - Escribe el guion y prepara `guion-voces.txt` en la carpeta del vídeo (estilo, muestra y bloques; modo de dos voces).
+  - Si la app de escritorio está abierta, crea con `start_session` (target `local`) una sesión en su PC que genere los audios con Claude in Chrome; él la inicia con un clic. Si no, pásale el archivo.
+  - Él arrastra los audios a este chat: mídelos, cuadra las escenas y monta aquí. La primera vez, muestra corta y esperar su sí.
+  - Sin audios a tiempo (PC apagado, límite de Google): voz D, y díselo.
 - Otras voces para personajes: `piper:davefx` (CC0), `piper:sharvard` (CC BY 3.0: añadir "Voz: Sharvard corpus, CC BY 3.0" en la descripción si se usa). Nunca clonar la voz de otra persona.
 - Objetos y personajes nuevos que sirvan para otros vídeos, a `lib/m3d.tsx`. Bigotes con puntas, nunca cuadrados. Renderizar 35 s tarda unos 7 minutos: lánzalo en segundo plano.
 
