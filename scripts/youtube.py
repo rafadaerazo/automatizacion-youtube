@@ -3,6 +3,7 @@
 {"video": "shorts/.../x.mp4", "miniatura": "shorts/.../x.jpg", "fecha": "2026-12-24T16:00:00+01:00",
  "titulo": "...", "texto": "...", "etiquetas": ["..."]}
 Guarda "miniatura_puesta" al ponerla; si falla, lo reintenta en la siguiente ejecución sin volver a subir el vídeo.
+Con "cambiar": true, un vídeo ya subido recibe el título, el texto y las etiquetas del archivo.
 Con "parar": true, un vídeo ya subido pasa a privado y no se publica.
 {"comprobar": true} solo prueba las claves y el canal.
 Canal en inglés: misma forma en cola-en/, con YT_CANAL, YT_COLA e YT_IDIOMA (ver .github/workflows/youtube.yml).
@@ -49,10 +50,19 @@ def cuando(q):
     return fecha
 
 
+def ficha(q):
+    return {"title": q["titulo"], "description": q["texto"], "tags": q.get("etiquetas", []),
+            "categoryId": "27", "defaultLanguage": IDIOMA, "defaultAudioLanguage": IDIOMA}
+
+
+def cambiar(q, auth):
+    pide(f"{API}/youtube/v3/videos?part=snippet", json.dumps({"id": q["id"], "snippet": ficha(q)}).encode(),
+         "PUT", Authorization=auth, Content_Type="application/json")
+
+
 def subir(q, auth):
     fecha = cuando(q)
-    meta = {"snippet": {"title": q["titulo"], "description": q["texto"], "tags": q.get("etiquetas", []),
-                        "categoryId": "27", "defaultLanguage": IDIOMA, "defaultAudioLanguage": IDIOMA},
+    meta = {"snippet": ficha(q),
             "status": estado(publishAt=fecha.astimezone(d.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))}
     video = open(q["video"], "rb").read()
     cab, _ = pide(f"{API}/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status", json.dumps(meta).encode(),
@@ -80,7 +90,7 @@ def miniatura(q, auth):
     return sorted((r.get("items") or [{}])[0]) or True
 
 
-def recorre(carpeta, entrar, subir, parar, miniatura=None):
+def recorre(carpeta, entrar, subir, parar, miniatura=None, cambiar=None):
     """Procesa los pendientes de la carpeta. Guarda el id nada más subir, para no repetir la subida."""
     auth, fallos = None, 0
     for ruta in sorted(glob.glob(carpeta + "/*.json")):
@@ -104,6 +114,12 @@ def recorre(carpeta, entrar, subir, parar, miniatura=None):
                 if not q.get("id"):
                     auth = auth or entrar()
                     guarda(id=subir(q, auth[0]))
+                    q.pop("cambiar", None)
+                if cambiar and q.get("cambiar"):
+                    auth = auth or entrar()
+                    cambiar(q, auth[0])
+                    del q["cambiar"]
+                    guarda(cambiado=q["titulo"])
                 if miniatura and q.get("miniatura") and not q.get("miniatura_puesta"):
                     auth = auth or entrar()
                     guarda(miniatura_puesta=miniatura(q, auth[0]))
@@ -116,4 +132,4 @@ def recorre(carpeta, entrar, subir, parar, miniatura=None):
 
 
 if __name__ == "__main__":
-    recorre(os.environ.get("YT_COLA", "cola"), token, subir, parar, miniatura)
+    recorre(os.environ.get("YT_COLA", "cola"), token, subir, parar, miniatura, cambiar)

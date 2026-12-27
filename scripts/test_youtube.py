@@ -55,6 +55,8 @@ with tempfile.TemporaryDirectory() as t:
     n = len(visto); assert corre().returncode == 0 and len(visto) == n, "no debe subirlo dos veces"
     proceso[:] = ["processing"] * 60; pon({k: v for k, v in lee().items() if k != "miniatura_puesta"}); assert corre().returncode == 1 and lee()["id"] == "ID1" and "procesando" in lee()["error"]
     n = len(visto); assert corre().returncode == 0 and len(visto) == n + 3 and visto[-1][2] == b"foto" and "error" not in lee(), "reintenta solo la miniatura"
+    n = len(visto); pon({**lee(), "titulo": "Nuevo", "cambiar": True}); assert corre().returncode == 0 and len(visto) == n + 2 and visto[-1][0] == "PUT"
+    assert json.loads(visto[-1][2])["id"] == "ID1" and json.loads(visto[-1][2])["snippet"]["title"] == "Nuevo" and lee()["cambiado"] == "Nuevo" and "cambiar" not in lee()
     pon({**lee(), "parar": True}); assert corre().returncode == 0
     assert "publishAt" not in json.loads(visto[-1][2])["status"] and lee()["parado"]
     pon({**q, "fecha": "2020-01-01T00:00:00+01:00"}); r = corre(); assert r.returncode == 1 and "id" not in lee() and "pasado" in lee()["error"]
