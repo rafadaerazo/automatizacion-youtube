@@ -7,7 +7,7 @@
 
 ## Lo nuestro
 Reglas que parecen una locura, pero que pasaron de verdad, y UNA inventada: "¿cuál es la mentira?". Es la pregunta para los comentarios.
-Datos de `titanic-reglas/`:
+Datos de `popup-titanic/`:
 1. John Jacob Astor: "We are safer here than in that little boat" (https://en.wikipedia.org/wiki/Sinking_of_the_Titanic).
 2. El Californian vio los cohetes y no acudió (conclusión de las dos investigaciones; hay quien discute que fuera ese barco): https://en.wikipedia.org/wiki/SS_Californian
 3. El panadero Charles Joughin tiró unas 50 sillas para que sirvieran de flotador: su declaración, https://www.titanicinquiry.org/BOTInq/BOTInq06Joughin01.php
@@ -21,3 +21,12 @@ Datos de `titanic-reglas/`:
 ## Skills revisadas (se pierden al reiniciar la máquina; se copian a ~/.claude/skills)
 - Sí: iart-ai/tiktok-video-skills@51e1a78 `short-form-video`; guia-matthieu/clawfu-skills@4108f5c `sound-design-film`; remotion-dev/skills@2d81424 `remotion-best-practices`.
 - No: `short-form-video-script` (empuja a otro gestor de publicación), `viral-tiktok-hooks` (para vender productos), `motion-design` de LottieFiles (botones y webs).
+
+## Decisión del usuario (27-12-2026)
+Canal nuevo en INGLÉS, en un canal que ya tiene (era de stickman, 1 vídeo). Quiere un estilo original y opciones para elegir. Historias con Café sigue en español.
+
+## Propuesta "One Text Lies" (`popup-titanic/`)
+- Un libro desplegable antiguo se abre en una noche real. Un móvil, lo único que no es de papel, recibe 5 mensajes: 4 cuentan algo que pasó de verdad y 1 miente. Lengüetas TRUST / LIE para que el espectador elija. Al final se dice cuál mentía y queda abierto quién escribía.
+- "¿Sobrevivirías al Titanic / a Pompeya?" en primera persona ya está muy hecho en TikTok. Historia en libro desplegable: no la encontré en dos búsquedas el 27-12-2026 (no prueba que no exista; cuttune.app vende un estilo "pop-up book").
+- Motor en `src/papel.tsx`: `recorte` (figura con canto), `hoja` y `Libro` (páginas con mecánica real). Cada vídeo: escenarios, figuras y mentira nuevos; no cambiar solo los nombres (norma de contenido repetitivo de YouTube).
+- Prueba: 10-15 vídeos antes de juzgar. Mirar el porcentaje que se queda en vez de deslizar y la retención, comparados entre ellos.

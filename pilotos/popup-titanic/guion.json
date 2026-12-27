@@ -1,0 +1,81 @@
+{
+ "musica_propia": true,
+ "lineas": [
+  {
+   "texto": "You're on the Titanic. Five texts just came in. One of them is lying.",
+   "efectos": [
+    [
+     "thump/book",
+     0.0,
+     0.5
+    ],
+    [
+     "impact/deep",
+     0.95,
+     0.45
+    ],
+    [
+     "thump/door",
+     1.75,
+     0.5
+    ],
+    [
+     "phone/vibrate",
+     1.95,
+     0.4
+    ]
+   ]
+  },
+  {
+   "texto": "DON'T listen to the richest man on board.",
+   "n": 1,
+   "efectos": [
+    [
+     "paper/page",
+     0,
+     0.6
+    ],
+    [
+     "phone/vibrate",
+     0.45,
+     0.4
+    ]
+   ]
+  },
+  {
+   "texto": "Relax. We're safer here than in that little boat.",
+   "efectos": []
+  },
+  {
+   "texto": "See the man throwing chairs into the sea? HELP HIM.",
+   "n": 2,
+   "efectos": [
+    [
+     "paper/page",
+     0,
+     0.6
+    ],
+    [
+     "splash/big",
+     1.5,
+     0.25
+    ],
+    [
+     "splash/big",
+     2.35,
+     0.25
+    ]
+   ]
+  },
+  {
+   "texto": "Trust it? Or is this the lie?",
+   "efectos": [
+    [
+     "impact/deep",
+     0.05,
+     0.4
+    ]
+   ]
+  }
+ ]
+}
