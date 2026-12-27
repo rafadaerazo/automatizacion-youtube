@@ -1,0 +1,44 @@
+{
+ "locutor": "google:Elio",
+ "bpm": 112,
+ "gancho": 1,
+ "lineas": [
+  {
+   "quien": "narrador",
+   "texto": "¡Cañonazos, discursos y una carroza... para enterrar una pierna!"
+  },
+  {
+   "quien": "personaje",
+   "texto": "¿Y el resto del señor?"
+  },
+  {
+   "quien": "narrador",
+   "texto": "El resto está vivo. Es el presidente de México."
+  },
+  {
+   "quien": "narrador",
+   "texto": "La perdió por un cañonazo francés, en la Guerra de los Pasteles."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Pero dos años después del funeral, la gente se harta de él, la desentierra y la arrastra por las calles con una cuerda."
+  },
+  {
+   "quien": "personaje",
+   "texto": "¡Oiga, que es mía!"
+  },
+  {
+   "quien": "narrador",
+   "texto": "¿Y la de repuesto? Se la quitaron unos soldados de Illinois. Y allí sigue, en un museo."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Así que, si crees que has visto entierros raros, acuérdate de este:"
+  }
+ ],
+ "fuentes": [
+  "https://www.history.com/articles/6-things-you-may-not-know-about-santa-anna",
+  "https://www.mexicodesconocido.com.mx/el-ostentoso-funeral-de-la-pierna-de-antonio-lopez-de-santa-anna.html",
+  "https://www.eluniversal.com.mx/opinion/mochilazo-en-el-tiempo/el-desaparecido-panteon-de-santa-paula-de-la-colonia-guerrero/"
+ ]
+}

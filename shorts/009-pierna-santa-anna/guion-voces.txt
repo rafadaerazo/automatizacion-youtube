@@ -1,0 +1,20 @@
+LA PIERNA DEL PRESIDENTE: GUION PARA LAS VOCES (short del 30-12-2026)
+Página: https://aistudio.google.com/generate-speech
+
+CÓMO HACERLO
+- Modo de dos voces: Narrador = Elio, Personaje = Finn (alternativa: Enzo).
+- Un solo audio: 1.
+- Entrega y normas: referencias/VOCES.md
+
+ESTILO
+Español de España, acento peninsular. Un amigo que cuenta una historia increíble en un bar: natural, cercano, ágil, con humor. Pausas cortas. Que no suene a anuncio ni a locutor de documental. El Personaje, en la primera frase, es un curioso que no entiende nada; en la segunda, un general ofendido. La última frase termina en alto, como si siguiera.
+
+===== PIERNA =====
+Narrador: ¡Cañonazos, discursos y una carroza... para enterrar una pierna!
+Personaje: ¿Y el resto del señor?
+Narrador: El resto está vivo. Es el presidente de México.
+Narrador: La perdió por un cañonazo francés, en la Guerra de los Pasteles.
+Narrador: Pero dos años después del funeral, la gente se harta de él, la desentierra y la arrastra por las calles con una cuerda.
+Personaje: ¡Oiga, que es mía!
+Narrador: ¿Y la de repuesto? Se la quitaron unos soldados de Illinois. Y allí sigue, en un museo.
+Narrador: Así que, si crees que has visto entierros raros, acuérdate de este:

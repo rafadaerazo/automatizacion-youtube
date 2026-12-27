@@ -5,11 +5,35 @@
  "lineas": [
   {
    "quien": "narrador",
-   "texto": "¿Cómo te gana al ajedrez un robot... hace doscientos cincuenta años?"
+   "texto": "¿Cómo te gana al ajedrez un robot... hace doscientos cincuenta años?",
+   "efectos": [
+    [
+     "impact/punch",
+     0.08,
+     0.5
+    ],
+    [
+     "break/crate",
+     0.12,
+     0.25
+    ],
+    [
+     "door/creak",
+     2.25,
+     0.2
+    ]
+   ]
   },
   {
    "quien": "narrador",
-   "texto": "Coge la pieza, la mueve él solo, y jaque."
+   "texto": "Coge la pieza, la mueve él solo, y jaque.",
+   "efectos": [
+    [
+     "hit/wood",
+     2.2,
+     0.4
+    ]
+   ]
   },
   {
    "quien": "personaje",
@@ -17,7 +41,14 @@
   },
   {
    "quien": "narrador",
-   "texto": "El dueño abre las puertas y mete una vela. Solo hay engranajes."
+   "texto": "El dueño abre las puertas y mete una vela. Solo hay engranajes.",
+   "efectos": [
+    [
+     "door/creak",
+     0.5,
+     0.3
+    ]
+   ]
   },
   {
    "quien": "personaje",
@@ -25,11 +56,35 @@
   },
   {
    "quien": "narrador",
-   "texto": "Pues sí que había alguien: un maestro de ajedrez, en un asiento corredizo. Abrías una puerta, y se iba al otro lado."
+   "texto": "Pues sí que había alguien: un maestro de ajedrez, en un asiento corredizo. Abrías una puerta, y se iba al otro lado.",
+   "efectos": [
+    [
+     "hit/wood",
+     0.45,
+     0.35
+    ],
+    [
+     "whoosh/airy",
+     3.4,
+     0.2
+    ],
+    [
+     "whoosh/airy",
+     4.45,
+     0.2
+    ]
+   ]
   },
   {
    "quien": "narrador",
-   "texto": "Vamos, que el robot era un señor muy apretado. Y la gente, durante décadas, preguntando lo mismo:"
+   "texto": "Vamos, que el robot era un señor muy apretado. Y la gente, durante décadas, preguntando lo mismo:",
+   "efectos": [
+    [
+     "jump/spring",
+     1.3,
+     0.2
+    ]
+   ]
   }
  ],
  "fuentes": [

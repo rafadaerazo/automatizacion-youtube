@@ -1,0 +1,20 @@
+EL REY DE LA PATAGONIA: GUION PARA LAS VOCES (short del 31-12-2026)
+Página: https://aistudio.google.com/generate-speech
+
+CÓMO HACERLO
+- Modo de dos voces: Narrador = Elio, Personaje = Finn (alternativa: Enzo).
+- Un solo audio: 1.
+- Entrega y normas: referencias/VOCES.md
+
+ESTILO
+Español de España, acento peninsular. Un amigo que cuenta una historia increíble en un bar: natural, cercano, ágil, con humor. Pausas cortas. Que no suene a anuncio ni a locutor de documental. El Personaje es un francés muy digno y teatral, sin exagerar el acento. La última frase termina en alto, como si siguiera.
+
+===== REY =====
+Narrador: ¡Un abogado francés cruza el océano y se corona rey... de la Patagonia!
+Personaje: Traigo constitución, bandera y todo.
+Narrador: Les promete armas a los jefes mapuches, y varios lo apoyan.
+Narrador: A Chile no le hace ninguna gracia: lo delata su guía, lo detienen y un tribunal lo declara loco.
+Personaje: ¡Un respeto, que soy el rey!
+Narrador: Lo mandan de vuelta a Francia. ¿Y qué hace? Volver. Lo echan. Y vuelve otra vez.
+Narrador: Murió pobre y sin reino. Pero la corona se ha seguido heredando en Francia, de uno a otro, más de un siglo.
+Narrador: Y todo porque, un buen día...

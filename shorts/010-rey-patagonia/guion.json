@@ -1,0 +1,44 @@
+{
+ "locutor": "google:Elio",
+ "bpm": 112,
+ "gancho": 5,
+ "lineas": [
+  {
+   "quien": "narrador",
+   "texto": "¡Un abogado francés cruza el océano y se corona rey... de la Patagonia!"
+  },
+  {
+   "quien": "personaje",
+   "texto": "Traigo constitución, bandera y todo."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Les promete armas a los jefes mapuches, y varios lo apoyan."
+  },
+  {
+   "quien": "narrador",
+   "texto": "A Chile no le hace ninguna gracia: lo delata su guía, lo detienen y un tribunal lo declara loco."
+  },
+  {
+   "quien": "personaje",
+   "texto": "¡Un respeto, que soy el rey!"
+  },
+  {
+   "quien": "narrador",
+   "texto": "Lo mandan de vuelta a Francia. ¿Y qué hace? Volver. Lo echan. Y vuelve otra vez."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Murió pobre y sin reino. Pero la corona se ha seguido heredando en Francia, de uno a otro, más de un siglo."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Y todo porque, un buen día..."
+  }
+ ],
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Orélie-Antoine_de_Tounens",
+  "https://www.memoriachilena.gob.cl/602/w3-article-96468.html",
+  "https://americasquarterly.org/content/probably-mad-kings-lasting-legacy-patagonia"
+ ]
+}

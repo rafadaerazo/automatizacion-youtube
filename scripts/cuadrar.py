@@ -1,5 +1,5 @@
 """Cuadra audios ya grabados (un archivo por capítulo) con las líneas del guion. Uso: .cache/venv/bin/python scripts/cuadrar.py CARPETA AUDIO1 AUDIO2 ...
-Escribe public/voz.wav y src/tiempos.json. Los audios van en el orden de los capítulos ("cap") de guion.json; un short, sin capítulos, lleva un solo audio.
+Escribe public/voz.wav, src/tiempos.json y src/palabras.json (segundo en que empieza cada palabra, desde el inicio de su línea, para los subtítulos). Los audios van en el orden de los capítulos ("cap") de guion.json; un short, sin capítulos, lleva un solo audio.
 Avisa de las líneas que el transcriptor no reconoce: pueden estar mal leídas o faltar."""
 import difflib, itertools, json, pathlib, re, subprocess, sys, unicodedata
 import numpy as np, soundfile as sf
@@ -41,15 +41,23 @@ def cortes(a, textos, oido_):
         o = [w for w, t in oido_ if x - .1 <= t < y - .05]; q.append((difflib.SequenceMatcher(None, ' '.join(l), ' '.join(o), False).ratio(), ' '.join(o)))
     return r, q
 
+def palabras(textos, T, oido_):
+    """Segundos de cada palabra (texto.split()) desde el inicio de su línea; las que el transcriptor escribe distinto se reparten entre sus vecinas."""
+    W = [(i, ''.join(limpia(w))) for i, x in enumerate(textos) for w in x.split()]; xy = [(0, T[0][0])]
+    for b in difflib.SequenceMatcher(None, [w for _, w in W], [w for w, _ in oido_], False).get_matching_blocks(): xy += [(b.a + k, oido_[b.b + k][1]) for k in range(b.size) if b.a + k]
+    r = [[] for _ in T]
+    for k, (i, _) in enumerate(W): r[i].append(round(max(0, float(np.interp(k, *zip(*xy, (len(W), T[-1][1])))) - T[i][0]), 2))
+    assert all(x == sorted(x) for x in r); return r
+
 if __name__ == '__main__':
     d = pathlib.Path(sys.argv[1]); L = json.loads((d / 'guion.json').read_text())['lineas']; caps = [list(g) for _, g in itertools.groupby(L, lambda l: l.get('cap'))]
     if len(caps) != len(sys.argv) - 2: sys.exit(f'Hacen falta {len(caps)} audios, uno por capítulo, y hay {len(sys.argv) - 2}')
-    voz, T, t, oye = [], [], 0., oido()
+    voz, T, P, t, oye = [], [], [], 0., oido()
     for c, f in zip(caps, sys.argv[2:]):
         a = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True).stdout, 'float32')
         v = np.where(np.abs(a) > .01)[0]; a = np.concatenate([a[max(0, v[0] - 1200):v[-1] + 2400], np.zeros(int(SR * .6), 'float32')])
-        b, q = cortes(a, [l['texto'] for l in c], oye(a)); T += [[round(t + x, 3), round(t + y, 3)] for x, y in zip(b, b[1:])]; t += len(a) / SR; voz.append(a)
+        tx, o = [l['texto'] for l in c], oye(a); b, q = cortes(a, tx, o); P += palabras(tx, list(zip(b, b[1:])), o); T += [[round(t + x, 3), round(t + y, 3)] for x, y in zip(b, b[1:])]; t += len(a) / SR; voz.append(a)
         print(f"{pathlib.Path(f).name}: {len(a) / SR:.1f} s, {sum(len(l['texto']) for l in c) / (len(a) / SR):.1f} letras/s | {c[0].get('cap', '')}")
         for l, (r, x) in zip(c, q):
             if r < .85: print(f'  REVISAR {r:.2f}: {l["texto"]}\n          oído: {x}')
-    sf.write(d / 'public/voz.wav', np.concatenate(voz), SR); (d / 'src/tiempos.json').write_text(json.dumps(T)); print(f'{len(T)} líneas, {t:.1f} s')
+    sf.write(d / 'public/voz.wav', np.concatenate(voz), SR); (d / 'src/tiempos.json').write_text(json.dumps(T)); (d / 'src/palabras.json').write_text(json.dumps(P)); print(f'{len(T)} líneas, {t:.1f} s')
