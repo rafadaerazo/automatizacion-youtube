@@ -51,6 +51,11 @@ En cada vídeo nuevo, aplica al menos una mejora de esta lista y apunta el resul
 - Curva del 003 (31 s): se ve el 83 % (26 s de media), frente al 45 % del 002 y el 92 % del 001. Baja poco a poco, sin un escalón como el del 002: acortar y poner acción sí ayuda a que se queden, pero no ha dado más visitas. Sigue apuntando al primer segundo.
 - 008: subtítulos con el segundo real de cada palabra (`src/palabras.json`, lo escribe `cuadrar.py`), en vez de repartirlos por longitud. Usarlo en todos. `whoosh/airy` suena fuerte 1,5 s después de empezar: adelantarlo.
 
+- Resumen semanal, 21 a 27-12: 99 suscriptores (+4) y 11 seguidores en TikTok (+1). Los cinco shorts con más de un día suman 6.303 visitas en YouTube, todos entre 1.047 y 1.379. TikTok: 6 vídeos, 4.590 visitas, entre 718 y 898. Ninguna publicación fallida. La semana anterior no hubo vídeos nuevos (273 visitas), así que la comparación dice poco.
+- El 006 (Hans) es el que mejor va en TikTok: 898 visitas y 52 me gusta (5,8 %; los demás, del 1,2 al 4,0 %) en menos de un día. Cambian tres cosas a la vez, voz de Google, animal y hora (10:00 en vez de 18:00): no se sabe cuál pesa. El 008 sale también a las 10:00: comparar.
+- El 006 en YouTube: 910 visitas y 21 me gusta en 1 h 40 min. Comparar a las 16 h y media con 1.044-1.288 de los anteriores. El largo de la Gioconda lleva 1 visita en 2 h 40 min: YouTube no lo está enseñando; mirarlo a los 7 días antes de decidir si sigue uno por semana.
+- Ritmo: mantener uno al día hasta el 10-1 para comparar arranques (007 y 008) y temas latinoamericanos (desde el 009). Si para entonces ninguno pasa de 2.000 visitas, bajar a 4 o 5 por semana y dedicar más tiempo a cada uno.
+
 ## Ritmo y espacio
 - Un short al día desde el 23-12-2026 (petición del usuario). Resumen semanal los domingos.
 - Cada short ocupa unos 17 MB en el repo. Antes de llegar a 1 GB (unos dos meses), proponer otra forma de guardar los MP4.
