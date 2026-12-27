@@ -12,7 +12,7 @@ Primero cumplir los requisitos de monetización; después, consolidar el canal. 
 
 ## Pasos
 1. Lee `ESTADO.md` y no repitas tema. Lee también `MEJORAS.md` y aplica lo aprendido.
-2. Usa el siguiente tema de `referencias/PROXIMOS.md`; si no hay, elige un hecho real, sorprendente y dibujable con siluetas, mapas, objetos o animales. Varía época y país. Evita tragedias recientes, política actual y caras de personas reales. Si Metricool tiene estadísticas, prioriza lo que mejor funciona.
+2. Usa el siguiente tema de `referencias/PROXIMOS.md`; si no hay, elige un hecho real, sorprendente y dibujable con siluetas, mapas, objetos o animales. Varía época y país, pero más de la mitad de los temas, con relación con Latinoamérica (México, Perú, Argentina, Colombia, Chile...): de ahí viene la mayor parte del público (ver `MEJORAS.md`, 27-12). Evita tragedias recientes, política actual y caras de personas reales. Si Metricool tiene estadísticas, prioriza lo que mejor funciona.
 3. Contrasta cada dato con búsqueda web en al menos dos fuentes fiables. Lo que no se confirme, fuera. Si es una versión popular exagerada, dilo.
 4. `scripts/preparar.sh`.
 5. Estilo desde el 23-12-2026: muñecos 3D de pocas caras (`lib/m3d.tsx`; ejemplo en `shorts/000-prueba`), ver "Estilo 3D". Copia la carpeta del último short 3D (o `000-prueba`) a `shorts/NNN-nombre` y borra su MP4 y `PROMPTS_FLOW.md`. Escribe `guion.json`: 7-8 frases, 25-32 segundos como máximo (el 002, de 45 s, se vio de media solo 20 s), gancho en la primera, una sola idea, un giro o sorpresa antes del segundo 10, y un final que enlace con el principio para que se vuelva a ver. En `voz`, los números en letras. Melodía de campanillas opcional por frase con `melodia` (ver `scripts/voz.py`; solo música de dominio público).
@@ -38,6 +38,7 @@ Escribe 3 comienzos de tipos distintos y quédate con el más fuerte. Tipos:
 - El gancho deja SIEMPRE una pregunta sin contestar, y se contesta al final. Si la primera frase ya cuenta toda la gracia, no queda motivo para seguir.
 - La segunda frase empuja la historia con una acción o contesta al gancho; nunca vuelve atrás a explicar. Fecha y lugar, en el rótulo (en el 001 y el 002 la gente se iba justo ahí, segundos 5 a 10).
 - Se entiende en 2 segundos, sin saludo ni presentación, y la primera imagen muestra lo mismo que dice la voz.
+- Primer segundo (desde el 008): el vídeo empieza con la acción ya en marcha (algo cae, se rompe, persigue o explota) y sin rótulo tapándola. Nada de muñeco de pie mirando de frente: los shorts 002 a 007 empiezan casi igual. La frase empieza por lo raro, no por la fecha, el lugar ni "con seis artículos".
 - Lo que promete, el vídeo lo cumple. No repitas tipo dos días seguidos.
 - Apunta el tipo en `ESTADO.md` ("gancho: número") para comparar cuál retiene más cuando haya al menos 3 vídeos de cada uno.
 
