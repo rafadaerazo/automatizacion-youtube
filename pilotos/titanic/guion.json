@@ -27,8 +27,14 @@
   {
    "quien": "narrador",
    "texto": "Número desconocido: quedan 2 horas y 40 minutos. Haz lo que te diga.",
-   "efectos": [],
-   "hora": "23:41",
+   "efectos": [
+    [
+     "phone/vibrate",
+     0,
+     0.4
+    ]
+   ],
+   "hora": "23:40",
    "voz": "Número desconocido: quedan dos horas y cuarenta minutos. Haz lo que te diga."
   },
   {
@@ -92,11 +98,6 @@
    "quien": "narrador",
    "texto": "Ya tienes un pie en el bote. Y vuelve a vibrar.",
    "efectos": [
-    [
-     "door/creak",
-     0.3,
-     0.3
-    ],
     [
      "phone/vibrate",
      1.5,
