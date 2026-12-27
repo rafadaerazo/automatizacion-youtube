@@ -1,0 +1,23 @@
+# Canal nuevo: qué sabemos (27-12-2026)
+
+## El formato "número desconocido"
+- Funciona ahora en TikTok: 3,1 M de visitas (excursión con un profesor despedido), 1,6 M y 1,3 M (socorrista), 847.000 (zoo), según https://www.atlascloud.ai/blog/tips/rule-horror (blog comercial, sin enlaces a los vídeos: sin verificar). No cita versiones históricas.
+- Mecánica: cada regla CONTRADICE lo que ves y obliga a decidir de quién te fías. Un segundo contacto conocido lleva la contraria. Corta antes de la explicación.
+- Fallo del primer piloto (`titanic/`): las reglas eran consejos lógicos, así que no había duda. Genérico.
+
+## Lo nuestro
+Reglas que parecen una locura, pero que pasaron de verdad, y UNA inventada: "¿cuál es la mentira?". Es la pregunta para los comentarios.
+Datos de `titanic-reglas/`:
+1. John Jacob Astor: "We are safer here than in that little boat" (https://en.wikipedia.org/wiki/Sinking_of_the_Titanic).
+2. El Californian vio los cohetes y no acudió (conclusión de las dos investigaciones; hay quien discute que fuera ese barco): https://en.wikipedia.org/wiki/SS_Californian
+3. El panadero Charles Joughin tiró unas 50 sillas para que sirvieran de flotador: su declaración, https://www.titanicinquiry.org/BOTInq/BOTInq06Joughin01.php
+4. INVENTADA: el mensaje del padre.
+5. Bote plegable B, del revés: unas 30-35 personas se subieron a él (https://en.wikipedia.org/wiki/Lifeboats_of_the_Titanic).
+
+## Dinero
+- Shorts, dólares por 1.000 visitas ya descontada la parte de YouTube: EE. UU. 0,328; Reino Unido 0,166; Brasil 0,045; México 0,040. Sin dato de España, Argentina ni Colombia. Datos internos de una empresa: https://air.io/en/monetization/what-rpm-can-you-expect-from-shorts-in-2026
+- Con eso, el idioma pesa más que el nicho.
+
+## Skills revisadas (se pierden al reiniciar la máquina; se copian a ~/.claude/skills)
+- Sí: iart-ai/tiktok-video-skills@51e1a78 `short-form-video`; guia-matthieu/clawfu-skills@4108f5c `sound-design-film`; remotion-dev/skills@2d81424 `remotion-best-practices`.
+- No: `short-form-video-script` (empuja a otro gestor de publicación), `viral-tiktok-hooks` (para vender productos), `motion-design` de LottieFiles (botones y webs).

@@ -1,0 +1,35 @@
+{
+ "musica_propia": true,
+ "lineas": [
+  {
+   "texto": "Regla 1: NO le hagas caso al hombre más rico del barco.",
+   "hora": "0:45"
+  },
+  {
+   "texto": "Tranquilo. Aquí estamos más seguros que en ese botecito."
+  },
+  {
+   "texto": "Regla 2: ese barco de ahí ve vuestros cohetes. NO va a venir.",
+   "hora": "0:55"
+  },
+  {
+   "texto": "Regla 3: ¿un loco tirando sillas al mar? NO lo pares. Ayúdalo.",
+   "hora": "2:05"
+  },
+  {
+   "texto": "Papá: Hijo, baja al camarote. Es solo un simulacro.",
+   "hora": "2:08"
+  },
+  {
+   "texto": "Regla 4: NO bajes. Es 1912. Tu padre no tiene móvil.",
+   "hora": "2:08"
+  },
+  {
+   "texto": "Regla 5: NO busques un bote bueno. Súbete al que está del revés.",
+   "hora": "2:15"
+  },
+  {
+   "texto": "Espera... si nadie tiene móvil, ¿quién te está escribiendo?"
+  }
+ ]
+}
