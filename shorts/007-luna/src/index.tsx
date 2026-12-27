@@ -57,14 +57,15 @@ const Periodista = (s: THREE.Object3D) => { const m = Trajeado(s, {traje: '#8a3a
 const Astro = (s: THREE.Object3D) => { const m = Trajeado(s, {traje: '#e3d3ae', corbata: '#2a5f8f', pelo: '#cfcabd', sombrero: 'nada'}); [-1, 1].forEach((q) => { pieza(bola(0.17, 1), '#cfcabd', q * 0.46, 0.4, 0.02, m.cab).scale.set(0.8, 1.9, 1.1); }); return m; };
 const Sabio = (s: THREE.Object3D, traje: string, barba?: string) => Trajeado(s, {traje, corbata: '#f7f4ec', pelo: '#8c8780', sombrero: 'chistera', barba, bigote: true});
 
-/** Plano que abre y cierra el vídeo. */
-const apertura = (s: THREE.Scene) => { Luna(s); const b = Bate(s), v = [0, 1, 2, 3].map((i) => Bate(s, i % 2 ? '#c9a98c' : '#b8a090')), d = [1, 2, 3, 4, 5, 6].map((n) => Diario(s, n, 0.62)), dg = Diario(s, 0, 1.12);
-  return (t: number, c: THREE.PerspectiveCamera) => { const pr = t > 1.28 && t < 2.32, fin = t >= 2.32; pon(b, 0, 0, Math.sin(t * 2) * 0.08); b.aletea(t, 7, 0.3); b.pi.a.rotation.x = b.pd.a.rotation.x = 0; brazos(b, 0, -0.55, 0, 2.55 + Math.sin(t * 13) * 0.35, -0.3, 0); b.gesto({risa: 1, boca: fin ? 0.6 + habla(t) * 0.3 : 0.5, ojos: 1.25, ceja: -0.6}, t + 0.4); b.cab.rotation.z = Math.sin(t * 6) * 0.08;
-    v.forEach((m, i) => { const x = [-2.1, 2.2, -1.2, 1.4][i], y = [2.6, 3.1, 4.7, 5.4][i], z = [-2.2, -2.6, -4.2, -4.6][i]; m.g.visible = i < 2 || fin; vuela(m, t + i * 0.37, x + Math.sin(t * 1.6 + i) * 0.35, i < 2 ? y : y + (1 - paso(t, 2.32, 0.5)) * 5, z, -x * 0.15); m.g.scale.setScalar(0.72); m.gesto({risa: 1, boca: 0.4, ojos: 1.2, ceja: -0.4}, t + i); });
-    d.forEach((g, i) => { g.visible = !pr && !fin; const e = 0.05 + i * 0.13, k = paso(t, e, 0.4); g.position.set([-0.98, 0.0, 0.98][i % 3], (i < 3 ? 1.25 : 0.62) + (1 - k) * 4.5, 1.7 + (i < 3 ? 0 : 0.25)); g.rotation.set(-0.12, 0, Math.sin(i * 4) * 0.14 + (1 - k) * 2); });
-    dg.visible = pr; dg.position.set(0, 3.0, 2.0); dg.rotation.set(0, Math.sin(t * 5) * 0.1, Math.sin(t * 8) * 0.03);
-    if (pr) mira(c, 0, 3.0, 7.9 - (t - 1.28) * 0.5, 0, 2.75); else if (fin) mira(c, 0, 2.6, 8.6 - (t - 2.32) * 0.4, 0, 2.75); else mira(c, 0, 2.5, 8.0 - t * 0.2, 0, 2.45); }; };
-const s0: Montar = (s) => apertura(s);
+/** Portada que llena la pantalla: cierra el vídeo y, al repetirse, se rompe en el primer plano. */
+const Portada = (p: THREE.Object3D) => { const g = G(p), sup = G(g), inf = G(g); Cartel(sup, ['THE SUN', '¡VIDA EN', 'LA LUNA!'], 1.9, 1.85, '#f3ead2', '#1b1410', false).position.y = 0.72; pieza(caja(1.9, 1.7, 0.04), '#f3ead2', 0, -1.05, 0, inf); for (let i = 0; i < 9; i++) [-0.44, 0.44].forEach((x) => pieza(caja(0.72 - (i % 3) * 0.08, 0.05, 0.02), '#8d8574', x, -0.42 - i * 0.16, 0.03, inf)); return {g, sup, inf}; };
+// 0: los hombres murciélago rompen la portada
+const s0: Montar = (s) => { Luna(s); const b = Bate(s), v = [0, 1, 2, 3, 4, 5].map((i) => Bate(s, i % 2 ? '#c9a98c' : '#b8a090')), po = Portada(s);
+  return (t, c) => { const r = paso(t, 0.1, 0.45), x = Math.max(0, t - 0.1), a = paso(t, 0.08, 0.26), q = paso(t, 0.5, 0.45), tem = t < 0.6 ? Math.sin(t * 90) * 0.05 * (1 - t / 0.6) : 0;
+    po.g.position.set(0, 2.5, 3.1); po.g.visible = r < 1; po.sup.position.set(-r * 0.9, r * 2.6, r * 1.2); po.sup.rotation.set(-r * 0.9, 0, r * 0.9); po.inf.position.set(r * 0.8, -r * 2.4, r * 1.2); po.inf.rotation.set(r * 0.9, 0, r * 0.7);
+    pon(b, 0, 0.8 + a * 2.5 - q * 2.5, Math.sin(t * 2) * 0.08, a * 0.35 - q * 0.35 + Math.sin(x * 9) * 0.05); b.aletea(t, 12, 0.5); b.cad.rotation.x = 0.25 * a * (1 - q); brazos(b, 0, -1.5 + q * 0.9, 0, 1.5 + q * 1.0 + Math.sin(t * 13) * 0.3, -0.5, -0.3); b.gesto({risa: 1, boca: 1 - q * 0.4, ojos: 1.4, ceja: -0.7}, 0.4 + t); b.cab.rotation.z = Math.sin(t * 6) * 0.08;
+    v.forEach((m, i) => { const e = paso(t, 0.55 + i * 0.16, 0.5), X = [-1.75, 1.8, -0.9, 1.0, -2.1, 2.2][i], Y = [2.4, 2.9, 4.3, 4.7, 4.9, 1.6][i], Z = [-1.6, -2.0, -3.6, -4.0, -5.5, -3.2][i]; m.g.visible = e > 0; vuela(m, t + i * 0.37, X * (1 + (1 - e) * 1.5) + Math.sin(t * 1.6 + i) * 0.2, Y + (1 - e) * 4, Z, -X * 0.15); m.g.scale.setScalar(0.72); m.gesto({risa: 1, boca: 0.5, ojos: 1.2, ceja: -0.4}, t + i); });
+    mira(c, tem, 2.5 + tem, 8.0 - Math.max(0, t - 0.9) * 0.3, 0, 2.5); }; };
 // 1: cabras azules y castores a dos patas
 const s1: Montar = (s) => { Luna(s); const a = [0, 1, 2].map(() => Cabra(s)), b = [0, 1].map(() => Cabra(s, true)), k = [0, 1, 2].map((i) => Castor(s, [1.0, 0.85, 0.75][i])), h = Castor(s, 0.38); return (t, c) => { const w = t > 2.25, u = t - 2.25; a.forEach((q, i) => { q.g.visible = !w; q.g.position.set([0.62, -1.15, 1.75][i] + t * 0.08, 0, [1.0, -0.9, -1.5][i]); q.g.rotation.y = [-0.5, 0.6, -0.7][i]; q.g.scale.setScalar([1.15, 0.95, 0.9][i]); q.anima(t + i * 0.6); }); b.forEach((q, i) => { q.g.visible = true; q.g.position.set([-2.6, 2.8][i] + Math.sin(t) * 0.2, 0, -5 - i); q.g.rotation.y = i ? -1 : 1; q.g.scale.setScalar(1.25); q.anima(t + i, 4); });
   k.forEach((m, i) => { m.g.visible = w; pon(m, [0.1, -1.55, 1.5][i] + Math.sin(u * 2) * 0.1, [0.8, -1.0, -1.6][i], [0, 0.35, -0.4][i]); andar(m, t + i * 0.3, 9, 0.55); m.gesto({risa: 1, boca: 0.02, ojos: 1.15, ceja: i ? -0.3 : 0.4}, t + i); if (i) brazos(m, -0.6 - Math.sin(t * 9) * 0.5, -0.1, -0.6 + Math.sin(t * 9) * 0.5, 0.1); else brazos(m, -1.0, 0.45, -1.0, -0.45, -0.8, -0.8); m.cola.rotation.x = -0.35 + Math.sin(t * 9) * 0.2; });
@@ -98,15 +99,15 @@ const s6: Montar = (s) => { Oficina(s, '#70507a'); Mesa(s, -0.6); const a = Sabi
   else { [a, b].forEach((m, i) => { m.gesto({ceja: -1.2, ojos: 1.5, boca: 0.6}, 0.5); m.cab.rotation.set(0.35, i ? -0.2 : 0.2, 0); brazos(m, 0, -0.3, 0, 0.3); }); p.gesto({risa: 1, ceja: -0.8, ojos: 1.2}, t); brazos(p, 0, -1.3, 0, 1.3, -0.9, -0.9); p.cab.rotation.set(0, 0, 0.18); }
   mo.position.set(Math.sin(u * 5) * 0.35, 1.9 + u * 1.1, 0.35 + Math.cos(u * 5) * 0.15); al.forEach((w, i) => { w.rotation.z = (i ? 1 : -1) * Math.sin(t * 30) * 0.9; });
   if (v) mira(c, 0, 3.7, 6.4 - u * 0.4, 0, 2.15); else mira(c, 0, 2.9, 7.9 - t * 0.35, 0, 2.35); }; };
-// 7: se lo inventó, y vuelta al principio
-const s7: Montar = (s) => { const ap = apertura(s), LU = [...s.children]; const bg = s.background, fog = s.fog; const O = G(s); const of = O as unknown as THREE.Scene; Oficina(of, '#3f6f6a'); Mesa(O, 0.75); const m = Periodista(O), p = Plumas(O), d = [0, 1, 2, 3, 4, 5].map((i) => Diario(O, i + 1, 0.36)); const fin = T[7][1] - T[7][0] + 0.1; return (t, c) => { const v = t > 2.72; O.visible = !v; LU.forEach((x) => { x.visible = v; }); s.background = v ? bg : new THREE.Color('#3f6f6a'); s.fog = v ? fog : null; if (v) { ap(Math.min(0.04, t - fin), c); return; }
-  const g = t > 1.5; pon(m, 0, -0.35, 0, 0.35); m.gesto(g ? {ceja: -0.8, ojos: 1.2, risa: 1} : {ceja: 0.6, risa: 0.8, ojos: 0.95}, t + 0.3); m.cab.rotation.set(g ? 0 : 0.12, g ? 0 : 0.1, g ? 0.2 : Math.sin(t * 8) * 0.05); if (g) brazos(m, 0, -1.25, 0, 1.25, -1.0, -1.0); else { brazos(m, -0.5, -0.1, 0, 0, -0.9, 0); alcanza(m, m.bd, 0.3 + Math.sin(t * 18) * 0.12, 1.55, 0.75, p); } p.visible = !g; if (g) m.g.position.y = 0.35 + Math.abs(Math.sin((t - 1.5) * 6)) * 0.08;
-  d.forEach((q, i) => { const k = paso(t, 0.15 + i * 0.18, 0.3); q.visible = t > 0.15 + i * 0.18; q.position.set((i < 3 ? -1 : 1) * 0.93, 2.35 + (i % 3) * 0.52, 0.1 + (1 - k) * 2); q.rotation.z = Math.sin(i * 3) * 0.12; });
-  mira(c, 0, 2.8, g ? 6.7 - (t - 1.5) * 0.3 : 7.2 - t * 0.2, 0, 2.6); }; };
+// 7: se lo inventó, y lanza la portada a la cámara (enlaza con el principio)
+const s7: Montar = (s) => { Oficina(s, '#3f6f6a'); Mesa(s, 0.75); const m = Periodista(s), p = Plumas(s), po = Portada(s), d = [0, 1, 2, 3, 4, 5].map((i) => Diario(s, i + 1, 0.36)); const fin = T[7][1] - T[7][0] + 0.1; return (t, c) => { const l = paso(t, fin - 0.45, 0.4);
+  const g = t > 0.85; pon(m, 0, -0.35, 0, 0.35); m.gesto(g ? {ceja: -0.8, ojos: 1.2, risa: 1} : {ceja: 0.6, risa: 0.8, ojos: 0.95}, t + 0.3); m.cab.rotation.set(g ? 0 : 0.12, g ? 0 : 0.1, g ? 0.2 : Math.sin(t * 8) * 0.05); if (g) brazos(m, 0, -1.25, 0, 1.25, -1.0, -1.0); else { brazos(m, -0.5, -0.1, 0, 0, -0.9, 0); alcanza(m, m.bd, 0.3 + Math.sin(t * 18) * 0.12, 1.55, 0.75, p); } p.visible = !g; if (g) m.g.position.y = 0.35 + Math.abs(Math.sin((t - 0.85) * 6)) * 0.08;
+  d.forEach((q, i) => { const k = paso(t, 0.05 + i * 0.12, 0.25); q.visible = t > 0.05 + i * 0.12; q.position.set((i < 3 ? -1 : 1) * 0.93, 2.35 + (i % 3) * 0.52, 0.1 + (1 - k) * 2); q.rotation.z = Math.sin(i * 3) * 0.12; });
+  po.g.visible = l > 0; po.g.position.set(0, 1.9 + l * 0.6, 0.9 + l * 2.2); po.g.scale.setScalar(0.15 + l * 0.85); po.g.rotation.z = (1 - l) * 3; if (l > 0) brazos(m, -1.6, 0, -1.6, 0); mira(c, 0, 2.5 + 0.3 * (1 - l), 7.2 + l * 0.8 - Math.max(0, t - 0.85) * 0.4 * (1 - l), 0, 2.5 + 0.1 * (1 - l)); }; };
 
 const E: Montar[] = [s0, s1, s2, s3, s4, s5, s6, s7];
 const T = tiempos as number[][], FPS = 30, N = E.length;
-const ROT: Record<number, [string, string, number]> = {0: ['NUEVA YORK, 1835', '#b3201d', 0], 4: ['MIENTRAS, EN ÁFRICA...', '#24507a', 2.35], 6: ['SE CUENTA QUE...', '#1f6b5a', 0], 7: ['RICHARD ADAMS LOCKE', '#6b2d8c', 0.3]};
+const ROT: Record<number, [string, string, number]> = {0: ['NUEVA YORK, 1835', '#b3201d', 1.25], 4: ['MIENTRAS, EN ÁFRICA...', '#24507a', 2.35], 6: ['SE CUENTA QUE...', '#1f6b5a', 0], 7: ['RICHARD ADAMS LOCKE', '#6b2d8c', 0.2]};
 const Subs: React.FC<{i: number}> = ({i}) => {
   const l = guion.lineas[i], t = useCurrentFrame() / FPS, w = l.texto.split(' '), dur = T[i][1] - T[i][0] - 0.2;
   const hab = (x: string) => x.length + 1 + (/[.?!:]$/.test(x) ? 6 : /,$/.test(x) ? 3 : 0);
@@ -121,7 +122,7 @@ const Subs: React.FC<{i: number}> = ({i}) => {
 };
 const Rotulo: React.FC<{i: number}> = ({i}) => {
   const r = ROT[i], f = useCurrentFrame(), k = spring({frame: f - (r?.[2] ?? 0) * FPS, fps: FPS, config: {damping: 11, stiffness: 190}});
-  return r && f >= r[2] * FPS && !(i === 7 && f > 2.72 * FPS) ? <div style={{position: 'absolute', top: 245, left: 0, right: 0, textAlign: 'center', transform: `scale(${i ? k : 1}) rotate(-3deg)`}}><span style={{background: r[1], color: '#fff', fontFamily: 'Anton', fontSize: 74, padding: '10px 38px', borderRadius: 18, boxShadow: '0 10px 24px #0006'}}>{r[0]}</span></div> : null;
+  return r && f >= r[2] * FPS && !(i === 7 && f > TOTAL - Math.round(T[7][0] * FPS) - 14) ? <div style={{position: 'absolute', top: 245, left: 0, right: 0, textAlign: 'center', transform: `scale(${k}) rotate(-3deg)`}}><span style={{background: r[1], color: '#fff', fontFamily: 'Anton', fontSize: 74, padding: '10px 38px', borderRadius: 18, boxShadow: '0 10px 24px #0006'}}>{r[0]}</span></div> : null;
 };
 const TOTAL = Math.ceil((T[N - 1][1] + 0.1) * FPS);
 const Short: React.FC = () => <AbsoluteFill><Audio src={staticFile('voz.wav')} /><Audio src={staticFile('fondo.wav')} volume={0.35} />{E.map((m, i) => {

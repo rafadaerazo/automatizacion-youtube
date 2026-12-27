@@ -45,6 +45,8 @@ En cada vídeo nuevo, aplica al menos una mejora de esta lista y apunta el resul
 - Público: más del 90 % de las visitas viene del feed de Shorts. Países: México es el primero en 001 y 002 (30 % y 40 %) y EE. UU. en el 003 (46 %); España, un 4 %. El mejor short del canal es el de México (Pasteles, 1.538, 129 %). Hipótesis para la semana del 30-12: temas latinoamericanos.
 - Prueba 1 (008): arranque con acción desde el primer fotograma. Prueba 2, después y por separado: hora de tarde en México (01:00-04:00 de Madrid). No cambiar las dos a la vez.
 
+- Studio, 27-12 (capturas del usuario): se quedaron a mirar el 50,8 % en el 002 y el 47,7 % en el 003; 99 % de usuarios nuevos. Confirma que el fallo gordo es el primer segundo. El 007 se rehace con arranque de acción (la portada se rompe y el murciélago salta a la cámara) y final que lanza esa portada: bucle sin corte. Comparar el martes 29 con el 006, que conserva el arranque antiguo. Si 007 y 008 siguen cerca del 50 %, probar otro estilo.
+
 ## Ritmo y espacio
 - Un short al día desde el 23-12-2026 (petición del usuario). Resumen semanal los domingos.
 - Cada short ocupa unos 17 MB en el repo. Antes de llegar a 1 GB (unos dos meses), proponer otra forma de guardar los MP4.
