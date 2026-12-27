@@ -1,7 +1,7 @@
 """Música propia del piloto, sin derechos de terceros. Cambia con cada escena según src/tiempos.json. Uso: musica.py CARPETA"""
 import json, pathlib, sys
 import numpy as np
-FUERA = .72  # parte de la escena 5 en la que sale la punta; pinta.py la usa también
+FUERA = .70  # parte de la escena 5 en la que sale la punta; pinta.py la usa también
 sr = 44100
 def compone(T):
     D = T[-1][1] + .1; n = int(D * sr); o = np.zeros(n); r = np.random.default_rng(1); st = 60 / 112 / 4; hz = lambda m: 440 * 2 ** ((m - 69) / 12)

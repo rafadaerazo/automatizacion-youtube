@@ -1,0 +1,148 @@
+{
+ "locutor": "google:Elio",
+ "musica_propia": true,
+ "fuentes": [
+  "https://www.history.com/articles/titanic-final-hours-passengers-lifeboats",
+  "https://encyclopedia-titanica.org/titanic-lifeboat-7",
+  "https://en.wikipedia.org/wiki/Lifeboats_of_the_Titanic",
+  "https://en.wikipedia.org/wiki/William_McMaster_Murdoch"
+ ],
+ "lineas": [
+  {
+   "quien": "narrador",
+   "texto": "Acabas de chocar con un iceberg. Y te vibra el móvil.",
+   "efectos": [
+    [
+     "ice/crack",
+     0.05,
+     0.5
+    ],
+    [
+     "phone/vibrate",
+     1.9,
+     0.5
+    ]
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Número desconocido: quedan 2 horas y 40 minutos. Haz lo que te diga.",
+   "efectos": [],
+   "hora": "23:41",
+   "voz": "Número desconocido: quedan dos horas y cuarenta minutos. Haz lo que te diga."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Regla 1: no vuelvas a la cama. Te dirán que no pasa nada.",
+   "efectos": [
+    [
+     "phone/vibrate",
+     0,
+     0.35
+    ]
+   ],
+   "hora": "23:55",
+   "voz": "Regla uno: no vuelvas a la cama. Te dirán que no pasa nada."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Regla 2: sube ya. El agua entra por delante.",
+   "efectos": [
+    [
+     "phone/vibrate",
+     0,
+     0.35
+    ],
+    [
+     "splash/big",
+     1.1,
+     0.4
+    ]
+   ],
+   "hora": "0:10",
+   "voz": "Regla dos: sube ya. El agua entra por delante."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Regla 3: ve a estribor. A babor solo suben mujeres y niños.",
+   "efectos": [
+    [
+     "phone/vibrate",
+     0,
+     0.35
+    ]
+   ],
+   "hora": "0:30",
+   "voz": "Regla tres: ve a estribor. A babor solo suben mujeres y niños."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Regla 4: coge el primer bote. Caben 65 personas... y baja con menos de 30.",
+   "efectos": [
+    [
+     "phone/vibrate",
+     0,
+     0.35
+    ]
+   ],
+   "hora": "0:40",
+   "voz": "Regla cuatro: coge el primer bote. Caben sesenta y cinco personas... y baja con menos de treinta."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Ya tienes un pie en el bote. Y vuelve a vibrar.",
+   "efectos": [
+    [
+     "door/creak",
+     0.3,
+     0.3
+    ],
+    [
+     "phone/vibrate",
+     1.9,
+     0.5
+    ]
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Regla 5: no te subas.",
+   "efectos": [
+    [
+     "impact/deep",
+     0.9,
+     0.5
+    ]
+   ],
+   "hora": "0:44",
+   "voz": "Regla cinco: no te subas."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Mira detrás de ti.",
+   "efectos": [
+    [
+     "whoosh/airy",
+     0.55,
+     0.3
+    ],
+    [
+     "impact/deep",
+     1.15,
+     0.4
+    ],
+    [
+     "impact/deep",
+     1.65,
+     0.5
+    ],
+    [
+     "impact/punch",
+     2.15,
+     0.5
+    ]
+   ],
+   "hora": "0:44"
+  }
+ ]
+}

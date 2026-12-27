@@ -6,7 +6,7 @@ from scipy import ndimage as nd
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / 'lib'))
 from pixel import *
 from musica import FUERA
-D = pathlib.Path(sys.argv[1]); F = str(D / 'letra.ttf'); T = json.loads((D / 'src/tiempos.json').read_text()); L = [l['texto'] for l in json.loads((D / 'guion.json').read_text())['lineas']]; FPS = 30
+D = pathlib.Path(sys.argv[1]); F = str(D / 'letra.ttf'); T = json.loads((D / 'src/tiempos.json').read_text()); L = [l['texto'] for l in json.loads((D / 'guion.json').read_text())['lineas']]; FPS = 30; PAL = json.loads(p.read_text()) if (p := D / 'src/palabras.json').exists() else None
 Y, X = np.mgrid[:H, :W].astype(float); HB = 510
 NOCHE = ['#0b0a1f', '#11112e', '#17193f', '#1f2452', '#2a3268']; PIEL = ['#7a3b2e', '#a85a3e', '#cf8054', '#e9a670', '#f7c890']; HUESO = ['#6d5a4a', '#9c866a', '#c9b48d', '#e6d8b4', '#faf3dc']
 CARNE = ['#4a0f1e', '#701a28', '#982b34', '#bd4343', '#d9675c']; SESO = ['#6e2f4e', '#9a4a66', '#c76f82', '#e497a0', '#f6bdbd']; GRASA = ['#8f5a1e', '#c4872e', '#e8b046', '#f9d470', '#ffeea6']; SANGRE = ['#3a0612', '#6b0a1c', '#9c1426', '#c92430', '#ee4b45']
@@ -49,7 +49,7 @@ def vida(im, n, t, x=20, y=52):
 def subs(im, i, t, dur):
     w = L[i].split(' '); hab = lambda x: len(x) + 1 + (6 if x[-1] in '.?!:' else 3 if x[-1] == ',' else 0); tot = sum(map(hab, w)); c = 0; g = [[]]
     for k, x in enumerate(w):
-        g[-1].append((x, c / tot * (dur - .2))); c += hab(x); largo = len(' '.join(z[0] for z in g[-1])); sig = len(w[k + 1]) if k < len(w) - 1 else 0
+        g[-1].append((x, PAL[i][k] if PAL else c / tot * (dur - .2))); c += hab(x); largo = len(' '.join(z[0] for z in g[-1])); sig = len(w[k + 1]) if k < len(w) - 1 else 0
         if k < len(w) - 1 and (largo + sig > 13 or x[-1] in '.?!'): g.append([])
     a = [z for z in g if z[0][1] <= t][-1] if g[0][0][1] <= t else g[0]; s = [z[0].upper() for z in a]; act = max([k for k, z in enumerate(a) if z[1] <= t] or [0]); from_ = ImageFont.truetype(F, 16); an = [from_.getlength(z) for z in s]; x = W / 2 - (sum(an) + 10 * (len(s) - 1)) / 2
     for k, z in enumerate(s): texto(im, z, x, 338 - (2 if k == act else 0), F, 16, '#ffd21f' if k == act else '#ffffff', centro=False, g=2); x += an[k] + 10
@@ -274,7 +274,7 @@ def e4(t, dur):
     if t < dur * .4:
         im = una('mesa', lambda: tono(np.clip(.4 + (ruido(W, H, 40, 2, 31) - .5) * 1.4, 0, .99), MADERA)).copy(); y = CY; k = t / (dur * .4); caja(im, 24, 150, 246, 280, HUESO[1:], brillo=.45); im[150:152, 24:246] = im[278:280, 24:246] = im[150:280, 24:26] = im[150:280, 244:246] = hexa(HUESO[0]); im2 = im.copy(); pinza(im2, 52, 3 + 3 * np.sin(t * 7), t * 5); m = X < 30 + 230 * min(1, k * 1.7); m &= (np.abs(Y - CY) < 40); im[m] = im2[m]; hx = int(min(240, 30 + 230 * k * 1.7)); rotulo(im, 'LA PINZA', 120)
         vida(im, 2, t); return im
-    v = t - dur * .4; ab = paso(t, dur * .66, dur * .24); y = CY; im = una('rad', lambda: tono(np.clip(.35 - np.hypot(X - 120, Y - CY) / 420 + ((X % 18 < 1) | (Y % 18 < 1)) * .28, 0, .99), ['#040b1c', '#07183a', '#0c2a5c', '#15488c'])).copy()
+    v = t - dur * .4; ab = paso(t, dur * .72, dur * .2); y = CY; im = una('rad', lambda: tono(np.clip(.35 - np.hypot(X - 120, Y - CY) / 420 + ((X % 18 < 1) | (Y % 18 < 1)) * .28, 0, .99), ['#040b1c', '#07183a', '#0c2a5c', '#15488c'])).copy()
     poli(im, [(6, y), (70, y - 46), (92, y - 34), (206, y - 40), (206, y + 40), (92, y + 34), (70, y + 46)], HIERRO); poli(im, [(92, y - 6), (112, y - 26), (207, y - 28), (207, y + 28), (112, y + 26), (92, y + 6)], ['#05050c', '#0d0d18', '#16182a'])
     a = ab * 11; x = lerp(262, 112, paso(t, dur * .4, dur * .2)); g = v * 26
     for s in (-1, 1):
@@ -287,7 +287,7 @@ def e4(t, dur):
     if 0 < ab < 1:
         for s in (-1, 1): h = y + s * (58 + int(t * 8) % 2 * 4); poli(im, [(128, h), (142, h), (135, h + s * 9)], '#ffd21f')
     if ab >= 1:
-        z = t - dur * .9; r = np.random.default_rng(3); rotulo(im, '¡CLIC!', 124)
+        z = t - dur * .92; r = np.random.default_rng(3); rotulo(im, '¡CLIC!', 124)
         for k in range(26): b = r.uniform(0, 6.28); w = r.uniform(30, 110); px, py = int(np.clip(130 + np.cos(b) * w * (.3 + z * 2), 0, W - 3)), int(y + np.sin(b) * w * (.3 + z * 2)); im[py:py + 3, px:px + 3] = hexa('#fff09a')
         im = tiembla(im, z, 4)
     vida(im, 2, t); return im
@@ -351,7 +351,7 @@ if __name__ == '__main__':
         Image.fromarray(np.concatenate([np.concatenate(r[i:i + 5], 1) for i in range(0, len(r), 5)])).save(sys.argv[-1])
     else:
         import soundfile as sf; NIVEL = ',loudnorm=I=-14.5:TP=-1.5' if sf.read(D / 'public/voz.wav')[0].any() else ''
-        q = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-i', str(D / 'public/voz.wav'), '-i', str(D / 'public/fondo.wav'), '-i', str(D / 'public/musica.wav'), '-filter_complex', f'[0]scale={W * 4}:{H * 4}:flags=neighbor,format=yuv420p[v];[1]apad,asplit[a][c];[3]volume=0.25[m];[m][c]sidechaincompress=threshold=0.03:ratio=5:attack=15:release=250[n];[2]volume=0.4[b];[a][b][n]amix=3:duration=shortest:normalize=0{NIVEL}[s]', '-map', '[v]', '-map', '[s]', '-t', str(TOTAL / FPS), '-c:v', 'libx264', '-crf', '17', '-preset', 'medium', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', sys.argv[2]], stdin=subprocess.PIPE)
+        q = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-i', str(D / 'public/voz.wav'), '-i', str(D / 'public/fondo.wav'), '-i', str(D / 'public/musica.wav'), '-filter_complex', f'[0]scale={W * 4}:{H * 4}:flags=neighbor,format=yuv420p[v];[1]apad,asplit[a][c];[3]volume=0.12[m];[m][c]sidechaincompress=threshold=0.03:ratio=5:attack=15:release=250[n];[2]volume=0.32[b];[a][b][n]amix=3:duration=shortest:normalize=0{NIVEL}[s]', '-map', '[v]', '-map', '[s]', '-t', str(TOTAL / FPS), '-c:v', 'libx264', '-crf', '17', '-preset', 'medium', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', sys.argv[2]], stdin=subprocess.PIPE)
         with Pool(4) as p:
             for im in p.imap(cuadro, range(TOTAL), 8): q.stdin.write(im.tobytes())
         q.stdin.close(); sys.exit(q.wait())

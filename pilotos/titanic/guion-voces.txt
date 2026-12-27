@@ -1,0 +1,21 @@
+NÚMERO DESCONOCIDO EN EL TITANIC: GUION PARA LAS VOCES (piloto, no se publica)
+Página: https://aistudio.google.com/generate-speech
+
+CÓMO HACERLO
+- Una sola voz: Narrador = Elio.
+- Un solo audio: 1. Son unos 35 segundos.
+- Entrega y normas: referencias/VOCES.md
+
+ESTILO
+Español de España, acento peninsular. Suspense: voz baja, cercana, con prisa contenida, como quien te avisa al oído. Una pausa corta después de cada "Regla". La regla cinco, muy despacio. "Mira detrás de ti", casi en un susurro. Que no suene a anuncio.
+
+===== TITANIC =====
+Narrador: Acabas de chocar con un iceberg. Y te vibra el móvil.
+Narrador: Número desconocido: quedan dos horas y cuarenta minutos. Haz lo que te diga.
+Narrador: Regla uno: no vuelvas a la cama. Te dirán que no pasa nada.
+Narrador: Regla dos: sube ya. El agua entra por delante.
+Narrador: Regla tres: ve a estribor. A babor solo suben mujeres y niños.
+Narrador: Regla cuatro: coge el primer bote. Caben sesenta y cinco personas... y baja con menos de treinta.
+Narrador: Ya tienes un pie en el bote. Y vuelve a vibrar.
+Narrador: Regla cinco: no te subas.
+Narrador: Mira detrás de ti.
