@@ -5,7 +5,7 @@ Sigue este orden salvo que un dato no se confirme. Si el usuario manda una image
 | Fecha | Tema | Título en la miniatura | Cuidado con los datos |
 |---|---|---|---|
 | 30-12 | La pierna de Santa Anna, enterrada con honores (México, 1842) | ¡FUNERAL / DE UNA PIERNA! | Guion en `shorts/009-pierna-santa-anna`. Las fuentes no coinciden en qué pierna fue: no decir cuál. Que lo pillaran comiendo pollo, sin confirmar: fuera |
-| 31-12 | El abogado francés que se coronó rey de la Patagonia (Chile y Argentina, 1860) | ¡REY DE / LA NADA! | Guion en `shorts/010-rey-patagonia`. Con respeto a los mapuches. Volvió dos o tres veces, según la fuente: no dar número |
+| 31-12 | El abogado francés que se coronó rey de la Patagonia (Chile y Argentina, 1860) | ¡REY DE / LA PATAGONIA! | Guion en `shorts/010-rey-patagonia`. Con respeto a los mapuches. Volvió dos o tres veces, según la fuente: no dar número |
 
 ## Miniaturas del usuario
 Las que mande se guardan en `referencias/miniaturas/AAAA-MM-DD.jpg` y ese día se copian como miniatura del short.

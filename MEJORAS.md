@@ -47,6 +47,10 @@ En cada vídeo nuevo, aplica al menos una mejora de esta lista y apunta el resul
 
 - Studio, 27-12 (capturas del usuario): se quedaron a mirar el 50,8 % en el 002 y el 47,7 % en el 003; 99 % de usuarios nuevos. Confirma que el fallo gordo es el primer segundo. El 007 se rehace con arranque de acción (la portada se rompe y el murciélago salta a la cámara) y final que lanza esa portada: bucle sin corte. Comparar el martes 29 con el 006, que conserva el arranque antiguo. Si 007 y 008 siguen cerca del 50 %, probar otro estilo.
 
+- Revisión del 27-12: 97 suscriptores (igual). A las 16 h y media, el 005 lleva 1.044 visitas y 8 me gusta (004: 1.288 y 24; 003: 1.250 y 11): el más flojo, pero estuvo un rato en privado, así que no se compara limpio. TikTok: 004, 730 y 18; 005, 732 y 12; 11 seguidores.
+- Curva del 003 (31 s): se ve el 83 % (26 s de media), frente al 45 % del 002 y el 92 % del 001. Baja poco a poco, sin un escalón como el del 002: acortar y poner acción sí ayuda a que se queden, pero no ha dado más visitas. Sigue apuntando al primer segundo.
+- 008: subtítulos con el segundo real de cada palabra (`src/palabras.json`, lo escribe `cuadrar.py`), en vez de repartirlos por longitud. Usarlo en todos. `whoosh/airy` suena fuerte 1,5 s después de empezar: adelantarlo.
+
 ## Ritmo y espacio
 - Un short al día desde el 23-12-2026 (petición del usuario). Resumen semanal los domingos.
 - Cada short ocupa unos 17 MB en el repo. Antes de llegar a 1 GB (unos dos meses), proponer otra forma de guardar los MP4.
