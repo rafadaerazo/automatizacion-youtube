@@ -38,7 +38,8 @@ Escribe 3 comienzos de tipos distintos y quédate con el más fuerte. Tipos:
 - El gancho deja SIEMPRE una pregunta sin contestar, y se contesta al final. Si la primera frase ya cuenta toda la gracia, no queda motivo para seguir.
 - La segunda frase empuja la historia con una acción o contesta al gancho; nunca vuelve atrás a explicar. Fecha y lugar, en el rótulo (en el 001 y el 002 la gente se iba justo ahí, segundos 5 a 10).
 - Se entiende en 2 segundos, sin saludo ni presentación, y la primera imagen muestra lo mismo que dice la voz.
-- Primer segundo (desde el 008): el vídeo empieza con la acción ya en marcha (algo cae, se rompe, persigue o explota) y sin rótulo tapándola. Nada de muñeco de pie mirando de frente: los shorts 002 a 007 empiezan casi igual. La frase empieza por lo raro, no por la fecha, el lugar ni "con seis artículos".
+- Primer segundo (norma fija del usuario, desde el 007, 28-12-2026; ejemplo en `shorts/007-luna`): el vídeo empieza con la acción ya en marcha (algo cae, se rompe, persigue o explota) y sin rótulo tapándola. Nada de muñeco de pie mirando de frente: los shorts 002 a 006 empiezan casi igual y la mitad de la gente deslizó sin quedarse. La frase empieza por lo raro, no por la fecha, el lugar ni "con seis artículos".
+- Mientras se revisa: mira el fotograma 0 y los de los segundos 0,3 y 1. Si se parecen entre ellos o al arranque del short anterior, rehazlo. El final enlaza con el fotograma 0 sin corte.
 - Lo que promete, el vídeo lo cumple. No repitas tipo dos días seguidos.
 - Apunta el tipo en `ESTADO.md` ("gancho: número") para comparar cuál retiene más cuando haya al menos 3 vídeos de cada uno.
 
