@@ -34,6 +34,7 @@
   },
   {
    "texto": "DON'T listen to the richest man on board.",
+   "dicho": "Text one: DON'T listen to the richest man on board.",
    "quien": "N",
    "n": 1,
    "efectos": [
@@ -62,6 +63,7 @@
   },
   {
    "texto": "That ship can see your rockets. It's NOT coming.",
+   "dicho": "Text two: That ship can see your rockets. It's NOT coming.",
    "quien": "N",
    "n": 2,
    "efectos": [
@@ -77,18 +79,19 @@
     ],
     [
      "explosion/far",
-     0.9,
+     1.65,
      0.3
     ],
     [
      "snore/person",
-     2.1,
-     0.45
+     2.95,
+     0.4
     ]
    ]
   },
   {
    "texto": "See the man throwing chairs into the sea? HELP him.",
+   "dicho": "Text three: See the man throwing chairs into the sea? HELP him.",
    "quien": "N",
    "n": 3,
    "efectos": [
@@ -121,6 +124,7 @@
   },
   {
    "texto": "Son, it's Dad. Go back to your cabin. It's only a drill.",
+   "dicho": "Text four: Son, it's Dad. Go back to your cabin. It's only a drill.",
    "quien": "D",
    "n": 4,
    "efectos": [
@@ -138,6 +142,7 @@
   },
   {
    "texto": "Get on the lifeboat that's UPSIDE DOWN.",
+   "dicho": "Text five: Get on the lifeboat that's UPSIDE DOWN.",
    "quien": "N",
    "n": 5,
    "efectos": [
@@ -153,7 +158,7 @@
     ],
     [
      "splash/big",
-     1.0,
+     1.45,
      0.35
     ]
    ]
@@ -174,7 +179,7 @@
     ],
     [
      "impact/deep",
-     2.9,
+     2.65,
      0.5
     ]
    ]
@@ -190,7 +195,7 @@
     ],
     [
      "phone/vibrate",
-     1.7,
+     1.45,
      0.5
     ]
    ]

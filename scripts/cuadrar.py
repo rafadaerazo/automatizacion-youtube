@@ -1,5 +1,6 @@
 """Cuadra audios ya grabados (un archivo por capítulo) con las líneas del guion. Uso: .cache/venv/bin/python scripts/cuadrar.py CARPETA AUDIO1 AUDIO2 ...
 Escribe public/voz.wav, src/tiempos.json y src/palabras.json (segundo en que empieza cada palabra, desde el inicio de su línea, para los subtítulos). Los audios van en el orden de los capítulos ("cap") de guion.json; un short, sin capítulos, lleva un solo audio.
+"dicho" en una línea: lo que se oye, si no es igual que el subtítulo (mismas palabras al final).
 Avisa de las líneas que el transcriptor no reconoce: pueden estar mal leídas o faltar."""
 import difflib, itertools, json, pathlib, re, subprocess, sys, unicodedata
 import numpy as np, soundfile as sf
@@ -56,7 +57,7 @@ if __name__ == '__main__':
     for c, f in zip(caps, sys.argv[2:]):
         a = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True).stdout, 'float32')
         v = np.where(np.abs(a) > .01)[0]; a = np.concatenate([a[max(0, v[0] - 1200):v[-1] + 2400], np.zeros(int(SR * .6), 'float32')])
-        tx, o = [l['texto'] for l in c], oye(a); b, q = cortes(a, tx, o); P += palabras(tx, list(zip(b, b[1:])), o); T += [[round(t + x, 3), round(t + y, 3)] for x, y in zip(b, b[1:])]; t += len(a) / SR; voz.append(a)
+        tx, o = [l.get('dicho', l['texto']) for l in c], oye(a); b, q = cortes(a, tx, o); P += palabras(tx, list(zip(b, b[1:])), o); T += [[round(t + x, 3), round(t + y, 3)] for x, y in zip(b, b[1:])]; t += len(a) / SR; voz.append(a)
         print(f"{pathlib.Path(f).name}: {len(a) / SR:.1f} s, {sum(len(l['texto']) for l in c) / (len(a) / SR):.1f} letras/s | {c[0].get('cap', '')}")
         for l, (r, x) in zip(c, q):
             if r < .85: print(f'  REVISAR {r:.2f}: {l["texto"]}\n          oído: {x}')
