@@ -12,12 +12,12 @@
     ],
     [
      "impact/deep",
-     0.95,
+     0.5,
      0.5
     ],
     [
      "ice/crack",
-     1.0,
+     0.55,
      0.35
     ],
     [
@@ -61,9 +61,36 @@
    ]
   },
   {
-   "texto": "See the man throwing chairs into the sea? HELP him.",
+   "texto": "That ship can see your rockets. It's NOT coming.",
    "quien": "N",
    "n": 2,
+   "efectos": [
+    [
+     "paper/page",
+     0,
+     0.6
+    ],
+    [
+     "phone/vibrate",
+     0.45,
+     0.35
+    ],
+    [
+     "explosion/far",
+     0.9,
+     0.3
+    ],
+    [
+     "snore/person",
+     2.1,
+     0.45
+    ]
+   ]
+  },
+  {
+   "texto": "See the man throwing chairs into the sea? HELP him.",
+   "quien": "N",
+   "n": 3,
    "efectos": [
     [
      "paper/page",
@@ -89,33 +116,6 @@
      "splash/big",
      3.0,
      0.25
-    ]
-   ]
-  },
-  {
-   "texto": "That ship can see your rockets. It's NOT coming.",
-   "quien": "N",
-   "n": 3,
-   "efectos": [
-    [
-     "paper/page",
-     0,
-     0.6
-    ],
-    [
-     "phone/vibrate",
-     0.45,
-     0.35
-    ],
-    [
-     "explosion/far",
-     0.9,
-     0.3
-    ],
-    [
-     "snore/person",
-     2.1,
-     0.45
     ]
    ]
   },

@@ -14,8 +14,8 @@ Native American English. Narrador: low, close to the mic, urgent, like someone w
 Narrador: You're on the Titanic. One of these five texts will kill you.
 Narrador: Text one: don't listen to the richest man on board.
 Personaje: Relax. We're safer here than in that little boat.
-Narrador: Text two: see the man throwing chairs into the sea? Help him.
-Narrador: Text three: that ship can see your rockets. It's not coming.
+Narrador: Text two: that ship can see your rockets. It's not coming.
+Narrador: Text three: see the man throwing chairs into the sea? Help him.
 Narrador: Text four:
 Personaje: Son, it's Dad. Go back to your cabin. It's only a drill.
 Narrador: Text five: get on the lifeboat that's upside down.
