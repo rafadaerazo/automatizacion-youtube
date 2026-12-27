@@ -5,6 +5,7 @@ from multiprocessing import Pool
 from scipy import ndimage as nd
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / 'lib'))
 from pixel import *
+from musica import FUERA
 D = pathlib.Path(sys.argv[1]); F = str(D / 'letra.ttf'); T = json.loads((D / 'src/tiempos.json').read_text()); L = [l['texto'] for l in json.loads((D / 'guion.json').read_text())['lineas']]; FPS = 30
 Y, X = np.mgrid[:H, :W].astype(float); HB = 510
 NOCHE = ['#0b0a1f', '#11112e', '#17193f', '#1f2452', '#2a3268']; PIEL = ['#7a3b2e', '#a85a3e', '#cf8054', '#e9a670', '#f7c890']; HUESO = ['#6d5a4a', '#9c866a', '#c9b48d', '#e6d8b4', '#faf3dc']
@@ -177,11 +178,38 @@ def punta(im, x=22, y=CY, e=1., corte=False):
 def miel(im, x0, x1, y, g, t, s=1):
     r = np.random.default_rng(s)
     for i in range(int(max(0, x1 - x0) / 4)): x = x0 + i * 4; disco(im, x, y + g + np.sin(x * .3 + t * 3) * 2, 5, MIEL); disco(im, x, y - g + np.sin(x * .37 + t * 2) * 1.5, 4, MIEL)
-def e3(t, dur):
+def corte3(t, dur):
     fase = min(2, int(t / dur * 3)); u = t / dur * 3 - fase; g = 11 + 9 * (fase + paso(u, .15, .45)); im = hueco(t, g); punta(im, 18, CY, .9); x = lerp(300, 112, paso(u, .05, .5)) + paso(u, .8, .2) * 180; r = 6 + fase * 8
     b = im.copy(); m = masc(curva([(x, CY), (x + 12, CY - r), (x + 60, CY - r - 2), (x + 260, CY - r - 3), (x + 260, CY + r + 3), (x + 60, CY + r + 2), (x + 12, CY + r)])); te = (((X - int(x)) // 3 + Y // 3) % 2) * .16; pega(im, m, tono(np.clip(volumen(m, r) + te - .02, 0, .99), HUESO)); im[borde(m)] = hexa('#5a4030'); miel(im, x + 8, 262, CY, r + 1, t); rng = np.random.default_rng(6)
     for i in range(9): a = rng.uniform(120, 250); v = (t * 26 + rng.uniform(0, 40)) % 40; im[int(CY + r + 4 + v):int(CY + r + 9 + v), int(a):int(a) + 3] = hexa(MIEL[3]) if a > x + 10 else im[int(CY + r + 4 + v):int(CY + r + 9 + v), int(a):int(a) + 3]
     rotulo(im, f'PALITO {fase + 1}/3', 92); vida(im, 1, t); return im
+def cirujano():
+    im = tono(np.clip(.2 + (1 - np.hypot(X - 215, Y - 150) / 330) * .6 + (ruido(W, H, 40, 3, 51) - .5) * .5, 0, .99), ['#1a100c', '#3a2214', '#61391d', '#8f5a28', '#c98a3c'])
+    for a in (118, 176): caja(im, 0, a, W, a + 7, MADERA)
+    for k, (x, a, c) in enumerate(((14, 118, PUS), (46, 118, SANGRE), (228, 118, MIEL), (12, 176, MIEL), (236, 176, NOCHE[1:] + ['#6f86d8']))): caja(im, x, a - 26, x + 20, a, c, False); caja(im, x + 5, a - 33, x + 15, a - 26, HUESO, False)
+    cu = masc(curva([(36, 480), (42, 330), (84, 296), (135, 288), (186, 296), (228, 330), (236, 480)])); pega(im, cu, tono(np.clip(volumen(cu, 26) + (ruido(W, H, 3, 20, 52) - .5) * .3, 0, .99), ['#0f1a1c', '#1c3236', '#2c4f52', '#437472'])); im[borde(cu)] = hexa('#0b0f12')
+    ca = masc(curva([(88, 190), (94, 156), (135, 144), (176, 156), (182, 190), (179, 240), (135, 286), (91, 240)])); pega(im, ca, tono(np.clip(volumen(ca, 30) + .08, 0, .99), PIEL)); im[borde(ca)] = hexa('#4a1f20')
+    ba = masc(curva([(88, 206), (100, 226), (118, 232), (135, 229), (152, 232), (170, 226), (182, 206), (184, 250), (164, 292), (135, 316), (106, 292), (86, 250)])); pega(im, ba, tono(np.clip(.55 + (ruido(W, H, 2, 16, 53) - .5) * 1.4, 0, .99), ['#3b3a44', '#6d6b78', '#a3a1ac', '#dcdae0'])); im[borde(ba)] = hexa('#26242c')
+    go = masc(curva([(80, 190), (76, 150), (96, 116), (135, 104), (174, 116), (194, 150), (190, 190), (176, 168), (135, 160), (94, 168)])); pega(im, go, tono(np.clip(volumen(go, 16) + .05, 0, .99), ['#3a0c18', '#64162a', '#92243a', '#c04450'])); im[borde(go)] = hexa('#1c0810')
+    na = masc(curva([(131, 200), (139, 200), (146, 226), (135, 233), (124, 226)])); pega(im, na, tono(volumen(na, 7), PIEL[1:])); return im
+def tarro(im, t):
+    """La mano moja el palito y lo saca chorreando hacia la cámara."""
+    k = paso(t, .12, .55); y = lerp(330, 214, k); x = 196
+    for a, b in ((0, 1), ): caja(im, x - 4, y - 70, x + 5, y + 50, HUESO, False)
+    disco(im, x, y + 46, 10, MIEL)
+    for q in range(5): disco(im, x + np.sin(q * 2 + t * 5) * 2, y + 50 - q * 8, 8 - q * .6, MIEL)
+    for q in range(int(max(0, 330 - y - 50) / 3)): im[int(y + 54 + q * 3):int(y + 57 + q * 3), int(x - 1 + np.sin(q * .5 + t * 8)):int(x + 2 + np.sin(q * .5 + t * 8))] = hexa(MIEL[3])
+    for q in range(4): disco(im, x + 9 - q, y - 60 + q * 9, 7, PIEL)
+    caja(im, x + 8, y - 66, x + 90, y - 28, ['#0f1a1c', '#1c3236', '#2c4f52', '#437472'])
+    m = masc(curva([(150, 322), (242, 322), (250, 360), (238, 410), (154, 410), (142, 360)])); pega(im, m, tono(np.clip(volumen(m, 18) + .05, 0, .99), ['#4a1c10', '#7e341c', '#b0552c', '#dc8448'])); im[borde(m)] = hexa('#2a0f0a'); caja(im, 146, 316, 246, 327, ['#4a1c10', '#7e341c', '#b0552c', '#dc8448']); caja(im, 154, 318, 238, 323, MIEL)
+def e3(t, dur):
+    s = dur * .34
+    if t >= s: return corte3(t - s, dur - s)
+    im = una('cir', cirujano).copy()
+    for x in (115, 155):
+        disco(im, x, 190, 8, ['#4a1f20', '#d9d2d8', '#ffffff', '#ffffff']); disco(im, x + 2, 192, 4.4, ['#120a1e', '#3b5a2a', '#5a8a3a'])
+        for k in range(-9, 10): im[177 + abs(k) // 4:181 + abs(k) // 4, x + k] = hexa('#a3a1ac')
+    tarro(im, t); caja(im, 0, 408, W, H, MADERA, brillo=.08); texto(im, 'JOHN BRADMORE', 135, 82, F, 16, '#ffffff', g=2); vida(im, 1, t); return im
 def e4(t, dur):
     im = una('mic', lambda: tono(np.clip(.32 + (ruido(W, H, 18, 18, 21) - .5) * .9, 0, .99), ['#1c0a22', '#3a1238', '#5e1d48', '#8a2e54'])).copy(); globulos(im, t, 90, 420, 26, 3, 20, -10, 280); fr = lerp(300, -40, paso(t, dur * .3, dur * .55)); r = np.random.default_rng(8); vivos = 0
     if fr < 290:
@@ -214,32 +242,91 @@ def pinza(im, x, ab, giro, e=1.):
         q = x + 34 + k * 5 + (giro * 5) % 5
         if q < W: im[CY - 3:CY + 4, int(q):int(q) + 2] = hexa(GRASA[0])
     caja(im, x + 116, CY - 13, x + 128, CY + 14, HIERRO, False)
+TZ = 190
+def tunel(t, cam, fin=True):
+    """Primera persona dentro del agujero: piel, grasa, músculo y hueso según la profundidad."""
+    dx, dy = X - 135, Y - 206; r = np.hypot(dx, dy) * (1 + .05 * np.sin(np.arctan2(dy, dx) * 5 + t)); z = 3000 / (r + 6); p = cam + z; an = np.abs((np.arctan2(dx, dy) + np.sin(p * .02) * .5 + np.pi) % (2 * np.pi) - np.pi); g = una('txt', lambda: ruido(W, H, 9, 5, 61))
+    v = np.clip(.98 - z / 95 + (g[(p * 5).astype(int) % H, (np.minimum(an, np.pi) / np.pi * 268).astype(int) % W] - .5) * .75 + .14 * np.sin(p * .55), 0, .99); im = tono(v, CARNE)
+    for lim, ramp in ((62, GRASA), (26, PIEL)): im[p < lim] = tono(v, ramp)[p < lim]
+    q = np.random.default_rng(6)
+    for i in range(46):
+        pz = (q.uniform(0, 200) - cam) % 200 + 9; ra, b = 3000 / pz * q.uniform(.25, .8), q.uniform(0, 6.28); disco(im, 135 + np.cos(b) * ra, 206 + np.sin(b) * ra, min(9, 1 + 90 / pz), SANGRE[1:])
+    if fin:
+        ra = 3000 / (TZ - cam) - 6; disco(im, 135, 206, ra, HIERRO); disco(im, 135, 206, ra * .68, ['#05050c', '#0d0d18', '#16182a'])
+    return im
 def e5(t, dur):
-    ab = paso(t, dur * .62, dur * .26); ent = paso(t, dur * .3, dur * .22); im = hueco(t, 40); punta(im, 14, CY, 1.35, True); x = lerp(300, 92, ent); giro = max(0, t - dur * .55) * 5; pinza(im, x, ab * 5, giro)
-    if t < dur * .3:
-        im = una('mesa', lambda: tono(np.clip(.4 + (ruido(W, H, 40, 2, 31) - .5) * 1.4, 0, .99), MADERA)).copy(); y = CY; k = t / (dur * .3); caja(im, 24, 150, 246, 280, HUESO[1:], brillo=.45); im[150:152, 24:246] = im[278:280, 24:246] = im[150:280, 24:26] = im[150:280, 244:246] = hexa(HUESO[0]); im2 = im.copy(); pinza(im2, 52, 3 + 3 * np.sin(t * 7), t * 5); m = X < 30 + 230 * min(1, k * 1.7); m &= (np.abs(Y - CY) < 40); im[m] = im2[m]; hx = int(min(240, 30 + 230 * k * 1.7)); rotulo(im, 'LA PINZA', 120)
-    if t > dur * .6 and ab < 1:
-        for s in (-1, 1): q = 268 - 22; im[CY + s * 24:CY + s * 24 + 2, q - 8:q + 9] = hexa('#ffd21f')
-    if ab >= .98:
-        z = t - dur * .88; r = np.random.default_rng(3); rotulo(im, '¡CLIC!', 124)
-        for k in range(14): b = r.uniform(0, 6.28); v = r.uniform(30, 90); px, py = int(112 + np.cos(b) * v * z * 2.2), int(CY + np.sin(b) * v * z * 2.2); im[max(0, py):py + 2, max(0, px):px + 2] = hexa('#fff09a') if z < .4 else im[max(0, py):py + 2, max(0, px):px + 2]
+    if t < dur * .4:
+        im = una('mesa', lambda: tono(np.clip(.4 + (ruido(W, H, 40, 2, 31) - .5) * 1.4, 0, .99), MADERA)).copy(); y = CY; k = t / (dur * .4); caja(im, 24, 150, 246, 280, HUESO[1:], brillo=.45); im[150:152, 24:246] = im[278:280, 24:246] = im[150:280, 24:26] = im[150:280, 244:246] = hexa(HUESO[0]); im2 = im.copy(); pinza(im2, 52, 3 + 3 * np.sin(t * 7), t * 5); m = X < 30 + 230 * min(1, k * 1.7); m &= (np.abs(Y - CY) < 40); im[m] = im2[m]; hx = int(min(240, 30 + 230 * k * 1.7)); rotulo(im, 'LA PINZA', 120)
+        vida(im, 2, t); return im
+    if t < dur * .66:
+        u = (t - dur * .4) / (dur * .26); im = tunel(t, lerp(-6, 138, u * u * .35 + u * .65)); b = np.sin(t * 17) * 2; c = np.cos(t * 13) * 2
+        for s in (-1, 1): poli(im, [(135 + c + s, 232 + b), (135 + c + s * 9, 238 + b), (135 + c + s * 44, 480), (135 + c + s * 7, 480)], HIERRO)
+        for k in range(24): y = 246 + b + k * k * .42; caja(im, 134 + c - 1 - k * .22, y, 137 + c + k * .22, y + 2 + k * .3, GRASA)
+        vida(im, 2, t); return im
+    v = t - dur * .66; ab = paso(t, dur * .72, dur * .18); y = CY; im = una('rad', lambda: tono(np.clip(.35 - np.hypot(X - 120, Y - CY) / 420 + ((X % 18 < 1) | (Y % 18 < 1)) * .28, 0, .99), ['#040b1c', '#07183a', '#0c2a5c', '#15488c'])).copy()
+    poli(im, [(6, y), (70, y - 46), (92, y - 34), (206, y - 40), (206, y + 40), (92, y + 34), (70, y + 46)], HIERRO); poli(im, [(92, y - 6), (112, y - 26), (207, y - 28), (207, y + 28), (112, y + 26), (92, y + 6)], ['#05050c', '#0d0d18', '#16182a'])
+    a = ab * 11; x = lerp(150, 112, paso(t, dur * .66, dur * .06)); g = v * 26
+    for s in (-1, 1):
+        poli(im, [(x, y + s * (3 + a)), (x + 6, y + s * (13 + a)), (x + 96, y + s * (14 + a * .5)), (x + 170, y + s * 15), (x + 170, y + s * 5), (x + 96, y + s * (5 + a * .4)), (x + 8, y + s * (3 + a))], HIERRO)
+        for k in range(8): poli(im, [(x + 10 + k * 9, y + s * (12 + a * (1 - k * .06))), (x + 14 + k * 9, y + s * (17 + a * (1 - k * .06))), (x + 18 + k * 9, y + s * (12 + a * (1 - k * .06)))], HIERRO)
+    caja(im, x + 20 - ab * 0, y - 4, W, y + 5, GRASA)
+    for k in range(40):
+        q = x + 22 + k * 8 + g % 8
+        if q < W: im[y - 6:y + 7, int(q):int(q) + 3] = hexa(GRASA[1]); im[y - 6:y - 4, int(q):int(q) + 3] = hexa(GRASA[4])
+    if 0 < ab < 1:
+        for s in (-1, 1): h = y + s * (58 + int(t * 8) % 2 * 4); poli(im, [(128, h), (142, h), (135, h + s * 9)], '#ffd21f')
+    if ab >= 1:
+        z = t - dur * .9; r = np.random.default_rng(3); rotulo(im, '¡CLIC!', 124)
+        for k in range(26): b = r.uniform(0, 6.28); w = r.uniform(30, 110); px, py = int(np.clip(130 + np.cos(b) * w * (.3 + z * 2), 0, W - 3)), int(y + np.sin(b) * w * (.3 + z * 2)); im[py:py + 3, px:px + 3] = hexa('#fff09a')
+        im = tiembla(im, z, 4)
     vida(im, 2, t); return im
+def mano(im, x, y):
+    caja(im, x + 14, y - 15, x + 330, y + 16, ['#0f1a1c', '#1c3236', '#2c4f52', '#437472'])
+    for q in range(4): disco(im, x + 4 + q * 5, y - 9 + q * 6, 8, PIEL)
+    disco(im, x + 2, y - 12, 6, PIEL)
+def gira(p, cx, cy, e, a): c, s = np.cos(a), np.sin(a); return [(cx + (x * c - y * s) * e, cy + (x * s + y * c) * e) for x, y in p]
 def e6(t, dur):
-    s = dur * .68; k = paso(t, s, .28); dx = k * 330 + min(t / s, 1) * 16; osc = np.sin(t * 9) * 5 * (t < s); g = 40; im = hueco(t, g); b = im.copy(); punta(b, 14 + dx, CY, 1.35, True); pinza(b, 92 + dx, 5, 3); b = np.roll(b, int(round(osc)), 0); m = np.abs(Y - CY) < g + 6; im[m] = b[m]
-    if t < s: rotulo(im, '<  >' if int(t * 4) % 2 else '>  <', 124)
-    sangre(im, 70, CY, t - s, 90, 4, 170, 1.4); im = tiembla(im, t - s, 8)
-    if s + .02 < t < s + .1: im = 255 - (255 - im) // 4
-    if t > s + .2: texto(im, '¡FUERA!', 135, 112, F, 32, '#ffd21f', g=2)
-    vida(im, 3 if t > s else 2, t); return im
+    s = dur * FUERA
+    if t < s + .2:
+        k = paso(t, s, .16); dx = k * 260 + min(t / s, 1) * 12; o = np.sin(t * 9) * 4 * (t < s); im = una('cab', cabeza).copy(); herida(im, FX + 8); y = int(round(FY + o)); x = FX + dx; flecha(im, x, y, 0)
+        for q in (-1, 1): poli(im, [(x + 22, y + q * 2), (x + 26, y + q * 5), (x + 84, y + q * 5), (x + 84, y + q * 2)], HIERRO)
+        caja(im, x + 34, y - 1, x + 330, y + 2, GRASA); caja(im, x + 82, y - 8, x + 88, y + 9, HIERRO, False); mano(im, x + 142, y)
+        if t < s and int(t * 4.5) % 2 == 0: rotulo(im, '¡TIRA!', FY - 62, '#ffd21f', 196)
+        sangre(im, ENT, FY, t - s, 90, 4, 170, 1.4); vida(im, 2, t); return tiembla(im, t - s, 8)[:H]
+    u = t - s - .2; g = np.arctan2(Y - 220, X - 135); im = tono(np.clip(.95 - np.hypot(X - 135, Y - 220) / 330 + .13 * np.sign(np.sin(g * 9 + t * 1.6)), 0, .99), ['#4a1c08', '#8a3c0c', '#c97a10', '#f0a51e', '#ffe27a']); e = 1.9 * min(1, .3 + u * 6) + .06 * np.sin(u * 14); y = 222 - 6 * np.sin(u * 3)
+    pt = [(-42, 0), (-8, -15), (2, -11), (42, -13), (42, 13), (2, 11), (-8, 15)]; poli(im, gira(pt, 135, y, e * 1.1, .9), ['#190c18'] * 2); poli(im, gira(pt, 135, y, e, .9), HIERRO); poli(im, gira([(8, -1), (42, -8), (42, 8), (8, 1)], 135, y, e, .9), ['#0d0d18', '#16182a', '#23263a']); poli(im, gira([(-40, 0), (-10, -12), (-4, -2), (-18, 1)], 135, y, e, .9), SANGRE[1:])
+    r = np.random.default_rng(2)
+    for i in range(16):
+        b, w = r.uniform(0, 6.28), r.uniform(70, 125); z = int(3 + 3 * np.sin(t * 9 + i)); px, py = int(135 + np.cos(b) * w), int(220 + np.sin(b) * w)
+        if z > 1 and 8 < px < W - 8: im[py - z:py + z + 1, px] = 255; im[py, px - z:px + z + 1] = 255
+    texto(im, '¡FUERA!', 135, 92, F, 32, '#ffffff', g=2); vida(im, 3, t); return im
+HX, HY = 122, 254
+def mejilla():
+    im = tono(np.clip(.74 - np.hypot(X - 150, Y - 250) / 620 - .34 * np.exp(-((X - 34 + (Y - 200) * .12) / 13) ** 2) * (Y < 300) + (ruido(W, H, 3, 3, 71) - .5) * .22 - .16 * np.exp(-((Y - 214) / 7) ** 2) * (X > 130), 0, .99), PIEL); r = np.random.default_rng(7)
+    for x, y in zip(r.integers(4, W - 4, 150), r.integers(220, H - 4, 150)): im[y, x:x + 2] = hexa(PIEL[2])
+    n = masc(curva([(-20, 60), (14, 90), (26, 190), (34, 250), (22, 290), (-20, 300)])); pega(im, n, tono(np.clip(volumen(n, 30) + .1, 0, .99), PIEL)); ce = masc(curva([(98, 146), (150, 128), (214, 128), (262, 150), (214, 142), (150, 143)])); pega(im, ce, tono(np.clip(.4 + (ruido(W, H, 9, 2, 72) - .5), 0, .99), ['#2a140e', '#4e2817', '#7a4424'])); return im
 def e7(t, dur):
-    v = paso(t, 0, dur * .3); z = np.clip((t - dur * .42) / (dur * .48), 0, 1); im = hueco(t, 40, v, gl=v < .6); lleno = lerp(30, 268, z)
-    if t < dur * .42:
-        a, b = lerp(290, 34, paso(t, 0, dur * .24)), 264 - 235 * paso(t, dur * .3, dur * .1) * 0; m = (np.abs(Y - CY + 0) < 37 - 6 * np.sin(X * .06 + t * 9) * .4) & (X > a) & (X < b); im[m] = tono(np.clip(.55 + .3 * np.sin(X * .12 + t * 14 + np.sin(Y * .2) * 2), 0, .99), ['#b89a4a', '#d9c06a', '#f0de94', '#fff7cf'])[m]; r = np.random.default_rng(4)
-        for i in range(22): x, y = a + (r.uniform(0, 230) + t * 60) % 230, CY + r.uniform(-30, 30); disco(im, x, y, r.uniform(1.6, 3.4), ['#d9c06a', '#ffffff', '#ffffff']) if x < 262 else None
-        rotulo(im, 'VINO BLANCO', 116)
-    else:
-        i, d, c = celdas(W, H, 12, 41); q = np.clip(.3 + d * .13, 0, .99); m = (np.abs(Y - CY) < 41) & (X > 36) & (X < lleno + 5 * np.sin(Y * .2)); im[m] = tono(q, ['#8a2e40', '#c9586a', '#f0908f', '#ffc4b4'])[m]; im[m & (c < 2)] = hexa('#6e1f3a'); fr = m & (X > lleno - 6); im[fr] = hexa(MIEL[3])
-        p = m & (X > 236); im[p] = tono(q, PIEL)[p]; di = int(1 + z * 19); texto(im, 'DÍA', 135, 92, F, 16, '#ffffff', g=2); texto(im, str(di), 135, 108, F, 32, '#ffd21f', g=2)
+    im = una('mej', mejilla).copy(); v = dur * .42; z = np.clip((t - dur * .46) / (dur * .46), 0, 1); oj = masc(curva([(128, 186), (152, 164), (190, 158), (226, 168), (246, 190), (222, 206), (188, 210), (150, 204)])); im[oj] = hexa('#f4eef0')
+    if 1.0 < t < 1.12 or t < .3: pega(im, oj, tono(np.clip(volumen(oj, 18), 0, .99), PIEL))
+    else: b = im.copy(); q = 6 * np.sin(t * 1.7); disco(b, 184 + q, 186, 21, ['#0f2440', '#2a5a8a', '#4a8ac0', '#8cc0e0']); disco(b, 184 + q, 186, 9, ['#05050c'] * 2); disco(b, 177 + q, 178, 4, ['#ffffff'] * 2); im[oj] = b[oj]
+    im[borde(oj, 3)] = hexa('#4a1f20'); R = 44 * (1 - z) ** .8; d = np.hypot(X - HX, Y - HY) + 2.5 * np.sin(np.arctan2(Y - HY, X - HX) * 5) + 1.5 * np.sin(np.arctan2(Y - HY, X - HX) * 11); lim = paso(t, .2, v * .8)
+    if R > 3:
+        m = d < R + 12; im[m] = tono(np.clip(.9 - (R + 12 - d) / 26, 0, .99), ['#a83c48', '#d26a68', '#e98f7e', '#f0a67c'])[m]; m = d < R; im[m] = tono(np.clip(d / R * .8 - .05 + (ruido(W, H, 3, 3, 73) - .5) * .3, 0, .99), SANGRE if lim < .7 else CARNE)[m]; im[m & (d > R - 2)] = hexa(SANGRE[0])
+        if z > 0: i, dd, c = celdas(W, H, 9, 74); m = (d < R) & (d > R * .45); im[m] = tono(np.clip(.4 + dd * .14, 0, .99), ['#8a2e40', '#c9586a', '#f0908f', '#ffc4b4'])[m]
+    if z > .75:
+        for k in range(-11, 12): im[HY + k:HY + k + 2, HX + k // 2 + (k % 3 == 0):HX + k // 2 + 4] = hexa('#c4584e')
+    if t < v:
+        V = ['#b89a4a', '#d9c06a', '#f0de94', '#fff7cf']; r = np.random.default_rng(4)
+        for k in range(60):
+            u = k / 59
+            if u < t * 5: disco(im, 50 + u * (HX - 50), 142 + u * u * (HY - 142), 6 + 2 * np.sin(k * .5 - t * 30), V)
+        if t > .2:
+            for i in range(60): b, w = r.uniform(0, 6.28), r.uniform(10, 60); q = (t * 2.4 + r.uniform(0, 1)) % 1; px, py = HX + np.cos(b) * w * q * 1.3, HY - 40 * q + np.sin(b) * w * .5 + 130 * q * q; disco(im, px, py, r.uniform(1.4, 3.6), V)
+            for x, g in ((96, 3), (117, 5), (142, 4)):
+                largo = int(paso(t, .25 + x % 7 * .05, .6) * (90 + x % 5 * 22))
+                for k in range(0, largo, 2): disco(im, x + np.sin(k * .06 + x) * 5, HY + 34 + k, g * (.6 if k < largo - 8 else 1), V)
+        poli(im, [(-10, 92), (30, 104), (58, 132), (54, 142), (38, 146), (-10, 170)], ['#33445a', '#5c7690', '#93adc0', '#d4e4ec']); rotulo(im, 'VINO BLANCO', 84, x=160)
+    else: texto(im, 'DÍA', 135, 74, F, 16, '#ffffff', g=2); texto(im, str(int(1 + z * 19)), 135, 94, F, 32, '#ffd21f', g=2)
     vida(im, 3 + int(z * 2.01), t); return im
 E = [e0, e1, e2, e3, e4, e5, e6, e7, e8]; TOTAL = int(np.ceil((T[-1][1] + .1) * FPS))
 def cuadro(f):
@@ -251,7 +338,7 @@ if __name__ == '__main__':
         while len(r) % 5: r.append(np.zeros_like(r[0]))
         Image.fromarray(np.concatenate([np.concatenate(r[i:i + 5], 1) for i in range(0, len(r), 5)])).save(sys.argv[-1])
     else:
-        q = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-i', str(D / 'public/voz.wav'), '-i', str(D / 'public/fondo.wav'), '-filter_complex', f'[0]scale={W * 4}:{H * 4}:flags=neighbor,format=yuv420p[v];[2]volume=0.35[b];[1]apad[a];[a][b]amix=2:duration=shortest:normalize=0,loudnorm=I=-15:TP=-1.5[s]', '-map', '[v]', '-map', '[s]', '-t', str(TOTAL / FPS), '-c:v', 'libx264', '-crf', '17', '-preset', 'medium', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', sys.argv[2]], stdin=subprocess.PIPE)
+        q = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-i', str(D / 'public/voz.wav'), '-i', str(D / 'public/fondo.wav'), '-i', str(D / 'public/musica.wav'), '-filter_complex', f'[0]scale={W * 4}:{H * 4}:flags=neighbor,format=yuv420p[v];[1]apad,asplit[a][c];[3]volume=0.5[m];[m][c]sidechaincompress=threshold=0.03:ratio=5:attack=15:release=250[n];[2]volume=0.4[b];[a][b][n]amix=3:duration=shortest:normalize=0,loudnorm=I=-14.5:TP=-1.5[s]', '-map', '[v]', '-map', '[s]', '-t', str(TOTAL / FPS), '-c:v', 'libx264', '-crf', '17', '-preset', 'medium', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', sys.argv[2]], stdin=subprocess.PIPE)
         with Pool(4) as p:
             for im in p.imap(cuadro, range(TOTAL), 8): q.stdin.write(im.tobytes())
         q.stdin.close(); sys.exit(q.wait())

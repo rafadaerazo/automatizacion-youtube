@@ -57,12 +57,13 @@ def whoosh(d=.35):
 b = 60 / g.get('bpm', 104)
 # En los largos, los capítulos de "calma" van sin percusión y el golpe suena solo al cambiar de capítulo
 cap = [l.get('cap') for l in g['lineas']]; calma = [T[i] for i, c in enumerate(cap) if c in g.get('calma', [])]
-for i in range(int((D - 1) / (b / 2))):
+propia = g.get('musica_propia')  # la carpeta trae su música: aquí solo golpes y efectos
+for i in range(0 if propia else int((D - 1) / (b / 2))):
     s = i % 8
     if any(x <= i * b / 2 < y for x, y in calma): continue
     if s in (0, 4): add(drum(), i * b / 2, .30)
     if s in (2, 6, 7): add(snare(), i * b / 2, .05)
-for i, (f, gan) in enumerate([(73.4, .05), (110, .035), (146.8, .02)]):
+for i, (f, gan) in enumerate([] if propia else [(73.4, .05), (110, .035), (146.8, .02)]):
     o += gan * np.sin(2 * np.pi * f * t) * (.7 + .3 * np.sin(2 * np.pi * .12 * t + i))
 for i, (a, _) in enumerate(T):
     if i and cap[i] and cap[i] == cap[i - 1]: continue

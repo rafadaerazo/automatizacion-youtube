@@ -1,6 +1,5 @@
 {
  "locutor": "google:Elio",
- "bpm": 96,
  "lineas": [
   {
    "quien": "narrador",
@@ -46,18 +45,18 @@
    "efectos": [
     [
      "drip/drop",
-     0.5,
+     0.6,
      0.3
     ],
     [
      "drip/drop",
-     1.8,
-     0.3
+     2.2,
+     0.25
     ],
     [
      "drip/drop",
-     3.1,
-     0.3
+     3.2,
+     0.25
     ]
    ]
   },
@@ -87,13 +86,18 @@
    "texto": "Luego inventa una pinza con tornillo: entra cerrada, gira, y se abre dentro de la punta.",
    "efectos": [
     [
+     "whoosh/long",
+     2.1,
+     0.12
+    ],
+    [
      "ratchet/wrench",
-     3.3,
+     3.0,
      0.25
     ],
     [
      "click/snap",
-     4.95,
+     5.08,
      0.5
     ]
    ]
@@ -104,7 +108,7 @@
    "efectos": [
     [
      "impact/deep",
-     2.05,
+     2.22,
      0.5
     ]
    ]
@@ -142,5 +146,6 @@
   "https://www.medievalists.net/2023/08/prince-hal-head-wound/",
   "https://journals.sagepub.com/doi/10.1177/00031348251385445",
   "https://www.historyhit.com/facts-about-the-battle-of-shrewsbury/"
- ]
+ ],
+ "musica_propia": true
 }
