@@ -1,12 +1,12 @@
 {
- "leido": "2026-12-27T01:36+00:00",
+ "leido": "2026-12-27T07:26+00:00",
  "suscriptores": 97,
  "videos": {
   "LST4CCuwnPQ": {
    "titulo": "¿Cómo vendes la torre Eiffel si no es tuya?",
    "publicado": "2026-12-26T15:00:27Z",
    "duracion": "PT32S",
-   "viewCount": 1043,
+   "viewCount": 1044,
    "likeCount": 8,
    "commentCount": 0,
    "retencion": [],
@@ -17,7 +17,7 @@
    "titulo": "Le cortó el pelo a su enemigo: Navidad de 1914 ✂️",
    "publicado": "2026-12-25T15:00:08Z",
    "duracion": "PT33S",
-   "viewCount": 1360,
+   "viewCount": 1376,
    "likeCount": 24,
    "commentCount": 0,
    "retencion": [],
@@ -902,10 +902,11 @@
     "NO_LINK_OTHER": 2,
     "SUBSCRIBER": 1,
     "YT_CHANNEL": 12,
-    "YT_SEARCH": 22,
-    "YT_OTHER_PAGE": 2,
+    "YT_SEARCH": 24,
+    "YT_OTHER_PAGE": 1,
     "EXT_URL": 3,
-    "SHORTS": 1257
+    "NOTIFICATION": 3,
+    "SHORTS": 1250
    },
    "paises": {
     "AR": [
@@ -1396,7 +1397,7 @@
     "YT_OTHER_PAGE": 0,
     "EXT_URL": 2,
     "NOTIFICATION": 4,
-    "SHORTS": 1247
+    "SHORTS": 1246
    },
    "paises": {
     "AR": [
@@ -2207,7 +2208,7 @@
    "titulo": "“La ciudad prohibida dentro de un rascacielos de Caracas” 🇻🇪🏢",
    "publicado": "2026-10-11T23:48:33Z",
    "duracion": "PT6M14S",
-   "viewCount": 1045,
+   "viewCount": 1053,
    "likeCount": 11,
    "commentCount": 5,
    "engagedViews": 641,
