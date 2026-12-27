@@ -19,3 +19,8 @@ Guárdalos en la carpeta `voces/` del vídeo (por ejemplo, `shorts/006-caballo-h
 El repositorio es público: sube solo los audios. No toques `cola/`, los guiones ni nada más, y no publiques vídeos: del montaje y la publicación se encarga el chat "Automatización YouTube".
 
 Al acabar, di qué audios has subido y cuánto dura cada uno.
+
+## Tarea diaria en el PC (27-12-2026: el usuario no quiere copiar mensajes en cada vídeo)
+- Una tarea programada local lee este archivo cada día y saca todas las voces pendientes. Si no hay ninguna, termina sin abrir Chrome y sin avisar.
+- Lo que cambie (carpetas, canales nuevos, voces) se escribe AQUÍ: la tarea no hay que tocarla.
+- El chat "Automatización YouTube" deja los guiones con dos días de adelanto, así que un día con el PC apagado no para el canal.
