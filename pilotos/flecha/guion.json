@@ -4,39 +4,137 @@
  "lineas": [
   {
    "quien": "narrador",
-   "texto": "Una flecha te entra por la cara. Quince centímetros."
+   "texto": "Una flecha te entra por la cara. Quince centímetros.",
+   "efectos": [
+    [
+     "whoosh/airy",
+     0,
+     0.1
+    ],
+    [
+     "impact/punch",
+     0.12,
+     0.5
+    ]
+   ]
   },
   {
    "quien": "narrador",
-   "texto": "Tiran del palo... y la punta se queda dentro."
+   "texto": "Tiran del palo... y la punta se queda dentro.",
+   "efectos": [
+    [
+     "break/crate",
+     1.2,
+     0.4
+    ]
+   ]
   },
   {
    "quien": "narrador",
-   "texto": "Le pasó a un príncipe inglés de dieciséis años, en 1403."
+   "texto": "Le pasó a un príncipe inglés de dieciséis años, en 1403.",
+   "efectos": [
+    [
+     "whoosh/long",
+     0.1,
+     0.15
+    ]
+   ]
   },
   {
    "quien": "narrador",
-   "texto": "Su cirujano ensancha el agujero con palitos untados en miel."
+   "texto": "Su cirujano ensancha el agujero con palitos untados en miel.",
+   "efectos": [
+    [
+     "drip/drop",
+     0.5,
+     0.3
+    ],
+    [
+     "drip/drop",
+     1.8,
+     0.3
+    ],
+    [
+     "drip/drop",
+     3.1,
+     0.3
+    ]
+   ]
   },
   {
    "quien": "narrador",
-   "texto": "Y la miel, sin que él lo sepa, mata bacterias."
+   "texto": "Y la miel, sin que él lo sepa, mata bacterias.",
+   "efectos": [
+    [
+     "pop/bubble",
+     1.3,
+     0.3
+    ],
+    [
+     "pop/bubble",
+     1.7,
+     0.3
+    ],
+    [
+     "pop/bubble",
+     2.1,
+     0.3
+    ]
+   ]
   },
   {
    "quien": "narrador",
-   "texto": "Luego inventa una pinza con tornillo: entra cerrada, gira, y se abre dentro de la punta."
+   "texto": "Luego inventa una pinza con tornillo: entra cerrada, gira, y se abre dentro de la punta.",
+   "efectos": [
+    [
+     "ratchet/wrench",
+     3.3,
+     0.25
+    ],
+    [
+     "click/snap",
+     4.95,
+     0.5
+    ]
+   ]
   },
   {
    "quien": "narrador",
-   "texto": "Un poco a un lado, un poco al otro... ¡y fuera!"
+   "texto": "Un poco a un lado, un poco al otro... ¡y fuera!",
+   "efectos": [
+    [
+     "impact/deep",
+     2.05,
+     0.5
+    ]
+   ]
   },
   {
    "quien": "narrador",
-   "texto": "Vino blanco, más miel, y en unos veinte días, cerrado."
+   "texto": "Vino blanco, más miel, y en unos veinte días, cerrado.",
+   "efectos": [
+    [
+     "water/pour",
+     0.1,
+     0.2
+    ],
+    [
+     "gem/sparkle",
+     2.6,
+     0.2
+    ]
+   ]
   },
   {
    "quien": "narrador",
-   "texto": "El chaval vivió. Y acabó siendo rey."
+   "texto": "El chaval vivió. Y acabó siendo rey.",
+   "efectos": [
+    [
+     "mallet/flourish",
+     0.3,
+     0.25
+    ]
+   ]
   }
  ],
  "fuentes": [
