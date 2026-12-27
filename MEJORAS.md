@@ -54,3 +54,7 @@ En cada vídeo nuevo, aplica al menos una mejora de esta lista y apunta el resul
 - El usuario no quiere Buffer ni otro gestor. Plan: YouTube directo con su API oficial (pública sin auditoría desde el 2-11-2026) y las 20 de Metricool solo para TikTok. Antes del 7-1-2027, darle la guía de Google Cloud paso a paso y resolver cómo guardar el acceso sin exponerlo.
 - TikTok no admite subidas públicas con una herramienta propia sin auditar.
 - 006 (mejora aplicada): la segunda frase es ya una acción (la pregunta al caballo) y la fecha va solo en el rótulo. Primera vez con la voz de Google: cambian voz y arranque a la vez, así que su retención no dirá por sí sola cuál de los dos influye.
+
+## Nichos nuevos (27-12-2026)
+- **Historia en píxeles**: ya existe. "An Arrow Went 6 Inches Into This Prince's Face" (The Phone Filmaker, YouTube zvGHC2V55lc) cuenta la misma historia, en inglés, con barra de vida y corte de tejido: 8.800 visitas en un día. Contada en otros estilos, la mayoría de shorts de Enrique V se queda entre 1.200 y 2.700. En español y en píxeles no ha salido ninguno en la búsqueda. Para el canal: historias menos contadas (mejor de Latinoamérica), no las que ya salen en inglés.
+- **"Un número desconocido te escribe las reglas"** (TikTok @unknownnumber.pov): 28 vídeos, 14.100 seguidores, 309.100 me gusta; el vídeo mirado, 1,8 M de visitas en 4 días, 94 s. En YouTube en español, casi todo entre 1.000 y 16.000, con dos de hace un año o más en 35.000-40.000.
