@@ -39,6 +39,9 @@ def main():
             for v in videos:
                 videos[v]["retencion"] = [[f["elapsedVideoTimeRatio"], round(f["audienceWatchRatio"], 3)]
                                           for f in informe(auth, "audienceWatchRatio", "elapsedVideoTimeRatio", [v])]
+                videos[v]["origen"] = {f["insightTrafficSourceType"]: f["views"] for f in informe(auth, "views", "insightTrafficSourceType", [v])}
+                videos[v]["paises"] = {f["country"]: [f["views"], round(f["averageViewPercentage"])]
+                                       for f in informe(auth, "views,averageViewPercentage", "country", [v])}
     except RuntimeError as e:
         sal["aviso"] = "Sin estadísticas avanzadas: " + str(e)[:300]
     os.makedirs("datos", exist_ok=True)
