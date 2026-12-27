@@ -3,19 +3,18 @@ Página: https://aistudio.google.com/generate-speech
 
 CÓMO HACERLO
 - Una sola voz: Narrador = Elio.
-- Un solo audio: 1. Son unos 30 segundos.
+- Un solo audio: 1. Son unos 26 segundos.
 - Entrega y normas: referencias/VOCES.md
 
 ESTILO
-Español de España, acento peninsular. Un amigo que cuenta en voz baja algo que da grima y fascina a la vez: cercano, ágil, con tensión y una pizca de humor. Pausas cortas. Que no suene a anuncio ni a documental. "¡y fuera!" con alivio.
+Español de España, acento peninsular. Un amigo que cuenta en voz baja algo que da grima y fascina a la vez: cercano, ágil, con tensión y una pizca de humor. La primera frase, de golpe y con susto. Pausas cortas. Que no suene a anuncio ni a documental. "¡y fuera!" con alivio.
 
 ===== FLECHA =====
-Narrador: Una flecha te entra por la cara. Quince centímetros.
+Narrador: ¡Flechazo en la cara a un príncipe!
 Narrador: Tiran del palo... y la punta se queda dentro.
-Narrador: Le pasó a un príncipe inglés de dieciséis años, en mil cuatrocientos tres.
-Narrador: Su cirujano ensancha el agujero con palitos untados en miel.
+Narrador: Hay que sacarla. Su cirujano abre camino con palitos untados en miel.
 Narrador: Y la miel, sin que él lo sepa, mata bacterias.
-Narrador: Luego inventa una pinza con tornillo: entra cerrada, gira, y se abre dentro de la punta.
+Narrador: Luego inventa esta pinza: entra cerrada, gira, y se abre dentro de la punta.
 Narrador: Un poco a un lado, un poco al otro... ¡y fuera!
 Narrador: Vino blanco, más miel, y en unos veinte días, cerrado.
-Narrador: El chaval vivió. Y acabó siendo rey.
+Narrador: Tenía dieciséis años. Y acabó siendo rey de Inglaterra.
