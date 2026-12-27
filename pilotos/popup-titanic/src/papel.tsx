@@ -38,9 +38,9 @@ export const Libro = (p: THREE.Object3D, dobles: Doble[], gira: number[], cierra
       const ult = i === D.length - 1, en = i ? suave(lim((t - gira[i]) / dura)) : 1, sale = ult ? ce : suave(lim((t - gira[i + 1]) / dura)), ve = (i ? t >= gira[i] : true) && sale < (ult ? 0.98 : 1);
       [B, F, ...W.map((w) => w.g)].forEach((o) => { o.visible = ve; }); if (!ve) return;
       const tF = ABRE * (1 - en), tB = i ? ABRE * (1 - sale) : Math.min(tT, ABRE * (1 - sale)), pliega = sale > 0 || (!i && ab < 1), u = t - gira[i] - (i ? dura : 0.5), bote = u > 0 ? Math.sin(u * 26) * Math.exp(-u * 7) * 0.13 : 0;
-      F.rotation.x = Math.PI / 2 - tF; F.position.y = en * 0.003 * i; B.rotation.x = Math.PI / 2 - tB; B.position.z = -0.01 + sale * 0.004;
-      W.forEach(({g: w, d}, j) => { w.visible = ve && (!i || en > 0.15); // antes asoman por delante de la hoja que gira
-        w.position.set(0, Math.sin(tF) * d + 0.02 + j * 0.002 * sale, Math.cos(tF) * d); w.rotation.x = pliega ? Math.PI / 2 - tB : Math.PI / 2 - ABRE + bote * (1 + j * 0.25); }); anima(Math.floor(t * 15 + 0.01) / 15); // a 15 por segundo: se mueve como papel animado a mano
+      F.rotation.x = Math.PI / 2 - tF; F.position.y = en * 0.02 * i; B.rotation.x = Math.PI / 2 - tB; B.position.z = -0.01 + sale * 0.004;
+      B.visible = ult || sale < 0.88; W.forEach(({g: w, d}, j) => { w.visible = (!i || en > 0.15) && (ult || sale < 0.88); // fuera de ahí atraviesan la hoja que gira
+        w.position.set(0, Math.sin(tF) * d + 0.02 + en * 0.02 * i + j * 0.002 * sale, Math.cos(tF) * d); w.rotation.x = pliega ? Math.PI / 2 - tB : Math.PI / 2 - ABRE + bote * (1 + j * 0.25); }); anima(Math.floor(t * 15 + 0.01) / 15); // a 15 por segundo: se mueve como papel animado a mano
     }); return ce;
   };
 };
