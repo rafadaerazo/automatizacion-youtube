@@ -2,17 +2,23 @@
  "musica_propia": true,
  "lineas": [
   {
-   "texto": "You're on the Titanic. Five texts just came in. One of them is lying.",
+   "texto": "You're on the Titanic. One of these five texts will kill you.",
+   "quien": "N",
    "efectos": [
     [
      "thump/book",
-     0.0,
-     0.5
+     0,
+     0.45
     ],
     [
      "impact/deep",
      0.95,
-     0.45
+     0.5
+    ],
+    [
+     "ice/crack",
+     1.0,
+     0.35
     ],
     [
      "thump/door",
@@ -28,6 +34,7 @@
   },
   {
    "texto": "DON'T listen to the richest man on board.",
+   "quien": "N",
    "n": 1,
    "efectos": [
     [
@@ -44,10 +51,18 @@
   },
   {
    "texto": "Relax. We're safer here than in that little boat.",
-   "efectos": []
+   "quien": "R",
+   "efectos": [
+    [
+     "door/creak",
+     0.9,
+     0.2
+    ]
+   ]
   },
   {
-   "texto": "See the man throwing chairs into the sea? HELP HIM.",
+   "texto": "See the man throwing chairs into the sea? HELP him.",
+   "quien": "N",
    "n": 2,
    "efectos": [
     [
@@ -56,24 +71,127 @@
      0.6
     ],
     [
+     "phone/vibrate",
+     0.45,
+     0.35
+    ],
+    [
      "splash/big",
-     1.5,
+     1.35,
      0.25
     ],
     [
      "splash/big",
-     2.35,
+     2.2,
+     0.25
+    ],
+    [
+     "splash/big",
+     3.0,
      0.25
     ]
    ]
   },
   {
-   "texto": "Trust it? Or is this the lie?",
+   "texto": "That ship can see your rockets. It's NOT coming.",
+   "quien": "N",
+   "n": 3,
    "efectos": [
     [
+     "paper/page",
+     0,
+     0.6
+    ],
+    [
+     "phone/vibrate",
+     0.45,
+     0.35
+    ],
+    [
+     "explosion/far",
+     0.9,
+     0.3
+    ],
+    [
+     "snore/person",
+     2.1,
+     0.45
+    ]
+   ]
+  },
+  {
+   "texto": "Son, it's Dad. Go back to your cabin. It's only a drill.",
+   "quien": "D",
+   "n": 4,
+   "efectos": [
+    [
+     "paper/page",
+     0,
+     0.6
+    ],
+    [
+     "phone/vibrate",
+     0.45,
+     0.35
+    ]
+   ]
+  },
+  {
+   "texto": "Get on the lifeboat that's UPSIDE DOWN.",
+   "quien": "N",
+   "n": 5,
+   "efectos": [
+    [
+     "paper/page",
+     0,
+     0.6
+    ],
+    [
+     "phone/vibrate",
+     0.45,
+     0.35
+    ],
+    [
+     "splash/big",
+     1.0,
+     0.35
+    ]
+   ]
+  },
+  {
+   "texto": "The killer was Dad. It's 1912. He doesn't have a phone.",
+   "quien": "N",
+   "efectos": [
+    [
+     "paper/page",
+     0,
+     0.6
+    ],
+    [
+     "stamp/press",
+     1.0,
+     0.8
+    ],
+    [
      "impact/deep",
-     0.05,
-     0.4
+     2.9,
+     0.5
+    ]
+   ]
+  },
+  {
+   "texto": "So... who sent the other four?",
+   "quien": "N",
+   "efectos": [
+    [
+     "thump/book",
+     0.62,
+     0.6
+    ],
+    [
+     "phone/vibrate",
+     1.7,
+     0.5
     ]
    ]
   }

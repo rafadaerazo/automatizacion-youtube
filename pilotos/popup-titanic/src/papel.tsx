@@ -25,17 +25,21 @@ export const recorte = (p: THREE.Object3D, w: number, h: number, pinta: (x: X) =
 export const ANCHO = 3.7, LARGO = 3.75, ABRE = THREE.MathUtils.degToRad(100);
 export type Doble = {fondo: (x: X) => void; suelo: (x: X) => void; monta: (pon: (d: number) => THREE.Group) => (t: number) => void};
 const suave = (k: number) => k * k * (3 - 2 * k), lim = (k: number) => Math.min(1, Math.max(0, k));
-/** Libro con varias dobles páginas. `gira[i]` es el segundo en que se abre la doble i. */
-export const Libro = (p: THREE.Object3D, dobles: Doble[], gira: number[], dura = 0.6) => {
+/** Libro con varias dobles páginas. `gira[i]`: segundo en que se abre la doble i (la 0 abre la tapa); `cierra`: se cierra de golpe. Devuelve cuánto está cerrado al final. */
+export const Libro = (p: THREE.Object3D, dobles: Doble[], gira: number[], cierra: number, portada: (x: X) => void, dura = 0.6) => {
   const g = G(p), D = dobles.map((d) => {
     const B = G(g), F = G(g), pf = hoja(ANCHO, LARGO, d.fondo), ps = hoja(ANCHO, LARGO, d.suelo); B.add(pf); ps.rotation.x = Math.PI; ps.position.set(0, LARGO, -0.004); F.add(ps);
     const W: {g: THREE.Group; d: number}[] = [], anima = d.monta((q) => { const w = G(g); W.push({g: w, d: q}); return w; }); return {B, F, W, anima};
   });
-  return (t: number) => D.forEach(({B, F, W, anima}, i) => {
-    const en = suave(lim((t - gira[i]) / dura)), sale = i < D.length - 1 ? suave(lim((t - gira[i + 1]) / dura)) : 0, ve = t >= gira[i] && sale < 1;
-    [B, F, ...W.map((w) => w.g)].forEach((o) => { o.visible = ve; }); if (!ve) return;
-    const tF = ABRE * (1 - en), tB = ABRE * (1 - sale), u = t - gira[i] - dura, bote = u > 0 ? Math.sin(u * 26) * Math.exp(-u * 7) * 0.13 : 0;
-    F.rotation.x = Math.PI / 2 - tF; F.position.y = en * 0.004 * i; B.rotation.x = Math.PI / 2 - tB; B.position.z = -0.01 + sale * 0.004;
-    W.forEach(({g: w, d}, j) => { w.position.set(0, Math.sin(tF) * d + 0.01 + j * 0.002 * sale, Math.cos(tF) * d); w.rotation.x = sale > 0 ? Math.PI / 2 - tB : Math.PI / 2 - ABRE + bote * (1 + j * 0.25); }); anima(t);
-  });
+  const tapa = G(g, 0, 0.02, -0.03), carton = new THREE.Mesh(new THREE.BoxGeometry(ANCHO + 0.22, LARGO + 0.14, 0.08), new THREE.MeshStandardMaterial({color: '#7c1f22', roughness: 0.75})); carton.position.set(0, LARGO / 2 + 0.02, -0.05); carton.castShadow = carton.receiveShadow = true; const cara = hoja(ANCHO + 0.2, LARGO + 0.12, portada); cara.rotation.x = Math.PI; cara.position.set(0, LARGO + 0.08, -0.092); tapa.add(carton, cara);
+  return (t: number) => {
+    const ab = suave(lim((t - gira[0]) / 0.5)), ce = lim((t - cierra) / 0.42) ** 2, u0 = t - gira[0] - 0.5, tT = ABRE * (t < cierra ? ab : 1 - ce) + (u0 > 0 && u0 < 1 ? Math.sin(u0 * 24) * Math.exp(-u0 * 8) * 0.05 : 0); tapa.rotation.x = Math.PI / 2 - tT; tapa.position.y = 0.02 + (1 - tT / ABRE) * 0.12;
+    D.forEach(({B, F, W, anima}, i) => {
+      const ult = i === D.length - 1, en = i ? suave(lim((t - gira[i]) / dura)) : 1, sale = ult ? ce : suave(lim((t - gira[i + 1]) / dura)), ve = (i ? t >= gira[i] : true) && sale < (ult ? 0.98 : 1);
+      [B, F, ...W.map((w) => w.g)].forEach((o) => { o.visible = ve; }); if (!ve) return;
+      const tF = ABRE * (1 - en), tB = i ? ABRE * (1 - sale) : Math.min(tT, ABRE * (1 - sale)), pliega = sale > 0 || (!i && ab < 1), u = t - gira[i] - (i ? dura : 0.5), bote = u > 0 ? Math.sin(u * 26) * Math.exp(-u * 7) * 0.13 : 0;
+      F.rotation.x = Math.PI / 2 - tF; F.position.y = en * 0.003 * i; B.rotation.x = Math.PI / 2 - tB; B.position.z = -0.01 + sale * 0.004;
+      W.forEach(({g: w, d}, j) => { w.position.set(0, Math.sin(tF) * d + 0.02 + j * 0.002 * sale, Math.cos(tF) * d); w.rotation.x = pliega ? Math.PI / 2 - tB : Math.PI / 2 - ABRE + bote * (1 + j * 0.25); }); anima(Math.floor(t * 15 + 0.01) / 15); // a 15 por segundo: se mueve como papel animado a mano
+    }); return ce;
+  };
 };

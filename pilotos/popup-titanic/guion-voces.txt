@@ -11,12 +11,13 @@ ESTILO
 Native American English. Narrador: low, close to the mic, urgent, like someone warning you with no time to explain. Dry humour, never an advert. Lean on every "don't" and "not". Tiny pause after "Text one", "Text two"... The last question slow, almost a whisper. Personaje: first line, a rich man, smug and perfectly calm, holding a drink. Second line, a warm, loving father who sounds a little too calm.
 
 ===== ONE TEXT LIES =====
-Narrador: You're on the Titanic. Five texts just came in. One of them is lying.
+Narrador: You're on the Titanic. One of these five texts will kill you.
 Narrador: Text one: don't listen to the richest man on board.
 Personaje: Relax. We're safer here than in that little boat.
 Narrador: Text two: see the man throwing chairs into the sea? Help him.
-Narrador: Text three: that ship over there can see your rockets. It's not coming.
-Personaje: Text four. It's Dad. Go back to your cabin, it's only a drill.
+Narrador: Text three: that ship can see your rockets. It's not coming.
+Narrador: Text four:
+Personaje: Son, it's Dad. Go back to your cabin. It's only a drill.
 Narrador: Text five: get on the lifeboat that's upside down.
-Narrador: Got it? It's nineteen twelve. Dad doesn't have a phone.
+Narrador: The killer was Dad. It's nineteen twelve. He doesn't have a phone.
 Narrador: So... who sent the other four?
