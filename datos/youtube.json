@@ -1,5 +1,5 @@
 {
- "leido": "2026-12-27T01:35+00:00",
+ "leido": "2026-12-27T01:36+00:00",
  "suscriptores": 97,
  "videos": {
   "LST4CCuwnPQ": {
@@ -9,16 +9,20 @@
    "viewCount": 1043,
    "likeCount": 8,
    "commentCount": 0,
-   "retencion": []
+   "retencion": [],
+   "origen": {},
+   "paises": {}
   },
   "tGEqZRFzyUE": {
    "titulo": "Le cortó el pelo a su enemigo: Navidad de 1914 ✂️",
    "publicado": "2026-12-25T15:00:08Z",
    "duracion": "PT33S",
-   "viewCount": 1359,
+   "viewCount": 1360,
    "likeCount": 24,
    "commentCount": 0,
-   "retencion": []
+   "retencion": [],
+   "origen": {},
+   "paises": {}
   },
   "dHw245fbNOc": {
    "titulo": "La plaga del baile: no podían parar 💃",
@@ -433,7 +437,52 @@
      1,
      0.518
     ]
-   ]
+   ],
+   "origen": {
+    "NO_LINK_OTHER": 0,
+    "YT_CHANNEL": 10,
+    "YT_SEARCH": 21,
+    "YT_OTHER_PAGE": 1,
+    "SHORTS": 1219
+   },
+   "paises": {
+    "AR": [
+     97,
+     60
+    ],
+    "CO": [
+     66,
+     143
+    ],
+    "DO": [
+     14,
+     47
+    ],
+    "ES": [
+     53,
+     50
+    ],
+    "HN": [
+     18,
+     42
+    ],
+    "MX": [
+     198,
+     61
+    ],
+    "PE": [
+     63,
+     67
+    ],
+    "US": [
+     580,
+     101
+    ],
+    "VE": [
+     29,
+     39
+    ]
+   }
   },
   "ZHqWj1a8BIY": {
    "titulo": "El oso que se alistó en el ejército polaco 🐻",
@@ -848,7 +897,82 @@
      1,
      0.184
     ]
-   ]
+   ],
+   "origen": {
+    "NO_LINK_OTHER": 2,
+    "SUBSCRIBER": 1,
+    "YT_CHANNEL": 12,
+    "YT_SEARCH": 22,
+    "YT_OTHER_PAGE": 2,
+    "EXT_URL": 3,
+    "SHORTS": 1257
+   },
+   "paises": {
+    "AR": [
+     92,
+     46
+    ],
+    "BO": [
+     38,
+     70
+    ],
+    "CL": [
+     76,
+     42
+    ],
+    "CO": [
+     42,
+     41
+    ],
+    "CR": [
+     22,
+     42
+    ],
+    "EC": [
+     51,
+     31
+    ],
+    "ES": [
+     34,
+     40
+    ],
+    "GT": [
+     48,
+     45
+    ],
+    "HN": [
+     46,
+     36
+    ],
+    "MX": [
+     516,
+     47
+    ],
+    "NI": [
+     24,
+     25
+    ],
+    "PE": [
+     103,
+     50
+    ],
+    "PY": [
+     37,
+     37
+    ],
+    "SV": [
+     17,
+     70
+    ],
+    "UY": [
+     16,
+     46
+    ],
+    "VE": [
+     33,
+     41
+    ]
+   }
   },
   "wCOBYLGA_ck": {
    "titulo": "La guerra que Australia perdió contra unos pájaros 🐦 #historia",
@@ -1263,7 +1387,59 @@
      1,
      0.668
     ]
-   ]
+   ],
+   "origen": {
+    "NO_LINK_OTHER": 1,
+    "SUBSCRIBER": 1,
+    "YT_CHANNEL": 21,
+    "YT_SEARCH": 32,
+    "YT_OTHER_PAGE": 0,
+    "EXT_URL": 2,
+    "NOTIFICATION": 4,
+    "SHORTS": 1247
+   },
+   "paises": {
+    "AR": [
+     79,
+     48
+    ],
+    "BO": [
+     52,
+     47
+    ],
+    "CL": [
+     61,
+     904
+    ],
+    "EC": [
+     69,
+     46
+    ],
+    "ES": [
+     55,
+     48
+    ],
+    "GT": [
+     84,
+     65
+    ],
+    "HN": [
+     36,
+     58
+    ],
+    "MX": [
+     389,
+     52
+    ],
+    "PE": [
+     126,
+     54
+    ],
+    "SV": [
+     25,
+     62
+    ]
+   }
   },
   "ARDqcrY3Kdc": {
    "titulo": "5 lugares abandonados de Venezuela que parecen de otro planeta",
@@ -1678,7 +1854,20 @@
      1,
      0.204
     ]
-   ]
+   ],
+   "origen": {
+    "NO_LINK_OTHER": 2,
+    "SUBSCRIBER": 4,
+    "YT_CHANNEL": 10,
+    "YT_SEARCH": 25,
+    "RELATED_VIDEO": 35
+   },
+   "paises": {
+    "VE": [
+     11,
+     23
+    ]
+   }
   },
   "c2reqmP1bpM": {
    "titulo": "Lo que hay BAJO El Helicoide nunca apareció en los planos",
@@ -2005,13 +2194,20 @@
      1,
      0.143
     ]
-   ]
+   ],
+   "origen": {
+    "NO_LINK_OTHER": 0,
+    "YT_CHANNEL": 10,
+    "YT_SEARCH": 5,
+    "YT_OTHER_PAGE": 1
+   },
+   "paises": {}
   },
   "Ff4ugKv9ufk": {
    "titulo": "“La ciudad prohibida dentro de un rascacielos de Caracas” 🇻🇪🏢",
    "publicado": "2026-10-11T23:48:33Z",
    "duracion": "PT6M14S",
-   "viewCount": 1048,
+   "viewCount": 1045,
    "likeCount": 11,
    "commentCount": 5,
    "engagedViews": 641,
@@ -2420,7 +2616,23 @@
      1,
      0.163
     ]
-   ]
+   ],
+   "origen": {
+    "NO_LINK_OTHER": 10,
+    "SUBSCRIBER": 460,
+    "YT_CHANNEL": 12,
+    "YT_SEARCH": 22,
+    "RELATED_VIDEO": 506,
+    "YT_OTHER_PAGE": 8,
+    "PLAYLIST": 1,
+    "NOTIFICATION": 1
+   },
+   "paises": {
+    "VE": [
+     476,
+     36
+    ]
+   }
   },
   "j18OwGbiGxE": {
    "titulo": "El colapso de Toyota en Venezuela: La historia de la planta de Cumaná",
@@ -2835,7 +3047,30 @@
      1,
      0.21
     ]
-   ]
+   ],
+   "origen": {
+    "NO_LINK_OTHER": 11,
+    "SUBSCRIBER": 257,
+    "YT_CHANNEL": 19,
+    "YT_SEARCH": 57,
+    "RELATED_VIDEO": 187,
+    "YT_OTHER_PAGE": 4,
+    "PLAYLIST": 2
+   },
+   "paises": {
+    "ES": [
+     11,
+     16
+    ],
+    "MX": [
+     11,
+     49
+    ],
+    "VE": [
+     97,
+     46
+    ]
+   }
   },
   "C0Ip-z1v-Cs": {
    "titulo": "5 Minutes to Stop World War 3 🔥💣💥",
@@ -3250,7 +3485,17 @@
      1,
      0.102
     ]
-   ]
+   ],
+   "origen": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 2,
+    "YT_CHANNEL": 11,
+    "YT_SEARCH": 3,
+    "RELATED_VIDEO": 34,
+    "YT_OTHER_PAGE": 1,
+    "EXT_URL": 1
+   },
+   "paises": {}
   },
   "a_d1J87BgNM": {
    "titulo": "El momento exacto del arresto de Maduro 😳",
@@ -3264,7 +3509,15 @@
    "averageViewPercentage": 21.76,
    "subscribersGained": 0,
    "shares": 0,
-   "retencion": []
+   "retencion": [],
+   "origen": {
+    "NO_LINK_OTHER": 0,
+    "YT_CHANNEL": 13,
+    "YT_OTHER_PAGE": 1,
+    "NOTIFICATION": 1,
+    "SHORTS": 2
+   },
+   "paises": {}
   },
   "eDk1Qif2EyM": {
    "titulo": "La guerra que empezó por unos pasteles 🍰 #historia",
@@ -3679,7 +3932,54 @@
      1,
      0.761
     ]
-   ]
+   ],
+   "origen": {
+    "NO_LINK_OTHER": 0,
+    "YT_CHANNEL": 23,
+    "YT_SEARCH": 58,
+    "RELATED_VIDEO": 1,
+    "YT_OTHER_PAGE": 16,
+    "NOTIFICATION": 9,
+    "SHORTS": 1429
+   },
+   "paises": {
+    "AR": [
+     82,
+     63
+    ],
+    "CL": [
+     75,
+     90
+    ],
+    "CO": [
+     38,
+     54
+    ],
+    "DO": [
+     17,
+     66
+    ],
+    "ES": [
+     251,
+     157
+    ],
+    "GT": [
+     20,
+     81
+    ],
+    "MX": [
+     531,
+     133
+    ],
+    "PE": [
+     102,
+     70
+    ],
+    "US": [
+     133,
+     98
+    ]
+   }
   },
   "rdNDShLngew": {
    "titulo": "💀 El primer ASESINATO de la historia (Hace 430.000 años)",
@@ -4094,7 +4394,70 @@
      1,
      0.316
     ]
-   ]
+   ],
+   "origen": {
+    "NO_LINK_OTHER": 0,
+    "YT_CHANNEL": 24,
+    "YT_SEARCH": 57,
+    "YT_OTHER_PAGE": 13,
+    "EXT_URL": 2,
+    "NOTIFICATION": 7,
+    "SHORTS": 1308
+   },
+   "paises": {
+    "AR": [
+     157,
+     50
+    ],
+    "BO": [
+     34,
+     41
+    ],
+    "CL": [
+     100,
+     75
+    ],
+    "CO": [
+     73,
+     41
+    ],
+    "CR": [
+     28,
+     47
+    ],
+    "DO": [
+     29,
+     63
+    ],
+    "ES": [
+     152,
+     58
+    ],
+    "GT": [
+     40,
+     34
+    ],
+    "HN": [
+     23,
+     50
+    ],
+    "MX": [
+     206,
+     52
+    ],
+    "PE": [
+     128,
+     53
+    ],
+    "US": [
+     57,
+     71
+    ],
+    "VE": [
+     22,
+     57
+    ]
+   }
   },
   "8JAG7n4Lgz4": {
    "titulo": "La primera red social tiene 40.000 años. 🖐️🔴",
@@ -4509,7 +4872,30 @@
      1,
      0.392
     ]
-   ]
+   ],
+   "origen": {
+    "NO_LINK_OTHER": 0,
+    "YT_CHANNEL": 18,
+    "YT_SEARCH": 8,
+    "RELATED_VIDEO": 2,
+    "YT_OTHER_PAGE": 3,
+    "NOTIFICATION": 3,
+    "SHORTS": 278
+   },
+   "paises": {
+    "AR": [
+     37,
+     229
+    ],
+    "CU": [
+     12,
+     35
+    ],
+    "MX": [
+     44,
+     41
+    ]
+   }
   },
   "VJo_qfBR2gU": {
    "titulo": "El secreto apestoso de Roma que nadie te contó sobre su ropa",
@@ -4924,7 +5310,23 @@
      1,
      0.308
     ]
-   ]
+   ],
+   "origen": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 3,
+    "YT_CHANNEL": 42,
+    "YT_SEARCH": 18,
+    "YT_OTHER_PAGE": 2,
+    "EXT_URL": 1,
+    "NOTIFICATION": 6,
+    "SHORTS": 227
+   },
+   "paises": {
+    "ES": [
+     73,
+     64
+    ]
+   }
   },
   "3RgoFNTZKe4": {
    "titulo": "38 MINUTOS! La guerra más corta de la historia⚔️⚡️",
@@ -5339,7 +5741,50 @@
      1,
      0.676
     ]
-   ]
+   ],
+   "origen": {
+    "NO_LINK_OTHER": 0,
+    "YT_CHANNEL": 49,
+    "YT_SEARCH": 10,
+    "RELATED_VIDEO": 18,
+    "YT_OTHER_PAGE": 17,
+    "NOTIFICATION": 7,
+    "SHORTS": 1123
+   },
+   "paises": {
+    "AR": [
+     121,
+     63
+    ],
+    "CL": [
+     107,
+     73
+    ],
+    "CO": [
+     28,
+     88
+    ],
+    "ES": [
+     310,
+     159
+    ],
+    "MX": [
+     206,
+     73
+    ],
+    "PE": [
+     75,
+     69
+    ],
+    "US": [
+     79,
+     97
+    ],
+    "VE": [
+     35,
+     68
+    ]
+   }
   },
   "F7BC1f9kF9o": {
    "titulo": "La mayor mentira de la II Guerra Mundial 🤫🎭",
@@ -5754,7 +6199,46 @@
      1,
      0.493
     ]
-   ]
+   ],
+   "origen": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 2,
+    "YT_CHANNEL": 65,
+    "YT_SEARCH": 31,
+    "RELATED_VIDEO": 8,
+    "YT_OTHER_PAGE": 17,
+    "SHORTS": 976
+   },
+   "paises": {
+    "AR": [
+     69,
+     64
+    ],
+    "CL": [
+     46,
+     45
+    ],
+    "CO": [
+     29,
+     101
+    ],
+    "ES": [
+     278,
+     57
+    ],
+    "MX": [
+     191,
+     91
+    ],
+    "PE": [
+     44,
+     109
+    ],
+    "US": [
+     54,
+     91
+    ]
+   }
   },
   "ux3h2b_UKts": {
    "titulo": "Así cayó el hombre más intocable del mundo en 4 minutos. #misterio #operaciónmilitar",
@@ -6169,7 +6653,22 @@
      1,
      0.586
     ]
-   ]
+   ],
+   "origen": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 2,
+    "YT_CHANNEL": 51,
+    "YT_SEARCH": 1,
+    "YT_OTHER_PAGE": 2,
+    "EXT_URL": 3,
+    "SHORTS": 1
+   },
+   "paises": {
+    "ES": [
+     31,
+     109
+    ]
+   }
   }
  }
 }
