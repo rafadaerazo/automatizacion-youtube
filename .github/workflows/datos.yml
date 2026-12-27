@@ -21,6 +21,14 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      - continue-on-error: true  # un fallo del canal en inglés no debe parar el español
+        run: '[ -z "$YT_REFRESH_TOKEN" ] || python3 scripts/datos.py'
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN_EN }}
+          YT_CANAL: '@pendiente'  # poner el @ del canal en inglés; hasta entonces no sube nada
+          YT_DATOS: datos/en
       - run: |
           git config user.name github-actions
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com

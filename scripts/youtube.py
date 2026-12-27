@@ -5,11 +5,13 @@
 Guarda "miniatura_puesta" al ponerla; si falla, lo reintenta en la siguiente ejecución sin volver a subir el vídeo.
 Con "parar": true, un vídeo ya subido pasa a privado y no se publica.
 {"comprobar": true} solo prueba las claves y el canal.
+Canal en inglés: misma forma en cola-en/, con YT_CANAL, YT_COLA e YT_IDIOMA (ver .github/workflows/youtube.yml).
 """
 import datetime as d, glob, json, os, sys, time, urllib.error, urllib.parse, urllib.request
 
 API = os.environ.get("YT_API", "https://www.googleapis.com")
-CANAL = "@historiasconcafeyt"
+CANAL = os.environ.get("YT_CANAL", "@historiasconcafeyt").lower()
+IDIOMA = os.environ.get("YT_IDIOMA", "es")
 AUTH = os.environ.get("YT_AUTH", "https://oauth2.googleapis.com/token")
 
 
@@ -50,7 +52,7 @@ def cuando(q):
 def subir(q, auth):
     fecha = cuando(q)
     meta = {"snippet": {"title": q["titulo"], "description": q["texto"], "tags": q.get("etiquetas", []),
-                        "categoryId": "27", "defaultLanguage": "es", "defaultAudioLanguage": "es"},
+                        "categoryId": "27", "defaultLanguage": IDIOMA, "defaultAudioLanguage": IDIOMA},
             "status": estado(publishAt=fecha.astimezone(d.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))}
     video = open(q["video"], "rb").read()
     cab, _ = pide(f"{API}/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status", json.dumps(meta).encode(),
@@ -114,4 +116,4 @@ def recorre(carpeta, entrar, subir, parar, miniatura=None):
 
 
 if __name__ == "__main__":
-    recorre("cola", token, subir, parar, miniatura)
+    recorre(os.environ.get("YT_COLA", "cola"), token, subir, parar, miniatura)

@@ -119,6 +119,12 @@ No puedes oír el audio: dilo siempre. Comprueba la voz con un transcriptor (p. 
 - Los días sin TikTok: YouTube sale igual, y al usuario se le manda el vídeo con el texto de TikTok listo para copiar, por si quiere subirlo a mano. Sin insistir.
 - Si Metricool cambia o quita su plan gratuito, avisa enseguida; el plan B son los borradores de TikTok con una app propia (llegan sin texto y publica el usuario). No contratar nada.
 
+## Segundo canal, en inglés: "One Text Lies" (27-12-2026)
+- Formato, decisiones y fuentes: `pilotos/NICHO.md`. Primer vídeo: `pilotos/popup-titanic`. Voces: la misma tarea del PC, con el guion en inglés en `guion-voces.txt`.
+- YouTube: misma subida propia, con la cola en `cola-en/`, el secreto `YT_REFRESH_TOKEN_EN` y el @ del canal en `YT_CANAL` (en `youtube.yml` y `datos.yml`; con `@pendiente` se niega a subir). Al conectarlo, prueba primero con `cola-en/000-prueba.json` y `{"comprobar": true}`.
+- NO publicar nada en este canal sin el visto bueno del usuario: su autorización permanente vale solo para Historias con Café.
+- Metricool gratis solo admite una marca, que ya usa el canal español: el TikTok en inglés lo sube él a mano.
+
 ## Facebook (petición del usuario, 23-12-2026)
 - Cada short, también como reel en la Página de Facebook del canal, automático y sin Metricool: `scripts/facebook.py`, mismo sistema que YouTube, con `cola-fb/NNN-nombre.json` y el secreto `FB_PAGE_TOKEN`, que pone el usuario.
 - NO ACTIVO (23-12-2026): el canal de Facebook es un perfil, no una Página, y Facebook no deja publicar en perfiles por API. El usuario no quiere crear una Página. No crees archivos en `cola-fb/`: envíale el texto de Facebook junto a cada short para que lo suba él.

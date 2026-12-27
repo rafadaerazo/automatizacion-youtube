@@ -60,7 +60,10 @@ with tempfile.TemporaryDirectory() as t:
     pon({**q, "fecha": "2020-01-01T00:00:00+01:00"}); r = corre(); assert r.returncode == 1 and "id" not in lee() and "pasado" in lee()["error"]
     pon({"comprobar": True}); n = len(visto); assert corre().returncode == 0 and lee()["canal"] and len(visto) == n + 1
     canal[0] = "@otro"; pon(q); n = len(visto); assert corre().returncode == 1 and "id" not in lee() and len(visto) == n + 1, "otro canal: no sube"
-    pon(q); r = corre(YT_REFRESH_TOKEN=""); assert r.returncode == 1 and "YT_REFRESH_TOKEN" in r.stderr
+    os.mkdir(t + "/cola-en"); f = t + "/cola-en/1.json"; pon(q); en = dict(YT_COLA="cola-en", YT_IDIOMA="en"); n = len(visto)
+    assert corre(**en).returncode == 1 and "id" not in lee() and len(visto) == n + 1, "las claves de otro canal no suben al inglés"
+    assert corre(**en, YT_CANAL="@Otro").returncode == 0 and lee()["id"] == "ID1" and json.loads(visto[n + 2][2])["snippet"]["defaultLanguage"] == "en"
+    f = t + "/cola/1.json"; pon(q); r = corre(YT_REFRESH_TOKEN=""); assert r.returncode == 1 and "YT_REFRESH_TOKEN" in r.stderr
 
     guion, f = os.path.join(os.path.dirname(guion), "facebook.py"), t + "/cola-fb/1.json"
     os.mkdir(t + "/cola-fb"); env.update(FB_API=u, FB_PAGE_TOKEN="p")
