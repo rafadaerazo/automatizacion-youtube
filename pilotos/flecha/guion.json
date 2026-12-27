@@ -1,0 +1,48 @@
+{
+ "locutor": "google:Elio",
+ "bpm": 96,
+ "lineas": [
+  {
+   "quien": "narrador",
+   "texto": "Una flecha te entra por la cara. Quince centímetros."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Tiran del palo... y la punta se queda dentro."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Le pasó a un príncipe inglés de dieciséis años, en 1403."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Su cirujano ensancha el agujero con palitos untados en miel."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Y la miel, sin que él lo sepa, mata bacterias."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Luego inventa una pinza con tornillo: entra cerrada, gira, y se abre dentro de la punta."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Un poco a un lado, un poco al otro... ¡y fuera!"
+  },
+  {
+   "quien": "narrador",
+   "texto": "Vino blanco, más miel, y en unos veinte días, cerrado."
+  },
+  {
+   "quien": "narrador",
+   "texto": "El chaval vivió. Y acabó siendo rey."
+  }
+ ],
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/John_Bradmore",
+  "https://www.medievalists.net/2023/08/prince-hal-head-wound/",
+  "https://journals.sagepub.com/doi/10.1177/00031348251385445",
+  "https://www.historyhit.com/facts-about-the-battle-of-shrewsbury/"
+ ]
+}
