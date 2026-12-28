@@ -27,7 +27,7 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN_EN }}
-          YT_CANAL: '@pendiente'  # poner el @ del canal en inglés; hasta entonces no sube nada
+          YT_CANAL: '@onetextlies'
           YT_DATOS: datos/en
       - run: |
           git config user.name github-actions

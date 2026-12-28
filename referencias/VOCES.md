@@ -12,7 +12,7 @@ Hace falta Claude in Chrome. Si esta sesión no tiene esas herramientas o corre 
 
 ## Cómo entregarlos
 Guárdalos en la carpeta `voces/` del vídeo (por ejemplo, `shorts/006-caballo-hans/voces/1.wav`), en la rama `main`:
-- con git, si este PC puede subir a ese repositorio;
+- con git, si este PC puede subir a ese repositorio (el 28-12-2026 `git push` se quedaba colgado: no esperes más de un minuto y usa la web);
 - si no, con Chrome: `https://github.com/rafadaerazo/automatizacion-youtube/upload/main/CARPETA/voces`, con la sesión de GitHub del usuario ya abierta;
 - si tampoco, déjalos en Descargas y pide al usuario que los arrastre al chat "Automatización YouTube".
 
@@ -22,7 +22,7 @@ Al acabar, di qué audios has subido y cuánto dura cada uno.
 
 ## Enlazar los shorts con el vídeo largo (el usuario lo pidió el 28-12-2026)
 Hazlo antes que las voces, aunque no haya voces pendientes. Son las filas `pendiente` de `referencias/ENLACES.md`:
-1. Abre la dirección de la fila en su Chrome, en el canal Historias con Café (si Chrome está en el canal en inglés, cambia con el menú de la cuenta). Comprueba que el título es el del short.
+1. Abre la dirección de la fila en su Chrome, en el canal Historias con Café (son dos cuentas de Google distintas: si Chrome está en One Text Lies, cambia desde el menú de cuenta de Studio; el de youtube.com no sirve). Comprueba que el título es el del short.
 2. «Vídeo relacionado» (puede estar en «Mostrar más») → elige el de la fila → Guardar. No cambies nada más: ni título, ni visibilidad, ni fecha.
 3. Recarga, comprueba que se ha guardado y cambia `pendiente` por `hecho` en `main` (con git o con el editor de GitHub).
 - Si el short aún no es público y Studio no deja elegirlo, déjalo `pendiente` para otro día.
