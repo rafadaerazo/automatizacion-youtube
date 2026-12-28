@@ -56,6 +56,8 @@ En cada vídeo nuevo, aplica al menos una mejora de esta lista y apunta el resul
 - El 006 en YouTube: 910 visitas y 21 me gusta en 1 h 40 min. Comparar a las 16 h y media con 1.044-1.288 de los anteriores. El largo de la Gioconda lleva 1 visita en 2 h 40 min: YouTube no lo está enseñando; mirarlo a los 7 días antes de decidir si sigue uno por semana.
 - Ritmo: mantener uno al día hasta el 10-1 para comparar arranques (007 y 008) y temas latinoamericanos (desde el 009). Si para entonces ninguno pasa de 2.000 visitas, bajar a 4 o 5 por semana y dedicar más tiempo a cada uno.
 
+- 28-12, 03:03: el 006 (Hans) lleva 3.548 visitas y 41 me gusta en 9 h; es el primero que pasa del techo de 1.000-1.540. 102 suscriptores. Novedades frente al 005: voz Elio, segunda frase con acción, animal y 18:00 en vez de 16:00. 007 y 008 llevan Elio y arranque con acción, sin animal y a las 16:00: NO cambiarles la hora, sirven de comparación. Si también despegan, apunta a voz y arranque; si no, a animal u hora. Cacareco (animal) se adelanta al 1-1 y el calendario pasa al 2-1.
+
 ## Ritmo y espacio
 - Un short al día desde el 23-12-2026 (petición del usuario). Resumen semanal los domingos.
 - Cada short ocupa unos 17 MB en el repo. Antes de llegar a 1 GB (unos dos meses), proponer otra forma de guardar los MP4.
