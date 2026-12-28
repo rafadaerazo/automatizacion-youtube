@@ -5,33 +5,13 @@ import '@fontsource/anton';
 import tiempos from './tiempos.json';
 import guion from '../guion.json';
 import * as THREE from 'three';
-import {Cartel, Escena3D, Montar, Plaza, Trajeado, alcanza, andar, bola, caja, cil, habla, mira, paso, pieza} from '../../../lib/m3d';
+import {Caballo, Cartel, Escena3D, Montar, Plaza, Trajeado, alcanza, andar, bola, caja, cil, habla, mira, paso, pieza} from '../../../lib/m3d';
 
 type M = ReturnType<typeof Trajeado>;
 const G = (p: THREE.Object3D, x = 0, y = 0, z = 0) => { const g = new THREE.Group(); g.position.set(x, y, z); p.add(g); return g; };
 const pon = (m: M, x: number, z: number, ry = 0, y = 0) => { m.g.position.set(x, y, z); m.g.rotation.y = ry; return m; };
 const brazos = (m: M, ix: number, iz: number, dx: number, dz: number, ib = 0, db = 0) => { m.bi.a.rotation.set(ix, 0, iz); m.bd.a.rotation.set(dx, 0, dz); m.bi.b.rotation.set(ib, 0, 0); m.bd.b.rotation.set(db, 0, 0); };
 
-/** Caballo cabezón: mira hacia +z. `ojos(x, y, abre)` mueve las pupilas; `pata(k)` levanta la mano derecha (0 suelo, 1 arriba). */
-const Caballo = (p: THREE.Object3D) => {
-  const C = '#b8702f', O = '#4a2812', CL = '#f0dcc0', g = G(p), cad = G(g, 0, 1.62, 0);
-  const cu = pieza(bola(0.72), C, 0, 0, 0, cad); cu.scale.set(0.88, 0.95, 1.5); const pe = pieza(bola(0.6), C, 0, 0.12, 0.72, cad); pe.scale.set(0.95, 1.1, 0.9); const gr = pieza(bola(0.62), C, 0, 0.08, -0.72, cad); gr.scale.set(1, 1.02, 0.95);
-  const cola = G(cad, 0, 0.35, -1.25), co = pieza(bola(0.24, 1), O, 0, -0.5, -0.12, cola); co.scale.set(0.8, 2.6, 0.8);
-  const cue = pieza(cil(0.33, 0.54, 1.35, 9), C, 0, 0.78, 1.0, cad); cue.rotation.x = 0.36; for (let i = 0; i < 6; i++) pieza(bola(0.2, 1), O, 0, 0.35 + i * 0.24, 0.48 + i * 0.1, cad).scale.set(0.5, 1, 1);
-  const cab = G(cad, 0, 1.5, 1.28); const cr = pieza(bola(0.54), C, 0, 0.18, 0, cab); cr.scale.set(0.95, 1.05, 0.95); const ho = pieza(cil(0.3, 0.42, 0.82, 9), C, 0, -0.12, 0.5, cab); ho.rotation.x = 1.15; const mo = pieza(bola(0.36), '#8a5a44', 0, -0.3, 0.84, cab); mo.scale.set(1.05, 0.85, 0.85);
-  const lu = pieza(bola(0.2, 1), CL, 0, 0.36, 0.42, cab); lu.scale.set(0.55, 1.5, 0.45); [-1, 1].forEach((q) => pieza(bola(0.055, 1), '#3a2018', q * 0.15, -0.2, 1.12, cab));
-  const orejas = [-1, 1].map((q) => { const e = G(cab, q * 0.27, 0.62, -0.05); const a = pieza(new THREE.ConeGeometry(0.13, 0.42, 6), C, 0, 0.17, 0, e); a.rotation.z = -q * 0.22; pieza(new THREE.ConeGeometry(0.07, 0.28, 5), CL, q * 0.02, 0.14, 0.07, e).rotation.z = -q * 0.22; return e; });
-  [[0, 0.72, 0.1, 0.2], [-0.1, 0.62, 0.3, 0.17], [0.09, 0.56, 0.38, 0.15], [0, 0.6, -0.25, 0.24]].forEach(([x, y, z, r]) => pieza(bola(r, 1), O, x, y, z, cab));
-  const oj = [-1, 1].map((q) => { const o = G(cab, q * 0.29, 0.3, 0.36); pieza(bola(0.2), '#ffffff', 0, 0, 0, o).castShadow = false; const pu = pieza(bola(0.105), '#17120f', 0, 0, 0.14, o); const br = pieza(bola(0.03, 1), '#ffffff', 0.035, 0.05, 0.235, o); const pa = pieza(bola(0.208), C, 0, 0, 0, o); const ce = pieza(caja(0.27, 0.07, 0.08), O, 0, 0.24, 0.14, o); return {o, pu, br, pa, ce, q}; });
-  const boca = G(cab, 0, -0.42, 1.0); const di = pieza(caja(0.46, 0.2, 0.12), '#fffdf4', 0, 0.02, 0.08, boca); for (let i = -2; i < 3; i++) pieza(caja(0.014, 0.2, 0.125), '#c9bfae', i * 0.085, 0.02, 0.082, boca); void di;
-  const ante = [-1, 1].map((q) => { const a = G(cab, q * 0.52, 0.27, 0.42); pieza(caja(0.07, 0.62, 0.66), '#2f1b10', 0, 0, 0, a); return a; }), tira = [pieza(caja(1.1, 0.09, 0.09), '#2f1b10', 0, 0.6, 0.36, cab), pieza(caja(1.0, 0.62, 0.05), '#2f1b10', 0, 0.27, 0.74, cab)];
-  const pata = (x: number, z: number) => { const a = G(g, x, 1.32, z); pieza(cil(0.2, 0.15, 0.68, 8), C, 0, -0.32, 0, a); const b = G(a, 0, -0.64, 0); pieza(cil(0.14, 0.12, 0.5, 8), CL, 0, -0.24, 0, b); pieza(cil(0.15, 0.21, 0.2, 9), '#2b2320', 0, -0.58, 0.02, b); return {a, b}; };
-  pata(-0.36, 0.72); const P = pata(0.36, 0.72); pata(-0.36, -0.78); pata(0.36, -0.78);
-  const tapa = (v: boolean) => { ante.forEach((x) => { x.visible = v; }); tira.forEach((x) => { x.visible = v; }); }; tapa(false);
-  return {g, cad, cab, tapa, ante, tira,
-    pata: (k: number) => { P.a.rotation.x = -k * 1.15; P.b.rotation.x = k * 1.7; },
-    gesto: (t: number, o: {x?: number; y?: number; abre?: number; ceja?: number; dientes?: number} = {}) => { const {x = 0, y = 0, abre = 1, ceja = 0, dientes = 0} = o, par = (t + 0.7) % 2.7 < 0.13; oj.forEach((e) => { e.pu.position.set(x * 0.09, y * 0.08, 0.13); e.br.position.set(x * 0.09 + 0.035, y * 0.08 + 0.05, 0.225); e.o.scale.setScalar(abre); e.pa.visible = par; e.ce.position.y = 0.24 + Math.max(0, -ceja) * 0.09; e.ce.rotation.z = -e.q * ceja * 0.5; }); boca.visible = dientes > 0; boca.scale.set(0.7 + dientes * 0.4, 0.5 + dientes * 0.7, 1); orejas.forEach((e, i) => { e.rotation.x = Math.sin(t * 5 + i * 2) * 0.15; }); cola.rotation.z = Math.sin(t * 3) * 0.35; }};
-};
 type H = ReturnType<typeof Caballo>;
 const quieto = (h: H, t: number, x: number, z: number, ry: number) => { h.g.position.set(x, 0, z); h.g.rotation.y = ry; h.cad.position.y = 1.62 + Math.sin(t * 3) * 0.015; h.cab.rotation.set(0, 0, 0); h.pata(0); };
 /** Altura de la pata para que golpee justo en los segundos dados. */

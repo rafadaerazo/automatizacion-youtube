@@ -5,7 +5,24 @@
  "lineas": [
   {
    "quien": "narrador",
-   "texto": "¡Cañonazos, discursos y una carroza... para enterrar una pierna!"
+   "texto": "¡Cañonazos, discursos y una carroza... para enterrar una pierna!",
+   "efectos": [
+    [
+     "explosion/big",
+     0.06,
+     0.35
+    ],
+    [
+     "horse/trot",
+     1.95,
+     0.3
+    ],
+    [
+     "coin/bright",
+     3.35,
+     0.2
+    ]
+   ]
   },
   {
    "quien": "personaje",
@@ -17,11 +34,40 @@
   },
   {
    "quien": "narrador",
-   "texto": "La perdió por un cañonazo francés, en la Guerra de los Pasteles."
+   "texto": "La perdió por un cañonazo francés, en la Guerra de los Pasteles.",
+   "efectos": [
+    [
+     "explosion/near",
+     0.42,
+     0.4
+    ],
+    [
+     "jump/spring",
+     1.25,
+     0.3
+    ],
+    [
+     "land/heavy",
+     2.5,
+     0.4
+    ]
+   ]
   },
   {
    "quien": "narrador",
-   "texto": "Pero dos años después del funeral, la gente se harta de él, la desentierra y la arrastra por las calles con una cuerda."
+   "texto": "Pero dos años después del funeral, la gente se harta de él, la desentierra y la arrastra por las calles con una cuerda.",
+   "efectos": [
+    [
+     "crowd/boo",
+     2.0,
+     0.25
+    ],
+    [
+     "step/gravel",
+     3.6,
+     0.4
+    ]
+   ]
   },
   {
    "quien": "personaje",
@@ -29,7 +75,14 @@
   },
   {
    "quien": "narrador",
-   "texto": "¿Y la de repuesto? Se la quitaron unos soldados de Illinois. Y allí sigue, en un museo."
+   "texto": "¿Y la de repuesto? Se la quitaron unos soldados de Illinois. Y allí sigue, en un museo.",
+   "efectos": [
+    [
+     "crowd/cheer",
+     1.1,
+     0.15
+    ]
+   ]
   },
   {
    "quien": "narrador",

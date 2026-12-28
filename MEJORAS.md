@@ -58,6 +58,11 @@ En cada vídeo nuevo, aplica al menos una mejora de esta lista y apunta el resul
 
 - 28-12, 03:03: el 006 (Hans) lleva 3.548 visitas y 41 me gusta en 9 h; es el primero que pasa del techo de 1.000-1.540. 102 suscriptores. Novedades frente al 005: voz Elio, segunda frase con acción, animal y 18:00 en vez de 16:00. 007 y 008 llevan Elio y arranque con acción, sin animal y a las 16:00: NO cambiarles la hora, sirven de comparación. Si también despegan, apunta a voz y arranque; si no, a animal u hora. Cacareco (animal) se adelanta al 1-1 y el calendario pasa al 2-1.
 
+- Revisión del 28-12 por la mañana: 102 suscriptores (+5 en un día). El 006 (Hans), a las 15 h, lleva 5.083 visitas y 40 me gusta; los anteriores, a las 16 h y media, entre 1.044 y 1.288. El largo, 12 visitas. TikTok, sin cambios en Metricool (006: 898).
+- Curva del 004 (32 s; se ve el 58 %): la caída va del 13 % al 25 % (segundos 4 a 8), de 1,12 a 0,65, como en el 001 y el 002. Mejora del 009: cuatro planos distintos en los primeros 4,6 s y, justo en ese tramo, una pregunta de un personaje y su respuesta sorpresa («El resto está vivo»). Comprobar en su curva los segundos 4 a 8.
+- 009: sale a las 18:00 en YouTube, la hora de Hans; 007 y 008, a las 16:00. Es el primero de tema latinoamericano de esta tanda.
+- 009: `lib/m3d.tsx` tiene ya `Caballo` (con colores). En el propio short: `Calle` (México colonial), `Canon`, `Urna`, `General`, `Mexicano`, `Curioso`, `Yanqui`, `Tarta`. Si alguien huye tirando de algo, cámara por detrás y caras vueltas hacia ella: de frente, lo que arrastran no se ve.
+
 ## Ritmo y espacio
 - Un short al día desde el 23-12-2026 (petición del usuario). Resumen semanal los domingos.
 - Cada short ocupa unos 17 MB en el repo. Antes de llegar a 1 GB (unos dos meses), proponer otra forma de guardar los MP4.
