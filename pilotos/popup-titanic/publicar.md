@@ -5,7 +5,7 @@
 - Hora: martes 29-12-2026, 21:00 de Madrid (15:00 en Nueva York). Es una apuesta: el canal aún no tiene datos.
 - Visibilidad: programado y público. No es contenido para niños. Contenido alterado o sintético realista: no (son dibujos). Categoría: Educación. Idioma: inglés.
 - Se sube UNA vez, desde Studio. No crear archivo en `cola-en/`.
-- Estado: **pendiente**. Al programarlo, apuntar aquí la dirección del vídeo.
+- Estado: **programado** el 28-12-2026 desde Studio, con miniatura: https://youtube.com/shorts/IZ2uk085eso
 
 ## Título
 You're on the Titanic. One of these 5 texts is a lie.
