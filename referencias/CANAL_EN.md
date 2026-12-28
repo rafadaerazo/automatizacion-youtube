@@ -1,7 +1,7 @@
 # Canal en inglés: poner nombre, foto y banner (encargo del usuario, 28-12-2026)
 
-Para una sesión LOCAL en el PC del usuario, con Claude in Chrome. Estado: **pendiente**
-Dirección final del canal (@): **por apuntar**
+Para una sesión LOCAL en el PC del usuario, con Claude in Chrome. Estado: **hecho**
+Dirección final del canal (@): **@onetextlies**
 
 1. Abre https://studio.youtube.com y comprueba en qué canal estás. Es el canal en inglés, antes de stickman, con 1 vídeo. Si sale «Historias con Café» u otro, cambia de canal con el menú de la cuenta. Si no estás seguro de cuál es, para y pregunta al usuario: en «Historias con Café» NO se cambia nada.
 2. Descarga a una carpeta nueva de Descargas:
