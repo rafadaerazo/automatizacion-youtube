@@ -20,4 +20,4 @@ Al hacer cada uno, borra su fila. Cuando queden menos de 3, propone temas nuevos
 Recibidas el 22-12-2026: las siete, del 23 al 29 de diciembre. Textos revisados, sin faltas.
 Miniaturas definitivas: el usuario decidió el 22-12-2026 usar las que hay; no volver a pedir la de la tregua.
 
-Recibidas el 28-12-2026: 30-12, 31-12, 1-1, 2-1, 4-1, 5-1 y la del Titanic (canal en inglés). Textos revisados, sin faltas. En la del 30-12 se cambió la banda azul y blanca del general por la de México. Falta la del 3-1 (barco en mula).
+Recibidas el 28-12-2026: todas, del 30-12 al 5-1, y la del Titanic (canal en inglés). Textos revisados, sin faltas. En la del 30-12 se cambió la banda azul y blanca del general por la de México.
