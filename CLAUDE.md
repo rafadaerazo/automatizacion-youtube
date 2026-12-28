@@ -130,7 +130,7 @@ No puedes oír el audio: dilo siempre. Comprueba la voz con un transcriptor (p. 
 ## Segundo canal, en inglés: "One Text Lies" (27-12-2026)
 - Nombre: One Text Lies. Foto y banner: `pilotos/marca-en/` (`marca.cjs` los dibuja); los pone la tarea del PC con `referencias/CANAL_EN.md`, donde apunta el @.
 - Formato, decisiones y fuentes: `pilotos/NICHO.md`. Primer vídeo: `pilotos/popup-titanic`. Voces: la misma tarea del PC, con el guion en inglés en `guion-voces.txt`.
-- YouTube: misma subida propia, con la cola en `cola-en/`, el secreto `YT_REFRESH_TOKEN_EN` y el @ del canal en `YT_CANAL` (en `youtube.yml` y `datos.yml`; puesto el 28-12-2026: `@onetextlies`; falta el secreto). Al conectarlo, prueba primero con `cola-en/000-prueba.json` y `{"comprobar": true}`.
+- YouTube: misma subida propia, con la cola en `cola-en/`, el secreto `YT_REFRESH_TOKEN_EN` y el @ del canal en `YT_CANAL` (en `youtube.yml` y `datos.yml`; puesto el 28-12-2026: `@onetextlies`; clave puesta y probada ese día). Al conectarlo, prueba primero con `cola-en/000-prueba.json` y `{"comprobar": true}`.
 - Desde el 28-12-2026 se puede publicar sin pedir su visto bueno (ver "Autonomía total"). Antes, el canal tiene que estar conectado; envíale cada vídeo 4 horas antes.
 - Metricool gratis solo admite una marca, que ya usa el canal español: el TikTok en inglés lo sube él a mano.
 
