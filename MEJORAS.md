@@ -62,6 +62,7 @@ En cada vídeo nuevo, aplica al menos una mejora de esta lista y apunta el resul
 - Curva del 004 (32 s; se ve el 58 %): la caída va del 13 % al 25 % (segundos 4 a 8), de 1,12 a 0,65, como en el 001 y el 002. Mejora del 009: cuatro planos distintos en los primeros 4,6 s y, justo en ese tramo, una pregunta de un personaje y su respuesta sorpresa («El resto está vivo»). Comprobar en su curva los segundos 4 a 8.
 - 009: sale a las 18:00 en YouTube, la hora de Hans; 007 y 008, a las 16:00. Es el primero de tema latinoamericano de esta tanda.
 - 009: `lib/m3d.tsx` tiene ya `Caballo` (con colores). En el propio short: `Calle` (México colonial), `Canon`, `Urna`, `General`, `Mexicano`, `Curioso`, `Yanqui`, `Tarta`. Si alguien huye tirando de algo, cámara por detrás y caras vueltas hacia ella: de frente, lo que arrastran no se ve.
+- 28-12, 12:00: el usuario enlazó el 006 (Hans, 5.083 visitas) con el largo de la Gioconda (12 visitas) como vídeo relacionado. Comparar las visitas del largo el 29-12 y el 3-1 para saber si enlazar sirve.
 
 ## Ritmo y espacio
 - Un short al día desde el 23-12-2026 (petición del usuario). Resumen semanal los domingos.
