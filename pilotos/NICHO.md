@@ -30,3 +30,6 @@ Canal nuevo en INGLÉS, en un canal que ya tiene (era de stickman, 1 vídeo). Qu
 - "¿Sobrevivirías al Titanic / a Pompeya?" en primera persona ya está muy hecho en TikTok. Historia en libro desplegable: no la encontré en dos búsquedas el 27-12-2026 (no prueba que no exista; cuttune.app vende un estilo "pop-up book").
 - Motor en `src/papel.tsx`: `recorte` (figura con canto), `hoja` y `Libro` (páginas con mecánica real). Cada vídeo: escenarios, figuras y mentira nuevos; no cambiar solo los nombres (norma de contenido repetitivo de YouTube).
 - Prueba: 10-15 vídeos antes de juzgar. Mirar el porcentaje que se queda en vez de deslizar y la retención, comparados entre ellos.
+
+## Para el segundo vídeo de One Text Lies (28-12-2026)
+- El usuario notó que en el Titanic la voz nunca dice que uno de los mensajes es mentira ni explica los botones TRUST / LIE: solo se ven. En el siguiente, decirlo en la apertura con pocas palabras («Five texts. One is a lie.») y que un botón se pulse en cada mensaje.
