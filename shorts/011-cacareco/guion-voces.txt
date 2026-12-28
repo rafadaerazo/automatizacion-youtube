@@ -1,0 +1,20 @@
+LA RINOCERONTE CANDIDATA: GUION PARA LAS VOCES (short del 1-1-2027)
+Página: https://aistudio.google.com/generate-speech
+
+CÓMO HACERLO
+- Modo de dos voces: Narrador = Elio, Personaje = Finn (alternativa: Enzo).
+- Un solo audio: 1.
+- Entrega y normas: referencias/VOCES.md
+
+ESTILO
+Español de España, acento peninsular. Un amigo que cuenta una historia increíble en un bar: natural, cercano, ágil, con humor. Pausas cortas. Que no suene a anuncio ni a locutor de documental. El Personaje, en la primera frase, es un votante curioso; en la segunda, un político indignado. La última frase termina en alto, como si siguiera.
+
+===== CACARECO =====
+Narrador: ¡Una rinoceronte se presenta a las elecciones... y arrasa!
+Personaje: ¿Y qué promete?
+Narrador: Nada. Y aun así, la votan.
+Narrador: La gente está harta de sus políticos, mete su nombre en las urnas y se lleva unos cien mil votos. Más que ningún otro candidato.
+Personaje: ¡Pero si es un rinoceronte!
+Narrador: Los votos se anulan, claro. Y la ganadora ni siquiera estaba en la ciudad: dos días antes la habían devuelto a su zoo, en Río de Janeiro.
+Narrador: Se quedó sin el puesto. Pero en Brasil, al voto de protesta todavía lo llaman como a ella: voto Cacareco.
+Narrador: Así que, si no te gusta ningún candidato, recuerda que un día...
