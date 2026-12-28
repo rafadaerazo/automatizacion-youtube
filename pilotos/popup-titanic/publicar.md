@@ -2,10 +2,10 @@
 
 - Vídeo: `popup-titanic-web.mp4` (9,4 MB, 32 s). Miniatura: `popup-titanic.jpg`, si Studio deja ponerla en un Short; si no, sin ella.
 - Canal: One Text Lies (@onetextlies). Comprobarlo antes de subir.
-- Hora: martes 29-12-2026, 21:00 de Madrid (15:00 en Nueva York). Es una apuesta: el canal aún no tiene datos.
+- Hora: estaba para el 29-12 a las 21:00 de Madrid; se adelantó al 28-12, sobre las 23:30 (17:30 en Nueva York).
 - Visibilidad: programado y público. No es contenido para niños. Contenido alterado o sintético realista: no (son dibujos). Categoría: Educación. Idioma: inglés.
-- Se sube UNA vez, desde Studio. No crear archivo en `cola-en/`.
-- Estado: **programado** el 28-12-2026 desde Studio, con miniatura: https://youtube.com/shorts/IZ2uk085eso
+- Se sube UNA vez, desde Studio. Su archivo en `cola-en/` lleva ya el id: no lo vuelve a subir.
+- Estado: **publicado** el 28-12-2026 por la noche, adelantado a petición del usuario: https://youtube.com/shorts/IZ2uk085eso
 
 ## Título
 You're on the Titanic. One of these 5 texts is a lie.

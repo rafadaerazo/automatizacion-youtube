@@ -4,6 +4,7 @@
  "titulo": "...", "texto": "...", "etiquetas": ["..."]}
 Guarda "miniatura_puesta" al ponerla; si falla, lo reintenta en la siguiente ejecución sin volver a subir el vídeo.
 Con "cambiar": true, un vídeo ya subido recibe el título, el texto y las etiquetas del archivo.
+Con "publicar": true, un vídeo ya subido se hace público al momento.
 Con "parar": true, un vídeo ya subido pasa a privado y no se publica.
 {"comprobar": true} solo prueba las claves y el canal.
 Canal en inglés: misma forma en cola-en/, con YT_CANAL, YT_COLA e YT_IDIOMA (ver .github/workflows/youtube.yml).
@@ -76,6 +77,11 @@ def parar(q, auth):
          "PUT", Authorization=auth, Content_Type="application/json")
 
 
+def publicar(q, auth):
+    pide(f"{API}/youtube/v3/videos?part=status", json.dumps({"id": q["id"], "status": estado(privacyStatus="public")}).encode(),
+         "PUT", Authorization=auth, Content_Type="application/json")
+
+
 def miniatura(q, auth):
     """YouTube no aplica la miniatura vertical de un Short si llega antes de terminar de procesar el vídeo."""
     for _ in range(60):
@@ -90,7 +96,7 @@ def miniatura(q, auth):
     return sorted((r.get("items") or [{}])[0]) or True
 
 
-def recorre(carpeta, entrar, subir, parar, miniatura=None, cambiar=None):
+def recorre(carpeta, entrar, subir, parar, miniatura=None, cambiar=None, publicar=None):
     """Procesa los pendientes de la carpeta. Guarda el id nada más subir, para no repetir la subida."""
     auth, fallos = None, 0
     for ruta in sorted(glob.glob(carpeta + "/*.json")):
@@ -120,6 +126,11 @@ def recorre(carpeta, entrar, subir, parar, miniatura=None, cambiar=None):
                     cambiar(q, auth[0])
                     del q["cambiar"]
                     guarda(cambiado=q["titulo"])
+                if publicar and q.get("publicar"):
+                    auth = auth or entrar()
+                    publicar(q, auth[0])
+                    del q["publicar"]
+                    guarda(publicado=True)
                 if miniatura and q.get("miniatura") and not q.get("miniatura_puesta"):
                     auth = auth or entrar()
                     guarda(miniatura_puesta=miniatura(q, auth[0]))
@@ -132,4 +143,4 @@ def recorre(carpeta, entrar, subir, parar, miniatura=None, cambiar=None):
 
 
 if __name__ == "__main__":
-    recorre(os.environ.get("YT_COLA", "cola"), token, subir, parar, miniatura, cambiar)
+    recorre(os.environ.get("YT_COLA", "cola"), token, subir, parar, miniatura, cambiar, publicar)
