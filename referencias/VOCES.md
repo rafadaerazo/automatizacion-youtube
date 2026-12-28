@@ -22,11 +22,14 @@ Al acabar, di qué audios has subido y cuánto dura cada uno.
 
 ## Enlazar los shorts con el vídeo largo (el usuario lo pidió el 28-12-2026)
 Hazlo antes que las voces, aunque no haya voces pendientes. Son las filas `pendiente` de `referencias/ENLACES.md`:
-1. Abre la dirección de la fila en su Chrome, en el canal Historias con Café. Comprueba que el título es el del short.
+1. Abre la dirección de la fila en su Chrome, en el canal Historias con Café (si Chrome está en el canal en inglés, cambia con el menú de la cuenta). Comprueba que el título es el del short.
 2. «Vídeo relacionado» (puede estar en «Mostrar más») → elige el de la fila → Guardar. No cambies nada más: ni título, ni visibilidad, ni fecha.
 3. Recarga, comprueba que se ha guardado y cambia `pendiente` por `hecho` en `main` (con git o con el editor de GitHub).
 - Si el short aún no es público y Studio no deja elegirlo, déjalo `pendiente` para otro día.
 - Si Studio pide iniciar sesión, verificar la cuenta o aceptar condiciones, para y avisa al usuario.
+
+## Canal en inglés
+Si `referencias/CANAL_EN.md` sigue `pendiente`, haz también ese encargo, una sola vez.
 
 ## Tarea diaria en el PC (27-12-2026: el usuario no quiere copiar mensajes en cada vídeo)
 - Una tarea programada local lee este archivo cada día, pone los enlaces pendientes y saca todas las voces pendientes. Si no hay nada pendiente, termina sin abrir Chrome y sin avisar.
