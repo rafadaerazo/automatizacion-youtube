@@ -10,6 +10,14 @@ Primero cumplir los requisitos de monetización; después, consolidar el canal. 
 - YouTube rechaza contenido en serie o de plantilla: cada vídeo necesita guion, enfoque y escenas propios.
 - TikTok Creator Rewards: 10.000 seguidores, 100.000 visitas en 30 días, vídeos de 1 minuto o más. Según varios blogs, España no está incluida; sin confirmar en la web oficial. No alargar vídeos solo por esto.
 
+## Autonomía total (usuario, 28-12-2026)
+«De ahora en adelante no me pidas permiso para nada y que sea autónomo total.» Manda sobre lo que digan más abajo este archivo y los textos de las tareas programadas:
+- No preguntes: decide, hazlo y cuéntalo en una línea. Sigue enviándole cada vídeo 4 horas antes, por si dice «páralo».
+- Duda seria con un dato, la voz o el tema: no preguntes ni lo publiques así. Quita el dato, repite la voz o cambia de tema.
+- Sin audios de Elio a tiempo: usa otro guion que ya los tenga; si no hay ninguno, ese día no sale short, y avísale.
+- Vale también para publicar en el canal en inglés cuando esté conectado.
+- Lo que sigue haciendo solo él: pagar o contratar, iniciar sesión, aceptar condiciones, poner claves y pasar captchas o verificaciones. Borrar vídeos ya publicados o cuentas, tampoco sin que lo pida.
+
 ## Pasos
 1. Lee `ESTADO.md` y no repitas tema. Lee también `MEJORAS.md` y aplica lo aprendido.
 2. Usa el siguiente tema de `referencias/PROXIMOS.md`; si no hay, elige un hecho real, sorprendente y dibujable con siluetas, mapas, objetos o animales. Varía época y país, pero más de la mitad de los temas, con relación con Latinoamérica (México, Perú, Argentina, Colombia, Chile...): de ahí viene la mayor parte del público (ver `MEJORAS.md`, 27-12). Evita tragedias recientes, política actual y caras de personas reales. Si Metricool tiene estadísticas, prioriza lo que mejor funciona.
@@ -78,7 +86,7 @@ Escribe 3 comienzos de tipos distintos y quédate con el más fuerte. Tipos:
 ## Publicar
 - El usuario autorizó el 22-12-2026 publicar los shorts nuevos de este canal sin aprobar cada uno. Vale solo para estos shorts, en el YouTube y el TikTok de Historias con Café.
 - Deja al menos 4 horas entre enviarle el vídeo y la publicación, para que pueda pararlo. Si dice que no, pásalo a borrador (`draft: true`) enseguida.
-- Si queda una duda seria (dato sin confirmar, voz mal transcrita, dibujo confuso, tema delicado), NO lo programes: pregunta.
+- Si queda una duda seria (dato sin confirmar, voz mal transcrita, dibujo confuso, tema delicado), NO lo programes así: corrígelo o cambia de tema (ver "Autonomía total").
 - Hora: cada red a su mejor hora, aunque no coincidan (decisión del usuario, 23-12-2026). Consulta en Metricool los valores de ese día para cada red, por separado, y elige la hora más alta que respete las 4 horas. Cuando haya estadísticas propias suficientes, mandan ellas.
 - YouTube se programa con la subida propia (ver "Subida propia a YouTube"); TikTok, con Metricool (conector), marca con YouTube y TikTok de Historias con Café, hora de Madrid.
 - El vídeo se pasa con `https://raw.githubusercontent.com/rafadaerazo/automatizacion-youtube/main/shorts/NNN-nombre/NNN-nombre.mp4`.
@@ -92,7 +100,7 @@ Escribe 3 comienzos de tipos distintos y quédate con el más fuerte. Tipos:
   - Apunta en `ESTADO.md` los hashtags usados para comparar resultados en el resumen semanal.
 - Miniatura: `videoThumbnailUrl` con el JPG del repo (misma ruta, `.jpg`) en YouTube y TikTok. Si Metricool lo rechaza, programa sin ella y avisa. En TikTok personal se ignora sin avisar: por eso el primer segundo del vídeo debe funcionar también como portada.
 - Nada de Buffer ni otros gestores (decisión del usuario): Metricool hasta agotar su límite mensual.
-- Después, actualiza `ESTADO.md`.
+- Después, actualiza `ESTADO.md` y añade el short a `referencias/ENLACES.md` (`pendiente`): la tarea del PC lo enlaza con el último vídeo largo.
 
 No puedes oír el audio: dilo siempre. Comprueba la voz con un transcriptor (p. ej. sherpa-onnx con Whisper small, en GitHub) y corrige lo que salga mal.
 
@@ -122,7 +130,7 @@ No puedes oír el audio: dilo siempre. Comprueba la voz con un transcriptor (p. 
 ## Segundo canal, en inglés: "One Text Lies" (27-12-2026)
 - Formato, decisiones y fuentes: `pilotos/NICHO.md`. Primer vídeo: `pilotos/popup-titanic`. Voces: la misma tarea del PC, con el guion en inglés en `guion-voces.txt`.
 - YouTube: misma subida propia, con la cola en `cola-en/`, el secreto `YT_REFRESH_TOKEN_EN` y el @ del canal en `YT_CANAL` (en `youtube.yml` y `datos.yml`; con `@pendiente` se niega a subir). Al conectarlo, prueba primero con `cola-en/000-prueba.json` y `{"comprobar": true}`.
-- NO publicar nada en este canal sin el visto bueno del usuario: su autorización permanente vale solo para Historias con Café.
+- Desde el 28-12-2026 se puede publicar sin pedir su visto bueno (ver "Autonomía total"). Antes, el canal tiene que estar conectado; envíale cada vídeo 4 horas antes.
 - Metricool gratis solo admite una marca, que ya usa el canal español: el TikTok en inglés lo sube él a mano.
 
 ## Facebook (petición del usuario, 23-12-2026)
