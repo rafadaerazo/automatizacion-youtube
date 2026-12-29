@@ -56,6 +56,7 @@ Escribe 3 comienzos de tipos distintos y quédate con el más fuerte. Tipos:
 - Un plano nuevo cada 1-3 segundos: general, primer plano, detalle. Gestos exagerados, miradas entre personajes y movimiento siempre.
 - Voz de narrador grave y seca, frases muy cortas (unas 155 palabras por minuto) y personajes que interrumpen con otra voz (`locutor`, `tono` y `velocidad` por línea en `guion.json`). Los diálogos inventados son chistes evidentes, nunca datos. Sin palabrotas.
 - Rótulo de color arriba y subtítulo con la palabra activa resaltada. Que el rótulo no tape caras.
+- Desde el 011 (petición del usuario, 29-12-2026): animación para suscribirse, `lib/Suscribete.tsx` (la taza salta sobre el botón, 2,6 s), en una `<Sequence>` propia hacia el 65-80 % del vídeo, nunca antes del segundo 15. Sin rótulo a la vez, sin tapar la acción y sin mencionarla con la voz. Efectos flojos: `jump/soft` al saltar y `success/rise` al pulsar (0,9 s después de entrar).
 - Narrador: `super:8`, `velocidad` 1.12, `tono` 1 (Supertonic 3): la voz libre más parecida a la referencia de 29 comparadas; la segunda, `super:9`. Bajar el tono la aleja. Dice bien "Wojtek" sin cambiar la grafía. El usuario descartó `piper:davefx` como narrador.
 - El usuario eligió esta voz (la "D") el 23-12-2026 y pide que suene menos a IA y más fluida. En cada guion:
   - Escribe como se habla: "pues", "y claro", "total, que", preguntas al espectador. Léelo como si lo contaras en un bar; fuera frases de enciclopedia.
