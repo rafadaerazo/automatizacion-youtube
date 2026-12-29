@@ -132,5 +132,5 @@ const Rotulo: React.FC<{i: number}> = ({i}) => {
 const Short: React.FC = () => <AbsoluteFill><Audio src={staticFile('voz.wav')} /><Audio src={staticFile('fondo.wav')} volume={0.35} />{E.map((m, i) => {
   const a = Math.round(T[i][0] * FPS), b = i < N - 1 ? Math.round(T[i + 1][0] * FPS) : TOTAL;
   return <Sequence key={i} from={a} durationInFrames={b - a}><Escena3D montar={m} /><Rotulo i={i} /><Subs i={i} /></Sequence>;
-})}<Cafe niveles={[[2.6, 0.04], [9.5, 0.3], [16.2, 0.58], [22.4, 0.85], [26.8, 1]]} mancha={1.75} boton={24.35} hasta={28.5} /></AbsoluteFill>;
+})}<Cafe niveles={[[2.6, 0.04], [9.5, 0.33], [16.2, 0.7], [20.8, 1]]} mancha={1.75} like={20.85} boton={25.2} hasta={28.5} /></AbsoluteFill>;
 registerRoot(() => <Composition id="Short" component={Short} width={1080} height={1920} fps={30} durationInFrames={TOTAL} />);
