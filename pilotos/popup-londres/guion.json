@@ -3,43 +3,248 @@
  "lineas": [
   {
    "quien": "N",
-   "texto": "Five texts. One is a lie. Trust it, and you burn with London."
+   "texto": "Five texts. One is a lie. Trust it, and you burn with London.",
+   "efectos": [
+    [
+     "fire/whoosh",
+     0,
+     0.5
+    ],
+    [
+     "fire/large",
+     0,
+     0.14
+    ],
+    [
+     "thump/door",
+     0.91,
+     0.45
+    ],
+    [
+     "phone/vibrate",
+     0.97,
+     0.4
+    ]
+   ]
   },
   {
    "quien": "N",
-   "texto": "Text one: don't wait for the mayor."
+   "texto": "Don't wait for the mayor.",
+   "dicho": "Text one: don't wait for the mayor.",
+   "n": 1,
+   "efectos": [
+    [
+     "paper/page",
+     0,
+     0.55
+    ],
+    [
+     "phone/vibrate",
+     0.45,
+     0.4
+    ]
+   ]
   },
   {
    "quien": "P",
-   "texto": "Pish! A woman could pee that out."
+   "texto": "Pish! A woman could pee that out.",
+   "efectos": [
+    [
+     "fire/whoosh",
+     1.15,
+     0.25
+    ],
+    [
+     "switch/small",
+     1.51,
+     0.5
+    ]
+   ]
   },
   {
    "quien": "N",
-   "texto": "Text two: forget the stairs. Climb out of the window, into the house next door."
+   "texto": "Forget the stairs. Climb out of the window, into the house next door.",
+   "dicho": "Text two: forget the stairs. Climb out of the window, into the house next door.",
+   "n": 2,
+   "efectos": [
+    [
+     "paper/page",
+     0,
+     0.55
+    ],
+    [
+     "phone/vibrate",
+     0.45,
+     0.4
+    ],
+    [
+     "fire/large",
+     0,
+     0.14
+    ],
+    [
+     "switch/small",
+     3.73,
+     0.5
+    ]
+   ]
   },
   {
    "quien": "N",
-   "texto": "Text three: got expensive cheese? Bury it in the garden. Now."
+   "texto": "Got expensive cheese? Bury it in the garden. Now.",
+   "dicho": "Text three: got expensive cheese? Bury it in the garden. Now.",
+   "n": 3,
+   "efectos": [
+    [
+     "paper/page",
+     0,
+     0.55
+    ],
+    [
+     "phone/vibrate",
+     0.45,
+     0.4
+    ],
+    [
+     "step/gravel",
+     0.9,
+     0.3
+    ],
+    [
+     "thump/soft",
+     2.17,
+     0.45
+    ],
+    [
+     "switch/small",
+     3.04,
+     0.5
+    ]
+   ]
   },
   {
    "quien": "N",
-   "texto": "Text four: run to Saint Paul's. Stone walls. Stone can't burn."
+   "texto": "Run to Saint Paul's. Stone walls. Stone can't burn.",
+   "dicho": "Text four: run to Saint Paul's. Stone walls. Stone can't burn.",
+   "n": 4,
+   "efectos": [
+    [
+     "paper/page",
+     0,
+     0.55
+    ],
+    [
+     "phone/vibrate",
+     0.45,
+     0.4
+    ],
+    [
+     "note/tubular_bell",
+     0.3,
+     0.18
+    ],
+    [
+     "switch/small",
+     3.72,
+     0.5
+    ]
+   ]
   },
   {
    "quien": "N",
-   "texto": "Text five: they want to blow up your house. Let them."
+   "texto": "They want to blow up your house. Let them.",
+   "dicho": "Text five: they want to blow up your house. Let them.",
+   "n": 5,
+   "efectos": [
+    [
+     "paper/page",
+     0,
+     0.55
+    ],
+    [
+     "phone/vibrate",
+     0.45,
+     0.4
+    ],
+    [
+     "fire/small",
+     0,
+     0.2
+    ],
+    [
+     "explosion/big",
+     2.38,
+     0.55
+    ],
+    [
+     "switch/small",
+     2.8,
+     0.4
+    ]
+   ]
   },
   {
    "quien": "N",
-   "texto": "The lie was four. Saint Paul's was wrapped in wooden scaffolding. Even the roof melted."
+   "texto": "The lie was four. Saint Paul's was wrapped in wooden scaffolding. Even the roof melted.",
+   "efectos": [
+    [
+     "paper/page",
+     0,
+     0.55
+    ],
+    [
+     "stamp/press",
+     0.84,
+     0.5
+    ],
+    [
+     "impact/deep",
+     0.84,
+     0.45
+    ],
+    [
+     "fire/whoosh",
+     2.57,
+     0.4
+    ],
+    [
+     "pan/sizzle",
+     3.79,
+     0.2
+    ]
+   ]
   },
   {
    "quien": "P",
-   "texto": "And my cheese?"
+   "texto": "And my cheese?",
+   "efectos": [
+    [
+     "pop/soft",
+     0,
+     0.45
+    ]
+   ]
   },
   {
    "quien": "N",
-   "texto": "Safe underground. But it's sixteen sixty-six... so who's texting you?"
+   "texto": "Safe underground. But it's sixteen sixty-six... so who's texting you?",
+   "efectos": [
+    [
+     "pop/soft",
+     0,
+     0.4
+    ],
+    [
+     "thump/book",
+     3.2,
+     0.5
+    ],
+    [
+     "phone/vibrate",
+     3.4,
+     0.4
+    ]
+   ]
   }
  ],
  "mentira": 4,

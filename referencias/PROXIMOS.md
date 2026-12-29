@@ -26,6 +26,7 @@ Recibidas el 28-12-2026: todas, del 30-12 al 5-1, y la del Titanic (canal en ing
 
 ## Gancho fuerte: con qué abre cada uno (norma del 29-12)
 Se corta de `1.wav` la frase del personaje y se pone la primera (como en el 010). Primer plano en el fotograma 0, la cámara se aleja, mancha de café y la historia desde el principio.
+Segundo 4 (norma del 29-12, ver CLAUDE.md): 011 bien («¿Y qué promete?», «Nada»); 012 bien (los diez días borrados). 013, 014 y 015 tienen ahí la explicación («Perú quiere...», «Porque esto es Fordlandia...», «Francia las pesca...»): al montar, pasar delante una frase con acción (014: la del comedor) o meter en ese punto un golpe visual, y dejar la explicación para después del segundo 6.
 - 011: «¡Pero si es un rinoceronte!» Un político con la cara desencajada; se aleja y la rinoceronte lo aplasta con una montaña de votos. Rótulo: ¿Y HA GANADO?
 - 012: «¿He dormido once días?» Señor despeinado gritando a la cámara, con telarañas; el calendario revienta detrás. Va primera y no se repite: después, «¡Se acuesta el cuatro...!» y «No, solo una noche».
 - 013: «¿Alguien tiene las instrucciones?» Marinero enterrado en piezas de barco, en plena montaña nevada, y la mula le tira otra. Rótulo: ¿UN BARCO AQUÍ?

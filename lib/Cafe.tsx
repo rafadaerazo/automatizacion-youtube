@@ -42,9 +42,22 @@ const Boton: React.FC<{f: number; fps: number}> = ({f, fps}) => {
     <div style={{position: 'absolute', left: 230, width: 620, height: 128, borderRadius: 30, background: dado ? '#1f9a5a' : '#e0202b', border: '7px solid #fff', boxSizing: 'border-box', boxShadow: `0 ${14 - 10 * Math.max(0, ap)}px 0 ${dado ? '#0f5f37' : '#8f0f18'}, 0 26px 34px #0006`, transform: `translateY(${10 * Math.max(0, ap)}px) scale(${1 + ap * 0.06}, ${1 - ap * 0.18})`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'Anton', fontSize: dado ? 70 : 92, color: '#fff'}}>{dado ? 'UNA HISTORIA AL DÍA' : 'SUSCRÍBETE'}</div></div>;
 };
 
-/** niveles: puntos [segundo, de 0 a 1], la barra sube sin saltos entre ellos; mancha y boton: segundo en que empiezan (sin rótulo durante el botón). */
+/** Recordatorio de «me gusta»: 1,3 s, cuando la taza se desborda. La espuma escupe un pulgar que da un golpe y se va. */
+const LIKE_S = 1.3;
+export const Pulgar: React.FC<{f: number; fps: number; texto: string; top?: number}> = ({f, fps, texto, top = 285}) => {
+  const fin = LIKE_S * fps; if (f < 0 || f >= fin) return null;
+  const e = interpolate(f, [0, 5], [0, 1], lim), re = f > 5 ? Math.exp(-(f - 5) / 5) * Math.sin((f - 5) * 0.8) : 0, s = interpolate(f, [fin - 5, fin - 1], [1, 0], lim), g = f - 14, ap = g > 0 ? Math.exp(-g / 4) * Math.cos(g * 0.8) : 0;
+  return <div style={{position: 'absolute', top, left: 0, right: 0, display: 'flex', justifyContent: 'center', transform: `scale(${e * s * (1 + re * 0.18)}) rotate(${-2 + re * 4}deg)`}}>
+    <div style={{display: 'flex', alignItems: 'center', gap: 22, background: '#fff', border: `8px solid ${T}`, borderRadius: 40, padding: '10px 34px 14px 22px', boxShadow: '0 16px 30px #0007', fontFamily: 'Anton', fontSize: 78, lineHeight: 1.1, color: T, whiteSpace: 'nowrap'}}>
+      <svg viewBox="0 0 120 120" width={118} style={{overflow: 'visible', transform: `rotate(${interpolate(f, [5, 14], [0, -26], lim) + (g > 0 ? 26 - ap * 14 : 0)}deg) scale(${1 + ap * 0.25})`, transformOrigin: '20% 90%'}}>
+        <path d="M46 52 L64 12 Q82 8 80 28 L76 46 H100 Q116 48 112 64 L104 100 Q102 110 90 110 H46 Z" fill={g > 0 ? AMA : '#fff'} stroke={T} strokeWidth={8} strokeLinejoin="round" /><rect x={10} y={50} width={32} height={62} rx={8} fill={g > 0 ? '#e0202b' : '#cfc4b4'} stroke={T} strokeWidth={8} />
+        {g > 0 && g < 9 ? [0, 1, 2, 3, 4].map((i) => { const a = -2.7 + i * 0.55, r = 62 + g * 5; return <line key={i} x1={66 + Math.cos(a) * r} y1={58 + Math.sin(a) * r} x2={66 + Math.cos(a) * (r + 20 - g * 2)} y2={58 + Math.sin(a) * (r + 20 - g * 2)} stroke={AMA} strokeWidth={9} strokeLinecap="round" />; }) : null}
+      </svg>{texto}</div></div>;
+};
+
+/** niveles: puntos [segundo, de 0 a 1], la barra sube sin saltos entre ellos; mancha y boton: segundo en que empiezan (sin rótulo durante el botón); like: segundo del «me gusta», al llegar al 100 %. */
 const TUBO = {x: 44, y: 600, w: 78, h: 560};
-export const Cafe: React.FC<{niveles: [number, number][]; mancha: number; boton: number; hasta: number}> = ({niveles, mancha, boton, hasta}) => {
+export const Cafe: React.FC<{niveles: [number, number][]; mancha: number; boton: number; hasta: number; like?: number}> = ({niveles, mancha, boton, hasta, like}) => {
   const f = useCurrentFrame(), {fps} = useVideoConfig(), t = f / fps, nivel = interpolate(t, niveles.map((n) => n[0]), niveles.map((n) => n[1]), lim), loca = nivel > 0.97;
   const fm = f - Math.round(mancha * fps), fb = f - Math.round(boton * fps), B = BOTON_S * fps, enBoton = fb >= 0 && fb < B, sale = interpolate(fm, [18, 26], [-300, 0], lim), k = [6, GOLPE, B - 12, B - 1];
   // La taza echa el café desde arriba; durante el botón deja su sitio, salta encima y vuelve
@@ -52,6 +65,7 @@ export const Cafe: React.FC<{niveles: [number, number][]; mancha: number; boton:
   const gb = fb - GOLPE, ap = enBoton && gb >= 0 ? Math.exp(-gb / 4) * Math.cos(gb * 0.9) : 0, id = React.useId(), sup = TUBO.y + TUBO.h * (1 - nivel), ola = Math.sin(f * 0.4) * 5, {x: X, y: Y, w: W, h: H} = TUBO;
   return <AbsoluteFill style={{pointerEvents: 'none'}}>
     <Boton f={fb} fps={fps} />
+    {like === undefined ? null : <Pulgar f={f - Math.round(like * fps)} fps={fps} texto="¿LOCURA? ¡LIKE!" />}
     {fm >= 18 && t < hasta ? <div style={{position: 'absolute', inset: 0, transform: `translateX(${sale + (loca ? Math.sin(f * 1.7) * 5 : 0)}px)`, filter: 'drop-shadow(0 8px 10px #0007)'}}>
       <svg viewBox="0 0 1080 1920" style={{position: 'absolute', inset: 0}}>
         <defs><clipPath id={id}><rect x={X} y={Y} width={W} height={H} rx={W / 2} /></clipPath></defs>
