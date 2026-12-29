@@ -64,6 +64,13 @@ En cada vídeo nuevo, aplica al menos una mejora de esta lista y apunta el resul
 - 009: `lib/m3d.tsx` tiene ya `Caballo` (con colores). En el propio short: `Calle` (México colonial), `Canon`, `Urna`, `General`, `Mexicano`, `Curioso`, `Yanqui`, `Tarta`. Si alguien huye tirando de algo, cámara por detrás y caras vueltas hacia ella: de frente, lo que arrastran no se ve.
 - 28-12, 12:00: el usuario enlazó el 006 (Hans, 5.083 visitas) con el largo de la Gioconda (12 visitas) como vídeo relacionado. Comparar las visitas del largo el 29-12 y el 3-1 para saber si enlazar sirve.
 
+- Revisión del 29-12, 08:43: 104 suscriptores (+2). Hans, 5.345 visitas y 42 me gusta. Luna (007), 734 a las 16 h y media: se paró a las 5 h (728) y es el más flojo de los nuevos (los otros, 1.261-1.392). Llevaba la misma voz y arranque con acción que Hans, así que eso no basta. Hipótesis: la historia necesita explicación (un bulo de periódico) frente a un animal que se entiende en un segundo; la hora (16:00 frente a 18:00) sigue sin descartar, el 008 lo dirá.
+- El largo de la Gioconda, 13 visitas (12 antes de enlazarlo desde Hans): enlazar no ha movido nada en un día.
+- Curva del 005 (32 s; se ve el 60,5 %): 1,34 al empezar, 0,98 al 19 % y 0,62 al 34 % (segundos 6 a 11). Poner acción en la segunda frase no arregló la caída.
+- Mejora del 010: del segundo 5 al 11 pasa algo nuevo e inesperado (un guanaco se come la constitución y cambia el sitio y la gente). Comprobar en su curva ese tramo. Temas: primero los que se entienden con una sola imagen.
+- One Text Lies, Titanic: 265 visitas y 3 me gusta en 9 h, con 2 suscriptores.
+- 010: en el propio short quedan `Guanaco`, `Velero`, `Mapa` (Atlántico con ruta), `Mar`, `Salpica`, `Corona`, `Lonko` y `Chileno`, por si hacen falta.
+
 ## Ritmo y espacio
 - Un short al día desde el 23-12-2026 (petición del usuario). Resumen semanal los domingos.
 - Cada short ocupa unos 17 MB en el repo. Antes de llegar a 1 GB (unos dos meses), proponer otra forma de guardar los MP4.

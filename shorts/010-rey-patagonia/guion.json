@@ -5,11 +5,35 @@
  "lineas": [
   {
    "quien": "narrador",
-   "texto": "¡Un abogado francés cruza el océano y se corona rey... de la Patagonia!"
+   "texto": "¡Un abogado francés cruza el océano y se corona rey... de la Patagonia!",
+   "efectos": [
+    [
+     "splash/big",
+     0.05,
+     0.4
+    ],
+    [
+     "success/triad",
+     2.86,
+     0.22
+    ]
+   ]
   },
   {
    "quien": "personaje",
-   "texto": "Traigo constitución, bandera y todo."
+   "texto": "Traigo constitución, bandera y todo.",
+   "efectos": [
+    [
+     "cloth/flag",
+     1.6,
+     0.35
+    ],
+    [
+     "apple/bite",
+     2.45,
+     0.35
+    ]
+   ]
   },
   {
    "quien": "narrador",
@@ -17,23 +41,93 @@
   },
   {
    "quien": "narrador",
-   "texto": "A Chile no le hace ninguna gracia: lo delata su guía, lo detienen y un tribunal lo declara loco."
+   "texto": "A Chile no le hace ninguna gracia: lo delata su guía, lo detienen y un tribunal lo declara loco.",
+   "efectos": [
+    [
+     "stamp/press",
+     0.8,
+     0.45
+    ],
+    [
+     "step/grass",
+     2.6,
+     0.4
+    ],
+    [
+     "gavel/strike",
+     3.2,
+     0.45
+    ],
+    [
+     "impact/slam",
+     4.26,
+     0.35
+    ]
+   ]
   },
   {
    "quien": "personaje",
-   "texto": "¡Un respeto, que soy el rey!"
+   "texto": "¡Un respeto, que soy el rey!",
+   "efectos": [
+    [
+     "chain/rattle",
+     0.05,
+     0.25
+    ]
+   ]
   },
   {
    "quien": "narrador",
-   "texto": "Lo mandan de vuelta a Francia. ¿Y qué hace? Volver. Lo echan. Y vuelve otra vez."
+   "texto": "Lo mandan de vuelta a Francia. ¿Y qué hace? Volver. Lo echan. Y vuelve otra vez.",
+   "efectos": [
+    [
+     "punch/body",
+     2.8,
+     0.3
+    ],
+    [
+     "step/leaves",
+     3.3,
+     0.4
+    ]
+   ]
   },
   {
    "quien": "narrador",
-   "texto": "Murió pobre y sin reino. Pero la corona se ha seguido heredando en Francia, de uno a otro, más de un siglo."
+   "texto": "Murió pobre y sin reino. Pero la corona se ha seguido heredando en Francia, de uno a otro, más de un siglo.",
+   "efectos": [
+    [
+     "jump/soft",
+     1.66,
+     0.25
+    ],
+    [
+     "jump/soft",
+     2.36,
+     0.25
+    ],
+    [
+     "jump/soft",
+     3.11,
+     0.25
+    ],
+    [
+     "jump/spring",
+     3.86,
+     0.25
+    ]
+   ]
   },
   {
    "quien": "narrador",
-   "texto": "Y todo porque, un buen día..."
+   "texto": "Y todo porque, un buen día...",
+   "efectos": [
+    [
+     "splash/big",
+     1.05,
+     0.35
+    ]
+   ]
   }
  ],
  "fuentes": [
