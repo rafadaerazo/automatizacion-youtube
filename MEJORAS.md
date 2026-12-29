@@ -76,6 +76,12 @@ En cada vídeo nuevo, aplica al menos una mejora de esta lista y apunta el resul
 - TikTok, páginas públicas: Luna 755 visitas y 3 me gusta (0,4 %, el peor); Turco 708 y 14 en 4 h; Hans 904 y 53 (5,9 %). La Luna falla en las dos redes: es el vídeo, no la hora.
 - Los 7 shorts nuevos suman 12.646 visitas, 4 comentarios y unos 9 suscriptores: ver no es seguir. Cambio desde el 011: animación de suscribirse (idea del usuario), una sola vez y pasada la mitad. Medir `subscribersGained` por 1.000 visitas (antes: 4 en 6.558, un 0,6) y mirar si la curva cae justo ahí. La pregunta en pantalla para comentarios espera: no meter dos carteles a la vez.
 
+- STUDIO, Hans (006) a las 46 h y media (capturas del usuario, 29-12): 67,2 % se quedó a mirar (oso, 50,8 %; baile, 47,7 %), 0:29 de media de 32 s (93 %), 11 veces compartido, +7 suscriptores, 42 me gusta. 98 % desde el feed de Shorts y 100 % no suscritos. TELE, el 50,2 % del tiempo visto; móvil, 39,7 %. México 29,6 %, EE. UU. 14,2 %, Argentina 10,5 %. 78 % de 25 a 44 años; mitad mujeres.
+- CORRECCIÓN: vistas interesadas entre visitas NO sirve para saber cuánta gente se queda: a Hans le sale un 45 %, igual que a los demás, y se quedó el 67 %. Ese dato solo está en Studio.
+- Lo que separa a Hans: gente que se queda (67 %) Y lo ve casi entero (93 %). Los emús tenían lo segundo. Hans solo trajo 7 de los 9 suscriptores nuevos.
+- Se ve mucho en la tele: textos grandes y nada importante en letra pequeña.
+- Ejemplo del usuario para la seña del canal (TikTok @viceworld17, 334.100 visitas y 50.400 me gusta, 80 s): no tiene intro. Medio segundo de primer plano gritando, la pregunta «¿Qué se siente...?» y, siempre, la misma paleta negra y roja, el mismo personaje y un medidor de DOLOR que sube. La seña es algo que se queda en pantalla. Nuestra versión: `lib/Cafe.tsx` (taza que se llena con la LOCURA de la historia, mancha de café de 0,9 s tras el gancho y la misma taza pulsa SUSCRÍBETE). Estreno: 011, 1-1.
+
 ## Ritmo y espacio
 - Un short al día desde el 23-12-2026 (petición del usuario). Resumen semanal los domingos.
 - Cada short ocupa unos 17 MB en el repo. Antes de llegar a 1 GB (unos dos meses), proponer otra forma de guardar los MP4.
