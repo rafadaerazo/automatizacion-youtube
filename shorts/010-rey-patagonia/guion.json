@@ -1,8 +1,34 @@
 {
  "locutor": "google:Elio",
  "bpm": 112,
- "gancho": 5,
+ "gancho": 1,
  "lineas": [
+  {
+   "quien": "personaje",
+   "texto": "¡Un respeto, que soy el rey!",
+   "efectos": [
+    [
+     "crowd/boo",
+     0.0,
+     0.25
+    ],
+    [
+     "step/gravel",
+     0.5,
+     0.35
+    ],
+    [
+     "glass/set",
+     1.93,
+     0.5
+    ],
+    [
+     "splash/small",
+     1.97,
+     0.45
+    ]
+   ]
+  },
   {
    "quien": "narrador",
    "texto": "¡Un abogado francés cruza el océano y se corona rey... de la Patagonia!",
@@ -66,17 +92,6 @@
    ]
   },
   {
-   "quien": "personaje",
-   "texto": "¡Un respeto, que soy el rey!",
-   "efectos": [
-    [
-     "chain/rattle",
-     0.05,
-     0.25
-    ]
-   ]
-  },
-  {
    "quien": "narrador",
    "texto": "Lo mandan de vuelta a Francia. ¿Y qué hace? Volver. Lo echan. Y vuelve otra vez.",
    "efectos": [
@@ -98,22 +113,17 @@
    "efectos": [
     [
      "jump/soft",
-     1.66,
-     0.25
+     2.2,
+     0.3
     ],
     [
-     "jump/soft",
-     2.36,
-     0.25
-    ],
-    [
-     "jump/soft",
-     3.11,
-     0.25
+     "success/rise",
+     2.82,
+     0.3
     ],
     [
      "jump/spring",
-     3.86,
+     3.95,
      0.25
     ]
    ]
@@ -123,7 +133,7 @@
    "texto": "Y todo porque, un buen día...",
    "efectos": [
     [
-     "splash/big",
+     "step/gravel",
      1.05,
      0.35
     ]

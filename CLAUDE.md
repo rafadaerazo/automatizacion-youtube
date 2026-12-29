@@ -47,6 +47,7 @@ Escribe 3 comienzos de tipos distintos y quédate con el más fuerte. Tipos:
 - La segunda frase empuja la historia con una acción o contesta al gancho; nunca vuelve atrás a explicar. Fecha y lugar, en el rótulo (en el 001 y el 002 la gente se iba justo ahí, segundos 5 a 10).
 - Se entiende en 2 segundos, sin saludo ni presentación, y la primera imagen muestra lo mismo que dice la voz.
 - Primer segundo (norma fija del usuario, desde el 007, 28-12-2026; ejemplo en `shorts/007-luna`): el vídeo empieza con la acción ya en marcha (algo cae, se rompe, persigue o explota) y sin rótulo tapándola. Nada de muñeco de pie mirando de frente: los shorts 002 a 006 empiezan casi igual y la mitad de la gente deslizó sin quedarse. La frase empieza por lo raro, no por la fecha, el lugar ni "con seis artículos".
+- GANCHO FUERTE (norma del usuario, 29-12-2026: "cualquiera que lo pase y dure un segundo viendo el video no se va a sentir atraído"; ejemplo en `shorts/010-rey-patagonia`): el vídeo abre por el momento más loco de la historia, no por el principio. Fotograma 0: primer plano de una cara gritando o en apuros, pegada a la cámara; en medio segundo la cámara se aleja y enseña el lío. La primera frase la grita un personaje (2-6 palabras, por ejemplo "¡Un respeto, que soy el rey!") y un rótulo corto plantea la pregunta ("¿REY O LOCO?"). Después, la mancha de café y la historia desde el principio. Prohibido abrir presentando a alguien ("Un abogado francés...").
 - Mientras se revisa: mira el fotograma 0 y los de los segundos 0,3 y 1. Si se parecen entre ellos o al arranque del short anterior, rehazlo. El final enlaza con el fotograma 0 sin corte.
 - Lo que promete, el vídeo lo cumple. No repitas tipo dos días seguidos.
 - Apunta el tipo en `ESTADO.md` ("gancho: número") para comparar cuál retiene más cuando haya al menos 3 vídeos de cada uno.
@@ -56,12 +57,12 @@ Escribe 3 comienzos de tipos distintos y quédate con el más fuerte. Tipos:
 - Un plano nuevo cada 1-3 segundos: general, primer plano, detalle. Gestos exagerados, miradas entre personajes y movimiento siempre.
 - Voz de narrador grave y seca, frases muy cortas (unas 155 palabras por minuto) y personajes que interrumpen con otra voz (`locutor`, `tono` y `velocidad` por línea en `guion.json`). Los diálogos inventados son chistes evidentes, nunca datos. Sin palabrotas.
 - Rótulo de color arriba y subtítulo con la palabra activa resaltada. Que el rótulo no tape caras.
-- SEÑA DEL CANAL, en todos los shorts desde el 011 (petición del usuario, 29-12-2026): `<Cafe niveles mancha boton hasta />` de `lib/Cafe.tsx`, después de las escenas.
-  - `mancha`: 0,9 s de café tapando la pantalla con el nombre del canal, nada más acabar la frase del gancho, haciendo de cambio de plano. La voz NO para. Sonido fijo, siempre igual: `glass/set` y `splash/small` 0,2 s después de empezar.
-  - `niveles`: la taza «LOCURA» sube con cada giro (5-9 escalones), llega al 100 % en lo más absurdo y se desborda. Nunca con chistes sobre muertos: en temas serios, no pasa del 60 %.
+- SEÑA DEL CANAL, en todos los shorts desde el 010 (petición del usuario, 29-12-2026): `<Cafe niveles mancha boton hasta />` de `lib/Cafe.tsx`, después de las escenas.
+  - `mancha`: 0,9 s de café tapando la pantalla con el nombre del canal, nada más acabar el grito del gancho (segundo 2, no el 4), haciendo de cambio de plano. La voz NO para. Sonido fijo, siempre igual: `glass/set` y `splash/small` 0,2 s después de empezar.
+  - `niveles`: barra vertical «LOCURA» a la izquierda, con la taza echando café desde arriba. Se llena POCO A POCO, sin saltos (4-6 puntos [segundo, nivel]), y llega al 100 % en lo más absurdo. En temas con muertos no pasa del 60 %.
   - `boton`: la taza salta sobre SUSCRÍBETE (2,6 s) hacia el 65-80 %, sin rótulo a la vez. Sonidos: `jump/soft` 0,3 s y `success/rise` 0,9 s después.
   - `hasta`: segundo en que vuelve la escena del principio, para que el bucle no tenga corte.
-  - Hueco de la taza: x 36-240, y 380-720. Que no tape caras.
+  - Hueco de la barra: x 0-210, y 440-1290. Que no tape caras.
 - Narrador: `super:8`, `velocidad` 1.12, `tono` 1 (Supertonic 3): la voz libre más parecida a la referencia de 29 comparadas; la segunda, `super:9`. Bajar el tono la aleja. Dice bien "Wojtek" sin cambiar la grafía. El usuario descartó `piper:davefx` como narrador.
 - El usuario eligió esta voz (la "D") el 23-12-2026 y pide que suene menos a IA y más fluida. En cada guion:
   - Escribe como se habla: "pues", "y claro", "total, que", preguntas al espectador. Léelo como si lo contaras en un bar; fuera frases de enciclopedia.

@@ -42,18 +42,31 @@ const Boton: React.FC<{f: number; fps: number}> = ({f, fps}) => {
     <div style={{position: 'absolute', left: 230, width: 620, height: 128, borderRadius: 30, background: dado ? '#1f9a5a' : '#e0202b', border: '7px solid #fff', boxSizing: 'border-box', boxShadow: `0 ${14 - 10 * Math.max(0, ap)}px 0 ${dado ? '#0f5f37' : '#8f0f18'}, 0 26px 34px #0006`, transform: `translateY(${10 * Math.max(0, ap)}px) scale(${1 + ap * 0.06}, ${1 - ap * 0.18})`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'Anton', fontSize: dado ? 70 : 92, color: '#fff'}}>{dado ? 'UNA HISTORIA AL DÍA' : 'SUSCRÍBETE'}</div></div>;
 };
 
-/** niveles: [segundo, de 0 a 1]; mancha y boton: segundo en que empiezan (sin rótulo durante el botón). */
+/** niveles: puntos [segundo, de 0 a 1], la barra sube sin saltos entre ellos; mancha y boton: segundo en que empiezan (sin rótulo durante el botón). */
+const TUBO = {x: 44, y: 600, w: 78, h: 560};
 export const Cafe: React.FC<{niveles: [number, number][]; mancha: number; boton: number; hasta: number}> = ({niveles, mancha, boton, hasta}) => {
-  const f = useCurrentFrame(), {fps} = useVideoConfig(), t = f / fps, i = niveles.reduce((k, n, j) => (t >= n[0] ? j : k), 0), [t0, n0] = niveles[i], u = t - t0, ant = niveles[i - 1]?.[1] ?? n0;
-  const nivel = ant + (n0 - ant) * Math.min(1, u / 0.35), salto = i ? Math.exp(-u * 5) * Math.sin(u * 22) : 0, loca = nivel > 0.97, fm = f - Math.round(mancha * fps), fb = f - Math.round(boton * fps), enBoton = fb >= 0 && fb < BOTON_S * fps;
-  const ver = fm >= 18 && t < hasta, sale = interpolate(fm, [18, 26], [-260, 0], lim);
-  // Durante el botón, la propia taza deja su sitio, salta encima y vuelve
-  const B = BOTON_S * fps, x = enBoton ? interpolate(fb, [6, GOLPE, B - 12, B - 1], [36, 455, 455, 36], lim) : 36, y = enBoton ? interpolate(fb, [6, GOLPE, B - 12, B - 1], [430, 112, 112, 430], lim) - (fb < GOLPE ? Math.sin(interpolate(fb, [6, GOLPE], [0, 1], lim) * Math.PI) * 120 : 0) : 430;
-  const gb = fb - GOLPE, ap = enBoton && gb >= 0 ? Math.exp(-gb / 4) * Math.cos(gb * 0.9) : 0;
+  const f = useCurrentFrame(), {fps} = useVideoConfig(), t = f / fps, nivel = interpolate(t, niveles.map((n) => n[0]), niveles.map((n) => n[1]), lim), loca = nivel > 0.97;
+  const fm = f - Math.round(mancha * fps), fb = f - Math.round(boton * fps), B = BOTON_S * fps, enBoton = fb >= 0 && fb < B, sale = interpolate(fm, [18, 26], [-300, 0], lim), k = [6, GOLPE, B - 12, B - 1];
+  // La taza echa el café desde arriba; durante el botón deja su sitio, salta encima y vuelve
+  const x = enBoton ? interpolate(fb, k, [62, 455, 455, 62], lim) : 62, y = enBoton ? interpolate(fb, k, [440, 112, 112, 440], lim) - (fb < GOLPE ? Math.sin(interpolate(fb, [6, GOLPE], [0, 1], lim) * Math.PI) * 120 : 0) : 440, giro = enBoton ? interpolate(fb, [0, 6, B - 6, B - 1], [-52, 0, 0, -52], lim) : -52 + Math.sin(f * 0.25) * 4;
+  const gb = fb - GOLPE, ap = enBoton && gb >= 0 ? Math.exp(-gb / 4) * Math.cos(gb * 0.9) : 0, id = React.useId(), sup = TUBO.y + TUBO.h * (1 - nivel), ola = Math.sin(f * 0.4) * 5, {x: X, y: Y, w: W, h: H} = TUBO;
   return <AbsoluteFill style={{pointerEvents: 'none'}}>
     <Boton f={fb} fps={fps} />
-    {ver ? <div style={{position: 'absolute', left: x + sale, top: y, width: 178, filter: 'drop-shadow(0 8px 10px #0007)', transform: `rotate(${salto * 9 + (loca && !enBoton ? Math.sin(f * 1.6) * 5 : 0)}deg) scale(${1 + Math.abs(salto) * 0.16 + ap * 0.12}, ${1 + Math.abs(salto) * 0.16 - ap * 0.2})`, transformOrigin: '50% 100%'}}><Taza nivel={nivel} f={f} anda={enBoton} />
-      {enBoton ? null : <div style={{fontFamily: 'Anton', textAlign: 'center', color: '#fff', WebkitTextStroke: `9px ${T}`, paintOrder: 'stroke fill', lineHeight: 1.08, marginTop: 6}}><div style={{fontSize: 40, marginLeft: -22}}>LOCURA</div><div style={{fontSize: 56, marginLeft: -22, color: loca ? '#ff4a3a' : AMA}}>{Math.round(nivel * 100)}%</div></div>}</div> : null}
+    {fm >= 18 && t < hasta ? <div style={{position: 'absolute', inset: 0, transform: `translateX(${sale + (loca ? Math.sin(f * 1.7) * 5 : 0)}px)`, filter: 'drop-shadow(0 8px 10px #0007)'}}>
+      <svg viewBox="0 0 1080 1920" style={{position: 'absolute', inset: 0}}>
+        <defs><clipPath id={id}><rect x={X} y={Y} width={W} height={H} rx={W / 2} /></clipPath></defs>
+        <rect x={X} y={Y} width={W} height={H} rx={W / 2} fill="#fff6e2" opacity={0.92} />
+        <g clipPath={`url(#${id})`}>{enBoton ? null : <rect x={X + W / 2 - 9 + ola * 0.3} y={Y - 40} width={18} height={sup - Y + 50} fill={CAFE} />}
+          <path d={`M${X} ${sup + ola} q${W / 4} ${-12 - ola} ${W / 2} 0 t${W / 2} 0 V${Y + H} H${X} z`} fill={loca ? '#a5301c' : CAFE} /><path d={`M${X} ${sup + ola} q${W / 4} ${-12 - ola} ${W / 2} 0 t${W / 2} 0`} stroke="#e8b877" strokeWidth={12} fill="none" />
+          {[0, 1, 2, 3].map((i) => { const q = ((f * 0.012 + i * 0.27) % 1); return <circle key={i} cx={X + 20 + ((i * 29) % 44)} cy={Y + H - q * H * nivel} r={5 + (i % 3) * 2} fill="#e8b877" opacity={0.6} />; })}<rect x={X + 13} y={Y + 26} width={9} height={H - 60} rx={5} fill="#fff" opacity={0.45} /></g>
+        {[0.25, 0.5, 0.75].map((q) => <rect key={q} x={X + W - 24} y={Y + H * (1 - q) - 4} width={24} height={8} fill={T} />)}
+        <rect x={X} y={Y} width={W} height={H} rx={W / 2} fill="none" stroke={T} strokeWidth={10} />
+        {enBoton ? null : <rect x={X + W / 2 - 9 + ola * 0.3} y={Y - 52} width={18} height={60} rx={8} fill={CAFE} />}
+        {loca ? [0, 1, 2, 3, 4, 5].map((i) => { const q = ((f * 0.05 + i / 6) % 1), s = i % 2 ? 1 : -1; return <circle key={i} cx={X + W / 2 + s * (20 + q * (30 + i * 9))} cy={Y - Math.sin(q * Math.PI) * 60 + q * 150} r={13 - q * 6} fill={CAFE} stroke={T} strokeWidth={4} />; }) : null}
+      </svg>
+      <div style={{position: 'absolute', left: X - 60, width: W + 120, top: Y + H + 8, fontFamily: 'Anton', textAlign: 'center', color: '#fff', WebkitTextStroke: `10px ${T}`, paintOrder: 'stroke fill', lineHeight: 1.05}}><div style={{fontSize: 42}}>LOCURA</div><div style={{fontSize: 58, color: loca ? '#ff4a3a' : AMA}}>{Math.round(nivel * 100)}%</div></div>
+      <div style={{position: 'absolute', left: x, top: y, width: 150, transform: `rotate(${giro}deg) scale(${1 + ap * 0.12}, ${1 - ap * 0.2})`, transformOrigin: enBoton ? '50% 100%' : '50% 60%'}}><Taza nivel={enBoton ? Math.max(0.65, nivel) : 0.65} f={f} anda={enBoton} /></div>
+    </div> : null}
     <Mancha f={fm} />
   </AbsoluteFill>;
 };

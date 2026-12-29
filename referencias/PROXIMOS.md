@@ -23,3 +23,11 @@ Recibidas el 22-12-2026: las siete, del 23 al 29 de diciembre. Textos revisados,
 Miniaturas definitivas: el usuario decidió el 22-12-2026 usar las que hay; no volver a pedir la de la tregua.
 
 Recibidas el 28-12-2026: todas, del 30-12 al 5-1, y la del Titanic (canal en inglés). Textos revisados, sin faltas. En la del 30-12 se cambió la banda azul y blanca del general por la de México.
+
+## Gancho fuerte: con qué abre cada uno (norma del 29-12)
+Se corta de `1.wav` la frase del personaje y se pone la primera (como en el 010). Primer plano en el fotograma 0, la cámara se aleja, mancha de café y la historia desde el principio.
+- 011: «¡Pero si es un rinoceronte!» Un político con la cara desencajada; se aleja y la rinoceronte lo aplasta con una montaña de votos. Rótulo: ¿Y HA GANADO?
+- 012: «¿He dormido once días?» Señor despeinado gritando a la cámara, con telarañas; el calendario revienta detrás. Va primera y no se repite: después, «¡Se acuesta el cuatro...!» y «No, solo una noche».
+- 013: «¿Alguien tiene las instrucciones?» Marinero enterrado en piezas de barco, en plena montaña nevada, y la mula le tira otra. Rótulo: ¿UN BARCO AQUÍ?
+- 014: «¡A los barcos! ¡Corred!» Jefe con sombrero huyendo hacia la cámara y volando platos detrás. Rótulo: ¿POR UNA COLA?
+- 015: «¿Por mí?» Langosta aterrada en primer plano, rodeada de cañones que la apuntan. Rótulo: ¿GUERRA?

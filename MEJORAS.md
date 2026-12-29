@@ -80,7 +80,7 @@ En cada vídeo nuevo, aplica al menos una mejora de esta lista y apunta el resul
 - CORRECCIÓN: vistas interesadas entre visitas NO sirve para saber cuánta gente se queda: a Hans le sale un 45 %, igual que a los demás, y se quedó el 67 %. Ese dato solo está en Studio.
 - Lo que separa a Hans: gente que se queda (67 %) Y lo ve casi entero (93 %). Los emús tenían lo segundo. Hans solo trajo 7 de los 9 suscriptores nuevos.
 - Se ve mucho en la tele: textos grandes y nada importante en letra pequeña.
-- Ejemplo del usuario para la seña del canal (TikTok @viceworld17, 334.100 visitas y 50.400 me gusta, 80 s): no tiene intro. Medio segundo de primer plano gritando, la pregunta «¿Qué se siente...?» y, siempre, la misma paleta negra y roja, el mismo personaje y un medidor de DOLOR que sube. La seña es algo que se queda en pantalla. Nuestra versión: `lib/Cafe.tsx` (taza que se llena con la LOCURA de la historia, mancha de café de 0,9 s tras el gancho y la misma taza pulsa SUSCRÍBETE). Estreno: 011, 1-1.
+- Ejemplo del usuario para la seña del canal (TikTok @viceworld17, 334.100 visitas y 50.400 me gusta, 80 s): no tiene intro. Medio segundo de primer plano gritando, la pregunta «¿Qué se siente...?» y, siempre, la misma paleta negra y roja, el mismo personaje y un medidor de DOLOR que sube. La seña es algo que se queda en pantalla. Nuestra versión: `lib/Cafe.tsx` (barra vertical de LOCURA que se llena de café, mancha de café de 0,9 s tras el gancho y la taza pulsa SUSCRÍBETE). Estreno: 010, 31-12.
 
 ## Ritmo y espacio
 - Un short al día desde el 23-12-2026 (petición del usuario). Resumen semanal los domingos.
