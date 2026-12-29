@@ -23,5 +23,6 @@
   "medium",
   "shortsAspectRatio",
   "standard"
- ]
+ ],
+ "publicar": true
 }
