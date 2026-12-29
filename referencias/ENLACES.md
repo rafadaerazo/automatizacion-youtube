@@ -9,4 +9,4 @@ El chat "Automatización YouTube" añade una fila al programar cada short, con e
 | 007 Luna | https://studio.youtube.com/video/xUGvecX8xkc/edit | El robo de la Gioconda: se la llevó del Louvre debajo de la bata | hecho |
 | 008 Turco | https://studio.youtube.com/video/zky66nKfP3I/edit | El robo de la Gioconda: se la llevó del Louvre debajo de la bata | hecho |
 | 009 Pierna | https://studio.youtube.com/video/T7LhSEj7EEQ/edit | El robo de la Gioconda: se la llevó del Louvre debajo de la bata | hecho |
-| 010 Patagonia | https://studio.youtube.com/video/4_FYkOnVxYw/edit | El robo de la Gioconda: se la llevó del Louvre debajo de la bata | pendiente |
+| 010 Patagonia | https://studio.youtube.com/video/4_FYkOnVxYw/edit | El robo de la Gioconda: se la llevó del Louvre debajo de la bata | hecho |
