@@ -71,6 +71,11 @@ En cada vídeo nuevo, aplica al menos una mejora de esta lista y apunta el resul
 - One Text Lies, Titanic: 265 visitas y 3 me gusta en 9 h, con 2 suscriptores.
 - 010: en el propio short quedan `Guanaco`, `Velero`, `Mapa` (Atlántico con ruta), `Mar`, `Salpica`, `Corona`, `Lonko` y `Chileno`, por si hacen falta.
 
+- Repaso a fondo del 29-12, 14:15. TEMAS: los tres vídeos de «guerras ridículas» son los que más se ven enteros (Pasteles 129 %, 38 minutos 95 %, emús 92 %); los de una persona o un personaje, menos (Eiffel 60 %, tregua 58 %, oso 45 %); el baile, 83 %. Ojo: dos de esos tres eran collage y uno ilustración, no 3D, y unas pocas repeticiones inflan la media. Prueba: 6, 7 y 8 de enero, tres guerras ridículas seguidas en 3D. Si pasan del 80 % visto, el tema manda; si no, era el estilo.
+- Retener más NO ha dado más visitas hasta ahora: Pasteles (129 %) 1.538 y oso (45 %) 1.308. Los shorts se quedan en 1.260-1.390 salvo Hans (5.354). Mirar cuánta gente se queda en vez de deslizar: vistas interesadas entre visitas, del 46 al 49 % en cuatro y 36 % en el Eiffel.
+- TikTok, páginas públicas: Luna 755 visitas y 3 me gusta (0,4 %, el peor); Turco 708 y 14 en 4 h; Hans 904 y 53 (5,9 %). La Luna falla en las dos redes: es el vídeo, no la hora.
+- Los 7 shorts nuevos suman 12.646 visitas, 4 comentarios y unos 9 suscriptores: ver no es seguir. Cambio desde el 011: pregunta corta en pantalla, de las que se contestan con una palabra, hacia el segundo 20, sin tocar voz ni bucle. Medir comentarios a las 48 h.
+
 ## Ritmo y espacio
 - Un short al día desde el 23-12-2026 (petición del usuario). Resumen semanal los domingos.
 - Cada short ocupa unos 17 MB en el repo. Antes de llegar a 1 GB (unos dos meses), proponer otra forma de guardar los MP4.

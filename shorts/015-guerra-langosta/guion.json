@@ -1,0 +1,44 @@
+{
+ "locutor": "google:Elio",
+ "bpm": 112,
+ "gancho": 1,
+ "lineas": [
+  {
+   "quien": "narrador",
+   "texto": "¡Barcos de guerra, aviones y marineros... por una langosta!"
+  },
+  {
+   "quien": "personaje",
+   "texto": "¿Por mí?"
+  },
+  {
+   "quien": "narrador",
+   "texto": "Sí. Francia las pesca frente a Brasil, y Brasil dice que son suyas."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Los franceses se defienden: la langosta va a saltos, así que cuenta como pez. Y el pez es de quien lo pesca."
+  },
+  {
+   "quien": "personaje",
+   "texto": "Claro. Y el canguro, como salta, es un pájaro."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Eso lo soltó de verdad un marino brasileño. Francia manda un destructor... y Brasil saca los suyos."
+  },
+  {
+   "quien": "narrador",
+   "texto": "¿Muertos? Ninguno. Bueno, las langostas."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Dos países, a un paso de liarse a cañonazos. Y repito:"
+  }
+ ],
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Lobster_War",
+  "https://www.gazetadopovo.com.br/vida-e-cidadania/a-lagosta-e-nossa-24v9shy09i5lw3gg583pln8em/",
+  "https://www.correiobraziliense.com.br/cbradar/guerra-da-lagosta-brasil-franca-1963/"
+ ]
+}

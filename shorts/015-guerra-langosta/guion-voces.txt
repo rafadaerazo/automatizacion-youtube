@@ -1,0 +1,20 @@
+LA GUERRA DE LA LANGOSTA: GUION PARA LAS VOCES (short del 6-1-2027)
+Página: https://aistudio.google.com/generate-speech
+
+CÓMO HACERLO
+- Modo de dos voces: Narrador = Elio, Personaje = Finn (alternativa: Enzo).
+- Un solo audio: 1.
+- Entrega y normas: referencias/VOCES.md
+
+ESTILO
+Español de España, acento peninsular. Un amigo que cuenta una historia increíble en un bar: natural, cercano, ágil, con humor. Pausas cortas. Que no suene a anuncio ni a locutor de documental. El Personaje, en la primera frase, es una langosta asustada; en la segunda, un marino brasileño, seco y con mucha guasa. La última frase termina en alto, como si siguiera.
+
+===== LANGOSTA =====
+Narrador: ¡Barcos de guerra, aviones y marineros... por una langosta!
+Personaje: ¿Por mí?
+Narrador: Sí. Francia las pesca frente a Brasil, y Brasil dice que son suyas.
+Narrador: Los franceses se defienden: la langosta va a saltos, así que cuenta como pez. Y el pez es de quien lo pesca.
+Personaje: Claro. Y el canguro, como salta, es un pájaro.
+Narrador: Eso lo soltó de verdad un marino brasileño. Francia manda un destructor... y Brasil saca los suyos.
+Narrador: ¿Muertos? Ninguno. Bueno, las langostas.
+Narrador: Dos países, a un paso de liarse a cañonazos. Y repito:
