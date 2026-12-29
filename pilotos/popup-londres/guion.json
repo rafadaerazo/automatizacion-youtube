@@ -1,0 +1,51 @@
+{
+ "musica_propia": true,
+ "lineas": [
+  {
+   "quien": "N",
+   "texto": "Five texts. One is a lie. Trust it, and you burn with London."
+  },
+  {
+   "quien": "N",
+   "texto": "Text one: don't wait for the mayor."
+  },
+  {
+   "quien": "P",
+   "texto": "Pish! A woman could pee that out."
+  },
+  {
+   "quien": "N",
+   "texto": "Text two: forget the stairs. Climb out of the window, into the house next door."
+  },
+  {
+   "quien": "N",
+   "texto": "Text three: got expensive cheese? Bury it in the garden. Now."
+  },
+  {
+   "quien": "N",
+   "texto": "Text four: run to Saint Paul's. Stone walls. Stone can't burn."
+  },
+  {
+   "quien": "N",
+   "texto": "Text five: they want to blow up your house. Let them."
+  },
+  {
+   "quien": "N",
+   "texto": "The lie was four. Saint Paul's was wrapped in wooden scaffolding. Even the roof melted."
+  },
+  {
+   "quien": "P",
+   "texto": "And my cheese?"
+  },
+  {
+   "quien": "N",
+   "texto": "Safe underground. But it's sixteen sixty-six... so who's texting you?"
+  }
+ ],
+ "mentira": 4,
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Great_Fire_of_London",
+  "https://www.smithsonianmag.com/history/great-fire-london-was-blamed-religious-terrorism-180960332/",
+  "https://www.rmg.co.uk/stories/royal-history/curatorial/londons-burning-samuel-pepys-great-fire-london"
+ ]
+}

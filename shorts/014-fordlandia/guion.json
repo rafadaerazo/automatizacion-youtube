@@ -1,0 +1,45 @@
+{
+ "locutor": "google:Elio",
+ "bpm": 112,
+ "gancho": 2,
+ "lineas": [
+  {
+   "quien": "narrador",
+   "texto": "¿Por qué estos obreros destrozan un reloj a golpes... en plena selva?"
+  },
+  {
+   "quien": "personaje",
+   "texto": "¡A los barcos! ¡Corred!"
+  },
+  {
+   "quien": "narrador",
+   "texto": "Porque esto es Fordlandia, la ciudad que Henry Ford mandó levantar en el Amazonas para sacar caucho."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Tiene piscina, campo de golf... y prohibido el alcohol."
+  },
+  {
+   "quien": "personaje",
+   "texto": "Y desde hoy, en el comedor, cada uno a la cola con su plato."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Hasta ahora les servían en la mesa. Y ahí se lía: adiós comedor, adiós platos y adiós relojes de fichar."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Los jefes huyen, y tiene que venir el ejército. ¿Y Ford? No fue nunca. Perdió unos veinte millones de dólares."
+  },
+  {
+   "quien": "narrador",
+   "texto": "De aquel reloj queda una foto, hecho pedazos. Y quien la ve, pregunta:"
+  }
+ ],
+ "fuentes": [
+  "https://www.thehenryford.org/collections-and-research/digital-resources/popular-topics/brazilian-rubber-plantations",
+  "https://www.thehenryford.org/collections/explore/artifact/358374",
+  "https://99percentinvisible.org/episode/fordlandia/",
+  "https://en.wikipedia.org/wiki/Fordlandia"
+ ]
+}

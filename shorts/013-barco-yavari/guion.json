@@ -1,0 +1,44 @@
+{
+ "locutor": "google:Elio",
+ "bpm": 112,
+ "gancho": 1,
+ "lineas": [
+  {
+   "quien": "narrador",
+   "texto": "¡Una mula sube los Andes... con un trozo de barco a la espalda!"
+  },
+  {
+   "quien": "personaje",
+   "texto": "¿Y esto no flotaba?"
+  },
+  {
+   "quien": "narrador",
+   "texto": "Flotará. Perú quiere barcos de vapor en el lago Titicaca, a casi cuatro mil metros de altura."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Así que los encarga en Inglaterra, desmontados: dos mil setecientas sesenta y seis piezas entre los dos."
+  },
+  {
+   "quien": "narrador",
+   "texto": "A los seis meses despiden al que los subía. Y medio barco se queda tirado por el camino, años."
+  },
+  {
+   "quien": "personaje",
+   "texto": "¿Alguien tiene las instrucciones?"
+  },
+  {
+   "quien": "narrador",
+   "texto": "En la Navidad de mil ochocientos setenta, por fin, el primero toca el agua. ¿El combustible? Caca de llama."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Y ahí sigue, en el lago. Así que, si se te resiste un mueble, piensa:"
+  }
+ ],
+ "fuentes": [
+  "https://www.yavari.org/history",
+  "https://en.wikipedia.org/wiki/Yavari_(ship)",
+  "https://www.nationalhistoricships.org.uk/register/2302/yavari"
+ ]
+}

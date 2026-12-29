@@ -33,3 +33,4 @@ Canal nuevo en INGLÉS, en un canal que ya tiene (era de stickman, 1 vídeo). Qu
 
 ## Para el segundo vídeo de One Text Lies (28-12-2026)
 - El usuario notó que en el Titanic la voz nunca dice que uno de los mensajes es mentira ni explica los botones TRUST / LIE: solo se ven. En el siguiente, decirlo en la apertura con pocas palabras («Five texts. One is a lie.») y que un botón se pulse en cada mensaje.
+- Segundo vídeo: `popup-londres` (Gran Incendio, 1666). Verdad: el alcalde Bloodworth y su frase (original: «A woman might piss it out»; suavizada), la familia del panadero por la ventana, el queso de Pepys, volar casas para cortar el fuego. MENTIRA: la 4, refugiarse en San Pablo (lo creían seguro; ardió con sus andamios de madera). Una mano pulsa TRUST o LIE en cada mensaje.

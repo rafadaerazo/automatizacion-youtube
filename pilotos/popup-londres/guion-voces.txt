@@ -1,0 +1,23 @@
+ONE TEXT LIES, GREAT FIRE OF LONDON: GUION PARA LAS VOCES (canal en INGLÉS, 2.º vídeo)
+Página: https://aistudio.google.com/generate-speech
+
+CÓMO HACERLO
+- Dos voces: Narrador = Elio, Personaje = Finn (si no está, Enzo).
+- El texto va en inglés: no lo traduzcas.
+- Un solo audio: 1. Son unos 35 segundos.
+- Entrega y normas: referencias/VOCES.md
+
+ESTILO
+Native American English. Narrador: low, close to the mic, urgent, like someone warning you with no time to explain. Dry humour, never an advert. Tiny pause after "Text one", "Text two"... The last question slow, almost a whisper. Personaje: a pompous seventeenth-century Englishman. First line, sleepy and annoyed. Second line, genuinely worried about the cheese.
+
+===== ONE TEXT LIES: LONDON =====
+Narrador: Five texts. One is a lie. Trust it, and you burn with London.
+Narrador: Text one: don't wait for the mayor.
+Personaje: Pish! A woman could pee that out.
+Narrador: Text two: forget the stairs. Climb out of the window, into the house next door.
+Narrador: Text three: got expensive cheese? Bury it in the garden. Now.
+Narrador: Text four: run to Saint Paul's. Stone walls. Stone can't burn.
+Narrador: Text five: they want to blow up your house. Let them.
+Narrador: The lie was four. Saint Paul's was wrapped in wooden scaffolding. Even the roof melted.
+Personaje: And my cheese?
+Narrador: Safe underground. But it's sixteen sixty-six... so who's texting you?
