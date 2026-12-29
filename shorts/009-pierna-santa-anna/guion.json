@@ -4,12 +4,33 @@
  "gancho": 1,
  "lineas": [
   {
+   "quien": "personaje",
+   "texto": "¡Oiga, que es mía!",
+   "efectos": [
+    [
+     "crowd/boo",
+     0.0,
+     0.25
+    ],
+    [
+     "glass/set",
+     1.57,
+     0.5
+    ],
+    [
+     "splash/small",
+     1.61,
+     0.45
+    ]
+   ]
+  },
+  {
    "quien": "narrador",
    "texto": "¡Cañonazos, discursos y una carroza... para enterrar una pierna!",
    "efectos": [
     [
      "explosion/big",
-     0.06,
+     0.4,
      0.35
     ],
     [
@@ -70,10 +91,6 @@
    ]
   },
   {
-   "quien": "personaje",
-   "texto": "¡Oiga, que es mía!"
-  },
-  {
    "quien": "narrador",
    "texto": "¿Y la de repuesto? Se la quitaron unos soldados de Illinois. Y allí sigue, en un museo.",
    "efectos": [
@@ -81,6 +98,16 @@
      "crowd/cheer",
      1.1,
      0.15
+    ],
+    [
+     "jump/soft",
+     2.4,
+     0.3
+    ],
+    [
+     "success/rise",
+     3.0,
+     0.3
     ]
    ]
   },

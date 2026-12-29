@@ -84,7 +84,8 @@ En cada vídeo nuevo, aplica al menos una mejora de esta lista y apunta el resul
 
 - Repaso del 29-12, 23:03 (104 suscriptores). A las 6 h, Turco 1.044 visitas y 13 me gusta; Luna se quedó en 734. Hans 5.383, 42 me gusta y 11 compartidos (los demás, 0-2).
 - DÓNDE SE VAN: la mayor caída en 2 s está en los segundos 4-5 en todos, no en el 10: tregua -35 puntos, oso -30, Eiffel -22, baile -22, emús -20, Hans -17. A partir del 10-12 la curva casi no baja. En los flojos, ese tramo lleva fecha, lugar o explicación; en Hans, una suma que el espectador contesta. Norma nueva en CLAUDE.md («SEGUNDO 4»), desde el 011.
-- Prueba del 011: segundo 4 + recordatorio de me gusta (1,3 s, `like` en `lib/Cafe.tsx`). Son dos cambios a la vez, pero se miden por separado: la curva en los segundos 4-6 y los me gusta por 1.000 visitas (hasta ahora, entre 8 y 17). Si la curva cae justo en el pulgar, fuera.
+- 30-12, 00:45: el usuario no quiere esperar al 011. Rehechos el 009 (30-12: gancho «¡Oiga, que es mía!», seña, segundo 4 y like) y el 010 (31-12: like añadido). Se pierde la comparación con el estilo antiguo que iba a dar el 009.
+- Prueba (desde el 009): segundo 4 + recordatorio de me gusta (1,3 s, `like` en `lib/Cafe.tsx`). Son dos cambios a la vez, pero se miden por separado: la curva en los segundos 4-6 y los me gusta por 1.000 visitas (hasta ahora, entre 8 y 17). Si la curva cae justo en el pulgar, fuera.
 - Riesgo: mancha, barra, botón y pulgar son cuatro añadidos encima de la historia, y Hans triunfó sin ninguno. Si 010-013 se quedan por debajo de 1.300, quitar primero el pulgar y luego el botón.
 
 ## Ritmo y espacio
