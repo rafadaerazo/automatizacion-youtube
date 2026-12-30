@@ -1,0 +1,61 @@
+{
+ "musica_propia": true,
+ "mentira": 3,
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Athletics_at_the_1904_Summer_Olympics_%E2%80%93_Men%27s_marathon",
+  "https://slcl.libguides.com/c.php?g=1411956&p=10466527",
+  "https://www.thecollector.com/1904-olympic-marathon-disaster/"
+ ],
+ "lineas": [
+  {
+   "quien": "N",
+   "texto": "Five texts. One is a lie. Trust it, and you never reach the finish line."
+  },
+  {
+   "quien": "N",
+   "texto": "Tired? Take the car.",
+   "dicho": "Text one: tired? Take the car.",
+   "n": 1
+  },
+  {
+   "quien": "P",
+   "texto": "What? My legs hurt!"
+  },
+  {
+   "quien": "N",
+   "texto": "Don't eat those apples.",
+   "dicho": "Text two: don't eat those apples.",
+   "n": 2
+  },
+  {
+   "quien": "N",
+   "texto": "Relax. There's water at every mile.",
+   "dicho": "Text three: relax. There's water at every mile.",
+   "n": 3
+  },
+  {
+   "quien": "N",
+   "texto": "See that dog? Run. Wrong way? Run anyway.",
+   "dicho": "Text four: see that dog? Run. Wrong way? Run anyway.",
+   "n": 4
+  },
+  {
+   "quien": "N",
+   "texto": "Your trainer has rat poison. And brandy. He says it helps.",
+   "dicho": "Text five: your trainer has rat poison. And brandy. He says it helps.",
+   "n": 5
+  },
+  {
+   "quien": "N",
+   "texto": "The lie was three. There was almost no water. On purpose. It was an experiment."
+  },
+  {
+   "quien": "P",
+   "texto": "And the rat poison?"
+  },
+  {
+   "quien": "N",
+   "texto": "The winner took it. But it's nineteen oh four... so who's texting you?"
+  }
+ ]
+}

@@ -91,6 +91,9 @@ En cada vídeo nuevo, aplica al menos una mejora de esta lista y apunta el resul
 - Revisión del 30-12, 09:38 (104 suscriptores, ninguno nuevo): Turco 1.054 visitas a las 17 h y media (13 me gusta), Luna 942 a los dos días (9), Hans 5.393. Inglés: Londres 1.007 visitas y 17 me gusta en 8 h (1,7 %), con 2 suscriptores; el Titanic, 284 y 3 en 34 h. TikTok: Hans 898 y 52 me gusta; los demás, 718-781.
 - 011 (1-1): entre el segundo 3,6 y el 5,5 hay dos acciones seguidas (sale tras el atril y arrasa el mitin). Al cortar una palabra de la voz, transcribir desde varios puntos: los tiempos del transcriptor van 0,1-0,2 s adelantados y se quedó media palabra.
 
+- STUDIO, 30-12, 14:40 (capturas del usuario). Se quedaron a mirar: Londres 54,4 %, Turco 44,2 % (Hans 67,2; oso 50,8; baile 47,7). Media vista: Londres 22 s de 36 (61 %); Turco 22 de 27 (81 %). Me gusta por vista interesada, iguales: 17/579 (2,9 %) y 13/427 (3,0 %). Compartidos, 0 en los dos.
+- Lectura: el inglés gana en el ARRANQUE (cara gritando y juego explicado en 3 s) y pierde por el CAMINO (36 s, cinco mensajes con el mismo esquema). El Turco, al revés: quien entra se queda, pero entra poca gente. Los dos se pararon a las 2-5 h. La pierna (009) es la primera en español con cara gritando: pedir la misma captura el 31-12 por la tarde y comparar con el 44,2 %.
+
 ## Ritmo y espacio
 - Un short al día desde el 23-12-2026 (petición del usuario). Resumen semanal los domingos.
 - Cada short ocupa unos 17 MB en el repo. Antes de llegar a 1 GB (unos dos meses), proponer otra forma de guardar los MP4.

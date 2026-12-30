@@ -37,3 +37,9 @@ Canal nuevo en INGLÉS, en un canal que ya tiene (era de stickman, 1 vídeo). Qu
 - Londres (popup-londres): 35 s, publicado el 30-12-2026 hacia las 00:40 de Madrid (18:40 en Nueva York) a petición del usuario, por `cola-en/002-londres.json`. Comparar con el Titanic a las 9 h (265 visitas y 3 me gusta) y a los 3 días. Novedades: cara gritando en el fotograma 0, la voz explica el juego («Five texts. One is a lie»), una mano pulsa los botones, y pulgar de me gusta tras la mentira. Render a calidad final: 22 min.
 - Fuentes de Londres: Wikipedia (Bloodworth, familia del panadero, San Pablo, pólvora) y el diario de Pepys del 4-9-1666 («I my Parmazan cheese»).
 - Londres, dato del usuario a los pocos minutos (30-12, 00:50): 110 visitas y 7 me gusta (6,4 %; el Titanic, 3 en 279, un 1,1 %). Falta ver si aguanta a las 9 h y a los 3 días.
+- Londres a las 14 h (Studio, 30-12): 1.031 visitas, 579 interesadas, 54,4 % se quedó, 22 s de 36, 17 me gusta, 0 compartidos. Titanic: 290 visitas en día y medio.
+
+## Tercer vídeo: `popup-maraton` (maratón olímpico de San Luis, 1904)
+- Más corto que Londres (unos 30 s) porque allí se perdía gente por el camino. MENTIRA: la 3 (en los dos anteriores fue la 4: no repetir número).
+- Verdad: Lorz subió a un coche a las 9 millas y casi le dan el oro; Carvajal comió manzanas podridas, se durmió y acabó cuarto; a Taunyane un perro (o varios, según la fuente) lo desvió cerca de una milla y acabó noveno; a Hicks, el ganador, le dieron estricnina (matarratas corriente) con brandy y huevo. Casi no hubo agua, para estudiar la deshidratación (Sullivan): las fuentes discrepan entre uno y dos puntos, así que no se da número. 32 salieron y 14 llegaron.
+- En la descripción, aclarar que la estricnina es un veneno y casi lo mata. Miniatura con `Portada`.

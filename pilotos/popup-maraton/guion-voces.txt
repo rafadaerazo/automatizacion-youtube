@@ -1,0 +1,23 @@
+ONE TEXT LIES, 1904 OLYMPIC MARATHON: GUION PARA LAS VOCES (canal en INGLÉS, 3.er vídeo)
+Página: https://aistudio.google.com/generate-speech
+
+CÓMO HACERLO
+- Dos voces: Narrador = Elio, Personaje = Finn (si no está, Enzo).
+- El texto va en inglés: no lo traduzcas.
+- Un solo audio: 1. Son unos 30 segundos.
+- Entrega y normas: referencias/VOCES.md
+
+ESTILO
+Native American English. Narrador: low, close to the mic, urgent, like someone warning you with no time to explain. Dry humour, never an advert. Quick pace, tiny pause after "Text one", "Text two"... The last question slow, almost a whisper. Personaje: a New York runner in 1904. First line, caught cheating and very offended. Second line, suddenly worried.
+
+===== ONE TEXT LIES: MARATHON =====
+Narrador: Five texts. One is a lie. Trust it, and you never reach the finish line.
+Narrador: Text one: tired? Take the car.
+Personaje: What? My legs hurt!
+Narrador: Text two: don't eat those apples.
+Narrador: Text three: relax. There's water at every mile.
+Narrador: Text four: see that dog? Run. Wrong way? Run anyway.
+Narrador: Text five: your trainer has rat poison. And brandy. He says it helps.
+Narrador: The lie was three. There was almost no water. On purpose. It was an experiment.
+Personaje: And the rat poison?
+Narrador: The winner took it. But it's nineteen oh four... so who's texting you?
