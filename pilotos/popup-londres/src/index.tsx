@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, Audio, Composition, continueRender, delayRender, registerRoot, spring, staticFile, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, Audio, Composition, continueRender, delayRender, Freeze, registerRoot, spring, staticFile, useCurrentFrame} from 'remotion';
 import '@fontsource/anton';
 import '@fontsource/special-elite';
 import * as THREE from 'three';
@@ -204,4 +204,12 @@ const Short: React.FC = () => {
   React.useEffect(() => { Promise.all(['40px Anton', '40px "Special Elite"'].map((q) => document.fonts.load(q))).then(() => { pon(true); continueRender(espera); }); }, [espera]);
   return !lista ? null : <AbsoluteFill><Audio src={staticFile('voz.wav')} /><Audio src={staticFile('fondo.wav')} volume={0.4} /><Audio src={staticFile('musica.wav')} volume={0.1} /><Escena3D montar={mundo} /><AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 48%, transparent 52%, #0009 100%)'}} /><Destello /><Texto /><Verdad /><Like /></AbsoluteFill>;
 };
-registerRoot(() => <Composition id="Short" component={Short} width={1080} height={1920} fps={FPS} durationInFrames={Math.round(FIN * FPS)} />);
+const Portada: React.FC = () => {
+  const [lista, pon] = React.useState(false), [espera] = React.useState(() => delayRender('letras'));
+  React.useEffect(() => { document.fonts.load('40px Anton').then(() => { pon(true); continueRender(espera); }); }, [espera]);
+  return !lista ? null : <AbsoluteFill style={{background: '#160d12'}}><AbsoluteFill style={{transform: 'translateY(345px) scale(1.3)', transformOrigin: '50% 30%'}}><Freeze frame={96}><Escena3D montar={mundo} /></Freeze></AbsoluteFill>
+    <AbsoluteFill style={{background: 'linear-gradient(#160d12 19%, #160d1200 39%)'}} />
+    <div style={{position: 'absolute', left: 0, right: 0, top: 190, textAlign: 'center', fontFamily: 'Anton', color: '#ffd34a', lineHeight: 1.04, WebkitTextStroke: '26px #17121a', paintOrder: 'stroke fill', transform: 'rotate(-2deg)'}}><div style={{fontSize: 250}}>LONDON</div><div style={{fontSize: 214, color: '#fff8e6'}}>IS BURNING!</div></div>
+    <div style={{position: 'absolute', left: 90, right: 90, top: 1500, textAlign: 'center', fontFamily: 'Anton', fontSize: 136, lineHeight: 1.2, padding: '10px 0 20px', background: '#e23b3b', color: '#fff', border: '10px solid #fff8e6', borderRadius: 30, transform: 'rotate(-2deg)', boxShadow: '0 20px 60px #000c'}}>1 OF 5 TEXTS LIES</div></AbsoluteFill>;
+};
+registerRoot(() => <><Composition id="Short" component={Short} width={1080} height={1920} fps={FPS} durationInFrames={Math.round(FIN * FPS)} /><Composition id="Portada" component={Portada} width={1080} height={1920} fps={FPS} durationInFrames={97} /></>);
