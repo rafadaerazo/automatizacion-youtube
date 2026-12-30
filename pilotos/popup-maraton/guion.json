@@ -9,53 +9,263 @@
  "lineas": [
   {
    "quien": "N",
-   "texto": "Five texts. One is a lie. Trust it, and you never reach the finish line."
+   "texto": "Five texts. One is a lie. Trust it, and you never reach the finish line.",
+   "efectos": [
+    [
+     "crowd/cheer",
+     0,
+     0.22
+    ],
+    [
+     "step/gravel",
+     0.1,
+     0.3
+    ],
+    [
+     "thump/door",
+     0.91,
+     0.45
+    ],
+    [
+     "phone/vibrate",
+     0.97,
+     0.4
+    ]
+   ]
   },
   {
    "quien": "N",
    "texto": "Tired? Take the car.",
    "dicho": "Text one: tired? Take the car.",
-   "n": 1
+   "n": 1,
+   "efectos": [
+    [
+     "paper/page",
+     0,
+     0.55
+    ],
+    [
+     "phone/vibrate",
+     0.45,
+     0.4
+    ],
+    [
+     "engine/chip",
+     0.9,
+     0.3
+    ],
+    [
+     "car_horn/honk",
+     2.45,
+     0.3
+    ]
+   ]
   },
   {
    "quien": "P",
-   "texto": "What? My legs hurt!"
+   "texto": "What? My legs hurt!",
+   "efectos": [
+    [
+     "switch/small",
+     1.27,
+     0.5
+    ]
+   ]
   },
   {
    "quien": "N",
    "texto": "Don't eat those apples.",
    "dicho": "Text two: don't eat those apples.",
-   "n": 2
+   "n": 2,
+   "efectos": [
+    [
+     "paper/page",
+     0,
+     0.55
+    ],
+    [
+     "phone/vibrate",
+     0.45,
+     0.4
+    ],
+    [
+     "apple/bite",
+     1.22,
+     0.5
+    ],
+    [
+     "switch/small",
+     2.08,
+     0.5
+    ]
+   ]
   },
   {
    "quien": "N",
    "texto": "Relax. There's water at every mile.",
    "dicho": "Text three: relax. There's water at every mile.",
-   "n": 3
+   "n": 3,
+   "efectos": [
+    [
+     "paper/page",
+     0,
+     0.55
+    ],
+    [
+     "phone/vibrate",
+     0.45,
+     0.4
+    ],
+    [
+     "water/pour",
+     1.62,
+     0.3
+    ],
+    [
+     "success/rise",
+     3.07,
+     0.25
+    ],
+    [
+     "switch/small",
+     3.17,
+     0.5
+    ]
+   ]
   },
   {
    "quien": "N",
    "texto": "See that dog? Run. Wrong way? Run anyway.",
    "dicho": "Text four: see that dog? Run. Wrong way? Run anyway.",
-   "n": 4
+   "n": 4,
+   "efectos": [
+    [
+     "paper/page",
+     0,
+     0.55
+    ],
+    [
+     "phone/vibrate",
+     0.45,
+     0.4
+    ],
+    [
+     "dog/bark",
+     1.74,
+     0.5
+    ],
+    [
+     "step/gravel",
+     2.54,
+     0.35
+    ],
+    [
+     "switch/small",
+     3.9,
+     0.5
+    ]
+   ]
   },
   {
    "quien": "N",
    "texto": "Your trainer has rat poison. And brandy. He says it helps.",
    "dicho": "Text five: your trainer has rat poison. And brandy. He says it helps.",
-   "n": 5
+   "n": 5,
+   "efectos": [
+    [
+     "paper/page",
+     0,
+     0.55
+    ],
+    [
+     "phone/vibrate",
+     0.45,
+     0.4
+    ],
+    [
+     "cork/pop",
+     2.29,
+     0.45
+    ],
+    [
+     "drip/bubble",
+     3.22,
+     0.3
+    ],
+    [
+     "switch/small",
+     4.94,
+     0.4
+    ]
+   ]
   },
   {
    "quien": "N",
-   "texto": "The lie was three. There was almost no water. On purpose. It was an experiment."
+   "texto": "The lie was three. There was almost no water. On purpose. It was an experiment.",
+   "efectos": [
+    [
+     "paper/page",
+     0,
+     0.55
+    ],
+    [
+     "stamp/press",
+     0.97,
+     0.5
+    ],
+    [
+     "impact/deep",
+     0.97,
+     0.45
+    ],
+    [
+     "water/drop",
+     2.77,
+     0.4
+    ],
+    [
+     "crowd/boo",
+     3.38,
+     0.2
+    ]
+   ]
   },
   {
    "quien": "P",
-   "texto": "And the rat poison?"
+   "texto": "And the rat poison?",
+   "efectos": [
+    [
+     "pop/soft",
+     0,
+     0.45
+    ]
+   ]
   },
   {
    "quien": "N",
-   "texto": "The winner took it. But it's nineteen oh four... so who's texting you?"
+   "texto": "The winner took it. But it's nineteen oh four... so who's texting you?",
+   "efectos": [
+    [
+     "success/rise",
+     0.35,
+     0.25
+    ],
+    [
+     "pop/soft",
+     0.78,
+     0.4
+    ],
+    [
+     "thump/book",
+     3.81,
+     0.5
+    ],
+    [
+     "phone/vibrate",
+     4.01,
+     0.4
+    ]
+   ]
   }
  ]
 }
