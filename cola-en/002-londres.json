@@ -16,5 +16,13 @@
   "pop-up book"
  ],
  "id": "rkt57iMov4E",
- "publicado": true
+ "publicado": true,
+ "miniatura_puesta": [
+  "default",
+  "high",
+  "maxres",
+  "medium",
+  "shortsAspectRatio",
+  "standard"
+ ]
 }
