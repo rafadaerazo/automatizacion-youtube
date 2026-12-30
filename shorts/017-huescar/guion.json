@@ -1,0 +1,43 @@
+{
+ "locutor": "google:Elio",
+ "bpm": 112,
+ "gancho": 1,
+ "lineas": [
+  {
+   "quien": "personaje",
+   "texto": "¡En guerra! ¿Nosotros? ¿Con Dinamarca?"
+  },
+  {
+   "quien": "narrador",
+   "texto": "Un pueblo de Granada lleva ciento setenta y dos años en guerra... y nadie se había enterado."
+  },
+  {
+   "quien": "personaje",
+   "texto": "¿Y vamos ganando?"
+  },
+  {
+   "quien": "narrador",
+   "texto": "Ni un tiro. Ni un herido. Ni un danés."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Con Napoleón en España, Dinamarca era su aliada. Y Huéscar le declara la guerra."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Luego se les olvida firmar la paz, hasta que un día aparece el papel en el archivo."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Viene el embajador danés, firman... y todos amigos."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Si crees que en tu pueblo nunca pasa nada, mira el archivo. Igual estáis..."
+  }
+ ],
+ "fuentes": [
+  "https://es.wikipedia.org/wiki/Hu%C3%A9scar",
+  "https://en.wikipedia.org/wiki/List_of_wars_extended_by_diplomatic_irregularity"
+ ]
+}

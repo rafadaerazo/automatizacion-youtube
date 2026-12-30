@@ -88,6 +88,9 @@ En cada vídeo nuevo, aplica al menos una mejora de esta lista y apunta el resul
 - Prueba (desde el 009): segundo 4 + recordatorio de me gusta (1,3 s, `like` en `lib/Cafe.tsx`). Son dos cambios a la vez, pero se miden por separado: la curva en los segundos 4-6 y los me gusta por 1.000 visitas (hasta ahora, entre 8 y 17). Si la curva cae justo en el pulgar, fuera.
 - Riesgo: mancha, barra, botón y pulgar son cuatro añadidos encima de la historia, y Hans triunfó sin ninguno. Si 010-013 se quedan por debajo de 1.300, quitar primero el pulgar y luego el botón.
 
+- Revisión del 30-12, 09:38 (104 suscriptores, ninguno nuevo): Turco 1.054 visitas a las 17 h y media (13 me gusta), Luna 942 a los dos días (9), Hans 5.393. Inglés: Londres 1.007 visitas y 17 me gusta en 8 h (1,7 %), con 2 suscriptores; el Titanic, 284 y 3 en 34 h. TikTok: Hans 898 y 52 me gusta; los demás, 718-781.
+- 011 (1-1): entre el segundo 3,6 y el 5,5 hay dos acciones seguidas (sale tras el atril y arrasa el mitin). Al cortar una palabra de la voz, transcribir desde varios puntos: los tiempos del transcriptor van 0,1-0,2 s adelantados y se quedó media palabra.
+
 ## Ritmo y espacio
 - Un short al día desde el 23-12-2026 (petición del usuario). Resumen semanal los domingos.
 - Cada short ocupa unos 17 MB en el repo. Antes de llegar a 1 GB (unos dos meses), proponer otra forma de guardar los MP4.

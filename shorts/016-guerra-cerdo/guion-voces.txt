@@ -1,0 +1,20 @@
+LA GUERRA DEL CERDO: GUION PARA LAS VOCES (short del 7-1-2027)
+Página: https://aistudio.google.com/generate-speech
+
+CÓMO HACERLO
+- Modo de dos voces: Narrador = Elio, Personaje = Finn (alternativa: Enzo).
+- Un solo audio: 1.
+- Entrega y normas: referencias/VOCES.md
+
+ESTILO
+Español de España, acento peninsular. Un amigo que cuenta una historia increíble en un bar: natural, cercano, ágil, con humor. Pausas cortas. Que no suene a anuncio ni a locutor de documental. El Personaje, en la primera frase, es un granjero gritando de rabia a su vecino; en la segunda, alguien que no se lo cree. La última frase termina en alto, como si siguiera.
+
+===== CERDO =====
+Personaje: ¡Ese cerdo era mío!
+Narrador: Un tiro en un huerto... y dos países sacan los cañones.
+Personaje: ¿Por un cerdo?
+Narrador: El bicho se colaba en el huerto del vecino. El vecino ofrece diez dólares. El dueño pide cien.
+Narrador: Ese verano ya hay cientos de soldados americanos frente a los barcos de guerra británicos.
+Narrador: El almirante británico se planta: por un cerdo no va a la guerra.
+Narrador: Total, trece años acampados en la misma isla. ¿Bajas? Una. El cerdo.
+Narrador: Así que cuidado si un día tu vecino te grita:

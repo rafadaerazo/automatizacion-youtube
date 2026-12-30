@@ -1,0 +1,43 @@
+{
+ "locutor": "google:Elio",
+ "bpm": 112,
+ "gancho": 1,
+ "lineas": [
+  {
+   "quien": "personaje",
+   "texto": "¡Ese cerdo era mío!"
+  },
+  {
+   "quien": "narrador",
+   "texto": "Un tiro en un huerto... y dos países sacan los cañones."
+  },
+  {
+   "quien": "personaje",
+   "texto": "¿Por un cerdo?"
+  },
+  {
+   "quien": "narrador",
+   "texto": "El bicho se colaba en el huerto del vecino. El vecino ofrece diez dólares. El dueño pide cien."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Ese verano ya hay cientos de soldados americanos frente a los barcos de guerra británicos."
+  },
+  {
+   "quien": "narrador",
+   "texto": "El almirante británico se planta: por un cerdo no va a la guerra."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Total, trece años acampados en la misma isla. ¿Bajas? Una. El cerdo."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Así que cuidado si un día tu vecino te grita:"
+  }
+ ],
+ "fuentes": [
+  "https://www.nps.gov/sajh/learn/historyculture/the-pig-war.htm",
+  "https://en.wikipedia.org/wiki/Pig_War_(1859)"
+ ]
+}

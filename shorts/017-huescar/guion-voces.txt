@@ -1,0 +1,20 @@
+HUÉSCAR CONTRA DINAMARCA: GUION PARA LAS VOCES (short del 8-1-2027)
+Página: https://aistudio.google.com/generate-speech
+
+CÓMO HACERLO
+- Modo de dos voces: Narrador = Elio, Personaje = Finn (alternativa: Enzo).
+- Un solo audio: 1.
+- Entrega y normas: referencias/VOCES.md
+
+ESTILO
+Español de España, acento peninsular. Un amigo que cuenta una historia increíble en un bar: natural, cercano, ágil, con humor. Pausas cortas. Que no suene a anuncio ni a locutor de documental. El Personaje es un alcalde de pueblo: en la primera frase, grita sin creérselo; en la segunda, pregunta muy serio y con ilusión. La última frase termina en alto, como si siguiera.
+
+===== HUÉSCAR =====
+Personaje: ¡En guerra! ¿Nosotros? ¿Con Dinamarca?
+Narrador: Un pueblo de Granada lleva ciento setenta y dos años en guerra... y nadie se había enterado.
+Personaje: ¿Y vamos ganando?
+Narrador: Ni un tiro. Ni un herido. Ni un danés.
+Narrador: Con Napoleón en España, Dinamarca era su aliada. Y Huéscar le declara la guerra.
+Narrador: Luego se les olvida firmar la paz, hasta que un día aparece el papel en el archivo.
+Narrador: Viene el embajador danés, firman... y todos amigos.
+Narrador: Si crees que en tu pueblo nunca pasa nada, mira el archivo. Igual estáis...
