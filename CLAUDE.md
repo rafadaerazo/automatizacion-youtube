@@ -112,7 +112,7 @@ Escribe 3 comienzos de tipos distintos y quédate con el más fuerte. Tipos:
   - Hashtags: 2 del tema concreto (#Wojtek, #SegundaGuerraMundial), 1-2 del nicho (#Historia, #Curiosidades) y #HistoriasConCafé. Nada de #fyp, #viral ni etiquetas que no tengan que ver.
   - Tono animado y cercano, como quien cuenta un cotilleo: frases cortas, humor y líneas separadas, nada de estilo enciclopedia. Emojis si aportan: 2-4 por texto, relacionados con el tema, nunca en fila. En temas con muertes, humor con cuidado y menos emojis.
   - Apunta en `ESTADO.md` los hashtags usados para comparar resultados en el resumen semanal.
-- Miniatura: `videoThumbnailUrl` con el JPG del repo (misma ruta, `.jpg`) en YouTube y TikTok. Si Metricool lo rechaza, programa sin ella y avisa. En TikTok personal se ignora sin avisar: por eso el primer segundo del vídeo debe funcionar también como portada.
+- Miniatura en TikTok (31-12, queja del usuario: no salían): la cuenta es personal y TikTok ignora `videoThumbnailUrl` sin avisar. Tras el render final, `scripts/tiktok.sh shorts/NNN-nombre` crea `NNN-nombre-tiktok.mp4`, con la miniatura en los últimos 6 fotogramas, y dice el `videoCoverMilliseconds`. En Metricool se programa ESE vídeo, con ese número y sin `videoThumbnailUrl`. YouTube sigue con el MP4 normal y su miniatura aparte. No pasar la cuenta a Business: quedaría fuera del programa de pagos de TikTok.
 - Nada de Buffer ni otros gestores (decisión del usuario): Metricool hasta agotar su límite mensual.
 - Después, actualiza `ESTADO.md` y añade el short a `referencias/ENLACES.md` (`pendiente`): la tarea del PC lo enlaza con el último vídeo largo.
 
