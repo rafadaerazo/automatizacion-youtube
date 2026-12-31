@@ -16,5 +16,14 @@
   "interactive story",
   "pop-up book"
  ],
- "publicar": true
+ "id": "HnIXI5MzFto",
+ "publicado": true,
+ "miniatura_puesta": [
+  "default",
+  "high",
+  "maxres",
+  "medium",
+  "shortsAspectRatio",
+  "standard"
+ ]
 }
