@@ -5,35 +5,176 @@
  "lineas": [
   {
    "quien": "narrador",
-   "texto": "¡El mundo descubre Chernóbil... por unos zapatos!"
+   "texto": "¡El mundo descubre Chernóbil... por unos zapatos!",
+   "efectos": [
+    [
+     "alarm/chip",
+     0,
+     0.25
+    ],
+    [
+     "explosion/distant",
+     1.0,
+     0.35
+    ],
+    [
+     "whoosh/fast",
+     1.66,
+     0.3
+    ],
+    [
+     "countdown/beep",
+     2.0,
+     0.3
+    ],
+    [
+     "countdown/beep",
+     2.9,
+     0.3
+    ]
+   ]
   },
   {
    "quien": "personaje",
-   "texto": "¡Pero si acabo de llegar!"
+   "texto": "¡Pero si acabo de llegar!",
+   "efectos": [
+    [
+     "alarm/chip",
+     0,
+     0.15
+    ]
+   ]
   },
   {
    "quien": "narrador",
-   "texto": "Pita el detector de una central nuclear... de Suecia. Y pita con todos los que entran."
+   "texto": "Pita el detector de una central nuclear... de Suecia. Y pita con todos los que entran.",
+   "efectos": [
+    [
+     "alarm/chip",
+     0.1,
+     0.18
+    ],
+    [
+     "hit/metal",
+     1.15,
+     0.25
+    ],
+    [
+     "countdown/beep",
+     3.9,
+     0.3
+    ],
+    [
+     "glass/set",
+     4.68,
+     0.5
+    ],
+    [
+     "splash/small",
+     4.75,
+     0.45
+    ]
+   ]
   },
   {
    "quien": "narrador",
-   "texto": "¡Fuera todo el mundo! Buscan la fuga por toda la central. Y no hay fuga."
+   "texto": "¡Fuera todo el mundo! Buscan la fuga por toda la central. Y no hay fuga.",
+   "efectos": [
+    [
+     "scream/person",
+     0,
+     0.2
+    ],
+    [
+     "step/gravel",
+     0.1,
+     0.35
+    ],
+    [
+     "pop/soft",
+     3.42,
+     0.4
+    ]
+   ]
   },
   {
    "quien": "narrador",
-   "texto": "Lo que es radiactivo... es la lluvia. Y viene de más de mil kilómetros."
+   "texto": "Lo que es radiactivo... es la lluvia. Y viene de más de mil kilómetros.",
+   "efectos": [
+    [
+     "splash/small",
+     0.69,
+     0.45
+    ],
+    [
+     "rain/street",
+     1.7,
+     0.2
+    ],
+    [
+     "whoosh/soft",
+     3.05,
+     0.25
+    ]
+   ]
   },
   {
    "quien": "personaje",
-   "texto": "Oiga, Moscú, ¿se les ha roto algo?"
+   "texto": "Oiga, Moscú, ¿se les ha roto algo?",
+   "efectos": [
+    [
+     "phone/ring",
+     1.5,
+     0.25
+    ]
+   ]
   },
   {
    "quien": "narrador",
-   "texto": "Moscú lo niega. Y esa misma noche lo admite en la tele. Habían pasado casi tres días."
+   "texto": "Moscú lo niega. Y esa misma noche lo admite en la tele. Habían pasado casi tres días.",
+   "efectos": [
+    [
+     "impact/slam",
+     1.28,
+     0.3
+    ],
+    [
+     "jump/soft",
+     2.51,
+     0.3
+    ],
+    [
+     "success/rise",
+     3.11,
+     0.25
+    ],
+    [
+     "paper/page",
+     5.45,
+     0.45
+    ],
+    [
+     "paper/page",
+     5.86,
+     0.45
+    ]
+   ]
   },
   {
    "quien": "narrador",
-   "texto": "Así que si un día te pita la puerta del trabajo, mírate los pies. Que así es como..."
+   "texto": "Así que si un día te pita la puerta del trabajo, mírate los pies. Que así es como...",
+   "efectos": [
+    [
+     "alarm/chip",
+     1.05,
+     0.22
+    ],
+    [
+     "whoosh/fast",
+     4.06,
+     0.25
+    ]
+   ]
   }
  ],
  "fuentes": [

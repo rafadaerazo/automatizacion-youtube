@@ -9,53 +9,253 @@
  "lineas": [
   {
    "quien": "N",
-   "texto": "Vesuvius just blew up. Five texts. One is a lie. And it kills you."
+   "texto": "Vesuvius just blew up. Five texts. One is a lie. And it kills you.",
+   "efectos": [
+    [
+     "explosion/huge",
+     0,
+     0.45
+    ],
+    [
+     "scream/person",
+     0.25,
+     0.18
+    ],
+    [
+     "thump/door",
+     0.91,
+     0.45
+    ],
+    [
+     "phone/vibrate",
+     0.97,
+     0.4
+    ]
+   ]
   },
   {
    "quien": "N",
    "texto": "Tie a pillow to your head.",
    "dicho": "Text one: tie a pillow to your head.",
-   "n": 1
+   "n": 1,
+   "efectos": [
+    [
+     "paper/page",
+     0,
+     0.55
+    ],
+    [
+     "phone/vibrate",
+     0.45,
+     0.4
+    ],
+    [
+     "pop/soft",
+     1.63,
+     0.5
+    ],
+    [
+     "thump/soft",
+     2.43,
+     0.5
+    ]
+   ]
   },
   {
    "quien": "P",
-   "texto": "A pillow? Are you serious?"
+   "texto": "A pillow? Are you serious?",
+   "efectos": [
+    [
+     "switch/small",
+     1.89,
+     0.5
+    ]
+   ]
   },
   {
    "quien": "N",
    "texto": "Go to the beach. Wait in the boathouse. A boat will come.",
    "dicho": "Text two: go to the beach. Wait in the boathouse. A boat will come.",
-   "n": 2
+   "n": 2,
+   "efectos": [
+    [
+     "paper/page",
+     0,
+     0.55
+    ],
+    [
+     "phone/vibrate",
+     0.45,
+     0.4
+    ],
+    [
+     "waves/sand",
+     0.4,
+     0.2
+    ],
+    [
+     "success/rise",
+     4.0,
+     0.25
+    ],
+    [
+     "switch/small",
+     3.8,
+     0.5
+    ]
+   ]
   },
   {
    "quien": "N",
    "texto": "Forget the bread. It'll be ready in eighteen sixty-two.",
    "dicho": "Text three: forget the bread. It'll be ready in eighteen sixty-two.",
-   "n": 3
+   "n": 3,
+   "efectos": [
+    [
+     "paper/page",
+     0,
+     0.55
+    ],
+    [
+     "phone/vibrate",
+     0.45,
+     0.4
+    ],
+    [
+     "fire/camp",
+     0.4,
+     0.25
+    ],
+    [
+     "explosion/near",
+     3.09,
+     0.3
+    ],
+    [
+     "switch/small",
+     3.65,
+     0.5
+    ]
+   ]
   },
   {
    "quien": "N",
    "texto": "The sea is running away. Do not follow it.",
    "dicho": "Text four: the sea is running away. Do not follow it.",
-   "n": 4
+   "n": 4,
+   "efectos": [
+    [
+     "paper/page",
+     0,
+     0.55
+    ],
+    [
+     "phone/vibrate",
+     0.45,
+     0.4
+    ],
+    [
+     "splash/small",
+     1.39,
+     0.45
+    ],
+    [
+     "switch/small",
+     3.26,
+     0.5
+    ]
+   ]
   },
   {
    "quien": "N",
    "texto": "The admiral came to save you. First, he wants a bath. Then, a nap.",
    "dicho": "Text five: the admiral came to save you. First, he wants a bath. Then, a nap.",
-   "n": 5
+   "n": 5,
+   "efectos": [
+    [
+     "paper/page",
+     0,
+     0.55
+    ],
+    [
+     "phone/vibrate",
+     0.45,
+     0.4
+    ],
+    [
+     "splash/big",
+     1.26,
+     0.35
+    ],
+    [
+     "bubble/rise",
+     3.71,
+     0.4
+    ],
+    [
+     "snore/person",
+     4.99,
+     0.3
+    ]
+   ]
   },
   {
    "quien": "N",
-   "texto": "The lie was two. About three hundred people waited there. None of them made it."
+   "texto": "The lie was two. About three hundred people waited there. None of them made it.",
+   "efectos": [
+    [
+     "paper/page",
+     0,
+     0.55
+    ],
+    [
+     "stamp/press",
+     1.21,
+     0.5
+    ],
+    [
+     "impact/deep",
+     1.21,
+     0.45
+    ],
+    [
+     "rumble/quake",
+     2.63,
+     0.3
+    ]
+   ]
   },
   {
    "quien": "P",
-   "texto": "And the admiral... really took a nap?"
+   "texto": "And the admiral... really took a nap?",
+   "efectos": [
+    [
+     "pop/soft",
+     0,
+     0.45
+    ]
+   ]
   },
   {
    "quien": "N",
-   "texto": "They heard him snoring. But it's seventy-nine AD... so who's texting you?"
+   "texto": "They heard him snoring. But it's seventy-nine AD... so who's texting you?",
+   "efectos": [
+    [
+     "snore/person",
+     0.31,
+     0.45
+    ],
+    [
+     "thump/book",
+     4.1,
+     0.5
+    ],
+    [
+     "phone/vibrate",
+     4.3,
+     0.4
+    ]
+   ]
   }
  ]
 }
