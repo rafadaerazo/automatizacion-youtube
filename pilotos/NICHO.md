@@ -48,3 +48,10 @@ Canal nuevo en INGLÉS, en un canal que ya tiene (era de stickman, 1 vídeo). Qu
 - https://www.youtube.com/shorts/HnIXI5MzFto. 30 s (Londres, 36): voz de Elio con las pausas recortadas de 37 a 30 s; mismas palabras.
 - Cambios frente a Londres: otra mentira (la 3), menos pausas, música nueva (galop de Offenbach) y miniatura con título desde el primer minuto. A comparar a las 24 h: 1.031 visitas, 54,4 % se quedaron, 61 % visto.
 - Las voces se pueden lanzar desde el MÓVIL (funcionó el 31-12): app de Claude, Código, sesión nueva en DESKTOP-69TOJQ0 / automatizacion-youtube, con el PC encendido. Tardaron unos 5 minutos.
+- Maratón, Studio a las 14 h (31-12): 181 visitas, 36,8 % se quedó (Londres, 54,4 %). La hora era casi la misma: falló la premisa. Nadie teme «no llegar a la meta».
+
+## Cuarto vídeo: `popup-vesubio` (Vesubio, 79 d. C.)
+- Por qué: todo el mundo lo conoce y la amenaza se ve en el fotograma 0 (volcán reventando). Dice que la mentira MATA, como Londres. MENTIRA: la 2 (antes: 4, 4 y 3).
+- Verdad: almohadas atadas a la cabeza; el almirante Plinio el Viejo fue a socorrer a su amigo, se bañó, cenó y durmió, y lo oyeron roncar; el mar retrocedió y dejó animales en seco (los tres, en las cartas de Plinio el Joven); 81 panes en el horno de Modesto, hallados en 1862 (no se sabe si se estaban cociendo). Mentira: unas 300 personas se refugiaron en los cobertizos de barcas de Herculano y murieron allí. No es Pompeya: decirlo en la descripción.
+- «¿Sobrevivirías a Pompeya?» en primera persona está muy visto: que se note el libro y la mentira desde el principio. Sin cuerpos ni moldes de víctimas.
+- Salida prevista: noche del 1 al 2 de enero, 00:15 de Madrid (18:15 en Nueva York), si hay voces.

@@ -1,0 +1,23 @@
+ONE TEXT LIES, VESUVIUS: GUION PARA LAS VOCES (canal en INGLÉS, 4.º vídeo)
+Página: https://aistudio.google.com/generate-speech
+
+CÓMO HACERLO
+- Dos voces: Narrador = Elio, Personaje = Finn (si no está, Enzo).
+- El texto va en inglés: no lo traduzcas.
+- Un solo audio: 1. Son unos 30 segundos.
+- Entrega y normas: referencias/VOCES.md
+
+ESTILO
+Native American English. Narrador: low, close to the mic, urgent, like someone warning you with no time to explain. Dry humour, never an advert. Quick pace, tiny pause after "Text one", "Text two"... The last question slow, almost a whisper. Personaje: a Roman citizen in 79 AD. First line, offended and in disbelief. Second line, shocked, almost laughing.
+
+===== ONE TEXT LIES: VESUVIUS =====
+Narrador: Vesuvius just blew up. Five texts. One is a lie. And it kills you.
+Narrador: Text one: tie a pillow to your head.
+Personaje: A pillow? Are you serious?
+Narrador: Text two: go to the beach. Wait in the boathouse. A boat will come.
+Narrador: Text three: forget the bread. It'll be ready in eighteen sixty-two.
+Narrador: Text four: the sea is running away. Do not follow it.
+Narrador: Text five: the admiral came to save you. First, he wants a bath. Then, a nap.
+Narrador: The lie was two. About three hundred people waited there. None of them made it.
+Personaje: And the admiral... really took a nap?
+Narrador: They heard him snoring. But it's seventy-nine AD... so who's texting you?

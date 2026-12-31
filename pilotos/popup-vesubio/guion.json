@@ -1,0 +1,61 @@
+{
+ "musica_propia": true,
+ "mentira": 2,
+ "fuentes": [
+  "https://www.yorku.ca/pswarney/2100/pliny-6-16-20.htm",
+  "https://link.springer.com/article/10.1038/35071167",
+  "https://nunc.ch/en/can-pompeiis-bread-be-recreated/"
+ ],
+ "lineas": [
+  {
+   "quien": "N",
+   "texto": "Vesuvius just blew up. Five texts. One is a lie. And it kills you."
+  },
+  {
+   "quien": "N",
+   "texto": "Tie a pillow to your head.",
+   "dicho": "Text one: tie a pillow to your head.",
+   "n": 1
+  },
+  {
+   "quien": "P",
+   "texto": "A pillow? Are you serious?"
+  },
+  {
+   "quien": "N",
+   "texto": "Go to the beach. Wait in the boathouse. A boat will come.",
+   "dicho": "Text two: go to the beach. Wait in the boathouse. A boat will come.",
+   "n": 2
+  },
+  {
+   "quien": "N",
+   "texto": "Forget the bread. It'll be ready in eighteen sixty-two.",
+   "dicho": "Text three: forget the bread. It'll be ready in eighteen sixty-two.",
+   "n": 3
+  },
+  {
+   "quien": "N",
+   "texto": "The sea is running away. Do not follow it.",
+   "dicho": "Text four: the sea is running away. Do not follow it.",
+   "n": 4
+  },
+  {
+   "quien": "N",
+   "texto": "The admiral came to save you. First, he wants a bath. Then, a nap.",
+   "dicho": "Text five: the admiral came to save you. First, he wants a bath. Then, a nap.",
+   "n": 5
+  },
+  {
+   "quien": "N",
+   "texto": "The lie was two. About three hundred people waited there. None of them made it."
+  },
+  {
+   "quien": "P",
+   "texto": "And the admiral... really took a nap?"
+  },
+  {
+   "quien": "N",
+   "texto": "They heard him snoring. But it's seventy-nine AD... so who's texting you?"
+  }
+ ]
+}
