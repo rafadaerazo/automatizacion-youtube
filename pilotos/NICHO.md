@@ -43,3 +43,8 @@ Canal nuevo en INGLÉS, en un canal que ya tiene (era de stickman, 1 vídeo). Qu
 - Más corto que Londres (unos 30 s) porque allí se perdía gente por el camino. MENTIRA: la 3 (en los dos anteriores fue la 4: no repetir número).
 - Verdad: Lorz subió a un coche a las 9 millas y casi le dan el oro; Carvajal comió manzanas podridas, se durmió y acabó cuarto; a Taunyane un perro (o varios, según la fuente) lo desvió cerca de una milla y acabó noveno; a Hicks, el ganador, le dieron estricnina (matarratas corriente) con brandy y huevo. Casi no hubo agua, para estudiar la deshidratación (Sullivan): las fuentes discrepan entre uno y dos puntos, así que no se da número. 32 salieron y 14 llegaron.
 - En la descripción, aclarar que la estricnina es un veneno y casi lo mata. Miniatura con `Portada`.
+
+### Maratón: publicado el 31-12-2026 a la 01:15 (Madrid), 19:15 en Nueva York
+- https://www.youtube.com/shorts/HnIXI5MzFto. 30 s (Londres, 36): voz de Elio con las pausas recortadas de 37 a 30 s; mismas palabras.
+- Cambios frente a Londres: otra mentira (la 3), menos pausas, música nueva (galop de Offenbach) y miniatura con título desde el primer minuto. A comparar a las 24 h: 1.031 visitas, 54,4 % se quedaron, 61 % visto.
+- Las voces se pueden lanzar desde el MÓVIL (funcionó el 31-12): app de Claude, Código, sesión nueva en DESKTOP-69TOJQ0 / automatizacion-youtube, con el PC encendido. Tardaron unos 5 minutos.
