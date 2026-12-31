@@ -4,35 +4,14 @@
  "gancho": 1,
  "lineas": [
   {
-   "quien": "personaje",
-   "texto": "¡Pero si es un rinoceronte!",
-   "efectos": [
-    [
-     "crowd/cheer",
-     0.0,
-     0.2
-    ],
-    [
-     "paper/crumple",
-     0.35,
-     0.35
-    ],
-    [
-     "glass/set",
-     2.05,
-     0.5
-    ],
-    [
-     "splash/small",
-     2.09,
-     0.45
-    ]
-   ]
-  },
-  {
    "quien": "narrador",
    "texto": "¡Una rinoceronte se presenta a las elecciones... y arrasa!",
    "efectos": [
+    [
+     "impact/slam",
+     0,
+     0.35
+    ],
     [
      "thump/soft",
      1.3,
@@ -52,6 +31,22 @@
   },
   {
    "quien": "personaje",
+   "texto": "¡Pero si es un rinoceronte!",
+   "efectos": [
+    [
+     "crowd/cheer",
+     0,
+     0.2
+    ],
+    [
+     "paper/crumple",
+     0.35,
+     0.35
+    ]
+   ]
+  },
+  {
+   "quien": "personaje",
    "texto": "¿Y qué promete?"
   },
   {
@@ -62,6 +57,16 @@
      "crowd/cheer",
      0.8,
      0.25
+    ],
+    [
+     "glass/set",
+     1.5,
+     0.5
+    ],
+    [
+     "splash/small",
+     1.57,
+     0.45
     ]
    ]
   },

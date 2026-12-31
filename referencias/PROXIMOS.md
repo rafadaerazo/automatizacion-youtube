@@ -23,9 +23,8 @@ Miniaturas definitivas: el usuario decidió el 22-12-2026 usar las que hay; no v
 Recibidas el 28-12-2026: todas, del 30-12 al 5-1, y la del Titanic (canal en inglés). Textos revisados, sin faltas. En la del 30-12 se cambió la banda azul y blanca del general por la de México.
 
 ## Gancho fuerte: con qué abre cada uno (norma del 29-12)
-Se corta de `1.wav` la frase del personaje y se pone la primera (como en el 010). Primer plano en el fotograma 0, la cámara se aleja, mancha de café y la historia desde el principio.
-Segundo 4 (norma del 29-12, ver CLAUDE.md): 011 bien («¿Y qué promete?», «Nada»); 012 bien (los diez días borrados). 013, 014 y 015 tienen ahí la explicación («Perú quiere...», «Porque esto es Fordlandia...», «Francia las pesca...»): al montar, pasar delante una frase con acción (014: la del comedor) o meter en ese punto un golpe visual, y dejar la explicación para después del segundo 6.
-- 012: «¿He dormido once días?» Señor despeinado gritando a la cámara, con telarañas; el calendario revienta detrás. Va primera y no se repite: después, «¡Se acuesta el cuatro...!» y «No, solo una noche».
-- 013: «¿Alguien tiene las instrucciones?» Marinero enterrado en piezas de barco, en plena montaña nevada, y la mula le tira otra. Rótulo: ¿UN BARCO AQUÍ?
-- 014: «¡A los barcos! ¡Corred!» Jefe con sombrero huyendo hacia la cámara y volando platos detrás. Rótulo: ¿POR UNA COLA?
-- 015: «¿Por mí?» Langosta aterrada en primer plano, rodeada de cañones que la apuntan. Rótulo: ¿GUERRA?
+CAMBIO DEL 31-12 (ver «La bomba, la primera» en CLAUDE.md): el vídeo abre con la frase del narrador que cuenta la locura entera; el grito del personaje, con primer plano y rótulo, va en el segundo 4; mancha hacia el 9. La explicación, después del 6.
+- 013: abre «¡Una mula sube los Andes... con un trozo de barco a la espalda!». Segundo 4: «¿Alguien tiene las instrucciones?», marinero enterrado en piezas en plena montaña nevada, y la mula le tira otra. Rótulo: ¿UN BARCO AQUÍ?
+- 014: abre «¿Por qué estos obreros destrozan un reloj a golpes... en plena selva?». Segundo 4: «¡A los barcos! ¡Corred!», jefe huyendo hacia la cámara con platos volando. Rótulo: ¿POR UNA COLA?
+- 015: abre «¡Barcos de guerra, aviones y marineros... por una langosta!». Segundo 4: «¿Por mí?», langosta aterrada rodeada de cañones. Rótulo: ¿GUERRA?
+- 016 y 017: el guion empieza por el grito; al montar, pasar delante la frase del narrador («Un tiro en un huerto... y dos países sacan los cañones», «Un pueblo de Granada lleva ciento setenta y dos años en guerra...»).

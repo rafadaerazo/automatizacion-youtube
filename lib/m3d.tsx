@@ -17,15 +17,15 @@ const grupo = (p: THREE.Object3D, x = 0, y = 0, z = 0) => { const g = new THREE.
 
 export type Gesto = {ceja?: number; boca?: number; ojos?: number; risa?: number};
 const cara = (cabeza: THREE.Group, z: number, y: number, sep: number, k: number, bocaY: number, bocaZ: number) => {
-  const ojos = [-1, 1].map((s) => { const o = pieza(bola(0.085 * k), '#17120f', s * sep, y, z, cabeza); o.scale.z = 0.45; const b = pieza(bola(0.025 * k, 1), '#ffffff', s * sep + 0.03 * k, y + 0.035 * k, z + 0.035 * k, cabeza); return [o, b]; });
+  const ojos = [-1, 1].map((s) => { const o = pieza(bola(0.11 * k, 3), '#17120f', s * sep, y, z, cabeza), w = pieza(bola(0.104 * k, 3), '#ffffff', s * sep, y, z + 0.016 * k, cabeza), n = pieza(bola(0.056 * k, 2), '#17120f', s * (sep - 0.022 * k), y, z + 0.055 * k, cabeza), b = pieza(bola(0.019 * k, 1), '#ffffff', s * (sep - 0.022 * k) + 0.018 * k, y + 0.02 * k, z + 0.074 * k, cabeza); n.scale.z = 0.4; w.castShadow = n.castShadow = b.castShadow = false; return [o, w, n, b]; });
   const cejas = [-1, 1].map((s) => pieza(caja(0.2 * k, 0.045 * k, 0.05), '#2c1a10', s * sep, y + 0.19 * k, z + 0.02, cabeza));
   const boca = pieza(bola(0.1 * k), '#4a1010', 0, bocaY, bocaZ, cabeza);
   const lengua = pieza(bola(0.06 * k), '#d8595c', 0, bocaY - 0.03 * k, bocaZ + 0.025, cabeza);
   const sonrisa = pieza(new THREE.TorusGeometry(0.15 * k, 0.03 * k, 6, 12, Math.PI), '#2c1210', 0, bocaY + 0.05 * k, bocaZ + 0.05, cabeza); sonrisa.rotation.z = Math.PI;
   return (g: Gesto, t: number) => {
     const parp = t % 2.7 > 2.58 ? 0.12 : 1, oj = (g.ojos ?? 1) * parp, b = g.boca ?? 0;
-    ojos.forEach(([o, r]) => { o.scale.set(g.ojos ?? 1, oj, 0.45); r.visible = parp === 1; });
-    cejas.forEach((c, i) => { c.rotation.z = (i ? 1 : -1) * (g.ceja ?? 0) * 0.45; c.position.y = y + 0.19 * k + Math.max(0, (g.ojos ?? 1) - 1) * 0.12; });
+    const an = Math.min(1.45, g.ojos ?? 1), al = Math.min(1.45, oj); ojos.forEach(([o, w, n, r]) => { o.scale.set(an, al, 0.45); w.scale.set(an, al, 0.45); [w, n, r].forEach((q) => { q.visible = al > 0.35; }); });
+    cejas.forEach((c, i) => { c.rotation.z = (i ? 1 : -1) * (g.ceja ?? 0) * 0.45; c.position.y = y + 0.2 * k + Math.max(0, (g.ojos ?? 1) - 1) * 0.14; });
     sonrisa.visible = b < 0.15 && (g.risa ?? 0) > 0; boca.visible = !sonrisa.visible;
     boca.scale.set(0.75 + (g.risa ?? 0) * 0.7, 0.14 + b * 0.95, 0.35); lengua.visible = b > 0.35; lengua.scale.set(1 + (g.risa ?? 0) * 0.5, 0.5 * b, 0.35);
   };
