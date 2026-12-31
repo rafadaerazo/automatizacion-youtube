@@ -1,0 +1,46 @@
+{
+ "locutor": "google:Elio",
+ "bpm": 112,
+ "gancho": 1,
+ "lineas": [
+  {
+   "quien": "narrador",
+   "texto": "¡El mundo descubre Chernóbil... por unos zapatos!"
+  },
+  {
+   "quien": "personaje",
+   "texto": "¡Pero si acabo de llegar!"
+  },
+  {
+   "quien": "narrador",
+   "texto": "Pita el detector de una central nuclear... de Suecia. Y pita con todos los que entran."
+  },
+  {
+   "quien": "narrador",
+   "texto": "¡Fuera todo el mundo! Buscan la fuga por toda la central. Y no hay fuga."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Lo que es radiactivo... es la lluvia. Y viene de más de mil kilómetros."
+  },
+  {
+   "quien": "personaje",
+   "texto": "Oiga, Moscú, ¿se les ha roto algo?"
+  },
+  {
+   "quien": "narrador",
+   "texto": "Moscú lo niega. Y esa misma noche lo admite en la tele. Habían pasado casi tres días."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Así que si un día te pita la puerta del trabajo, mírate los pies. Que así es como..."
+  }
+ ],
+ "fuentes": [
+  "https://www.kyivpost.com/post/74677",
+  "https://www.laka.org/chernobyl/1986_april_more.html",
+  "https://sverigesradio.se/artikel/25-years-after-chernobyl-how-sweden-found-out",
+  "https://www.upi.com/amp/Archives/1986/04/28/Soviets-say-reactor-damaged-in-Ukraine-nuclear-accident/6828141957128/",
+  "https://thearchivetv.com/blog/how-was-chernobyl-discovered"
+ ]
+}

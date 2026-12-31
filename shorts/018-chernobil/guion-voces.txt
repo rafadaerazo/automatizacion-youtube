@@ -1,0 +1,20 @@
+LOS ZAPATOS DE CHERNÓBIL: GUION PARA LAS VOCES (short del 5-1-2027)
+Página: https://aistudio.google.com/generate-speech
+
+CÓMO HACERLO
+- Modo de dos voces: Narrador = Elio, Personaje = Finn (alternativa: Enzo).
+- Un solo audio: 1.
+- Entrega y normas: referencias/VOCES.md
+
+ESTILO
+Español de España, acento peninsular. Un amigo que cuenta una historia increíble en un bar: natural, cercano, ágil, con humor. Pausas cortas. Que no suene a anuncio ni a locutor de documental. La primera frase, con mucha energía y asombro. El Personaje es un trabajador sueco: en la primera frase, protesta asustado; en la segunda, pregunta por teléfono, muy educado y con miedo. Al hablar de Moscú, tono serio, sin burla. La última frase termina en alto, como si siguiera.
+
+===== CHERNÓBIL =====
+Narrador: ¡El mundo descubre Chernóbil... por unos zapatos!
+Personaje: ¡Pero si acabo de llegar!
+Narrador: Pita el detector de una central nuclear... de Suecia. Y pita con todos los que entran.
+Narrador: ¡Fuera todo el mundo! Buscan la fuga por toda la central. Y no hay fuga.
+Narrador: Lo que es radiactivo... es la lluvia. Y viene de más de mil kilómetros.
+Personaje: Oiga, Moscú, ¿se les ha roto algo?
+Narrador: Moscú lo niega. Y esa misma noche lo admite en la tele. Habían pasado casi tres días.
+Narrador: Así que si un día te pita la puerta del trabajo, mírate los pies. Que así es como...
