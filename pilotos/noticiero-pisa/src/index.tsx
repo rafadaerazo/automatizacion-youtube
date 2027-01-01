@@ -4,7 +4,7 @@ import '@fontsource/anton';
 import tiempos from './tiempos.json';
 import palabras from './palabras.json';
 import guion from '../guion.json';
-import {habla} from '../../../lib/m3d';
+const habla = (t: number) => Math.abs(Math.sin(t * 17) * 0.6 + Math.sin(t * 29) * 0.4);
 
 // «El Ladrillazo»: telediario de edificios. Todo es dibujo plano sobre papel de plano de arquitecto, con la línea temblando a 8 dibujos por segundo.
 const T = tiempos as number[][], P = palabras as number[][], FPS = 30, N = T.length, TOTAL = Math.round(T[N - 1][1] * FPS);
