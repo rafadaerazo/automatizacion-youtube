@@ -1,0 +1,79 @@
+FORDLANDIA: GUION PARA LAS VOCES (vídeo largo)
+Página: https://aistudio.google.com/generate-speech
+
+CÓMO HACERLO
+- Modo de dos voces: Narrador = Elio, Personaje = Finn (alternativa: Enzo).
+- Pega el estilo en las instrucciones y cada bloque como texto.
+- Un audio por bloque: 1, 2, 3, 4, 5, 6 y 7.
+- Entrega y normas: referencias/VOCES.md
+
+ESTILO
+Español de España, acento peninsular. Un amigo que cuenta una historia increíble en un bar: natural, cercano, ágil, con humor y pausas cortas antes de los chistes. Que no suene a anuncio ni a locutor de documental. El Personaje habla más exagerado y teatral.
+
+===== 1. EL COMEDOR =====
+Narrador: Selva del Amazonas, diciembre de 1930. Unos obreros destrozan el comedor de su empresa. Luego van a por el garaje. Luego, a por los camiones. Y luego, a por los relojes de fichar.
+Narrador: ¿Y todo por qué? Porque les han puesto a hacer cola para comer.
+Personaje: ¡Al barco! ¡Todos al barco!
+Narrador: Esos que corren hacia el río son los jefes, y son americanos. Y la ciudad que dejan atrás tiene cine, piscina y campo de golf. En mitad de la selva.
+Narrador: Es de Henry Ford, el de los coches. La llamó Fordlandia. Se gastó unos veinte millones de dólares... y no fue a verla ni una sola vez.
+Narrador: ¿Qué hacía el rey de los coches montando una ciudad en el Amazonas? ¿Y cómo se hunde todo eso por una cola?
+
+===== 2. UN ROBO DE SEMILLAS =====
+Narrador: Todo empieza por las ruedas. Ford controlaba casi todo lo que llevaba un coche suyo. Casi. Le faltaba el caucho.
+Narrador: Y lo curioso es que el árbol del caucho es del Amazonas. Brasil tenía el negocio del siglo. Hasta que en 1876 apareció un inglés, Henry Wickham, con un cargamento muy sospechoso.
+Personaje: ¿Algo que declarar?
+Personaje: Nada, nada. Unas plantitas. Muy delicadas.
+Narrador: Eran decenas de miles de semillas de caucho. Y el permiso lo sacó con mentiras.
+Narrador: Con ellas, los británicos llenaron Asia de plantaciones, y a Brasil se le acabó el chollo. Así que, cincuenta años después, el que quería hacer ruedas tenía que pasar por caja... y la caja la tenían los europeos.
+Narrador: A Ford eso no le hacía ninguna gracia. Y en 1927 tomó una decisión muy suya: si no me venden el caucho como yo quiero, lo planto yo.
+Narrador: Brasil, encantado. Le dio unos diez mil kilómetros cuadrados de selva. Para que te hagas una idea: Navarra entera.
+Narrador: ¿Y sabía alguien de la empresa cultivar caucho? Pues no. Pero ¿qué podía salir mal?
+
+===== 3. MICHIGAN, PERO CON ESCORPIONES =====
+Narrador: En 1928 sale de Detroit un barco cargado hasta arriba. Lleva provisiones para unos dos años.
+Narrador: Los primeros en llegar tienen que abrir hueco en la selva, muchos sin camisa, entre hormigas, avispas, escorpiones y víboras.
+Personaje: ¿Y la oficina?
+Narrador: La oficina, regular. Las máquinas de escribir, oxidadas. Y el papel, con moho. Hubo jefes que se volvieron a Michigan casi sin deshacer la maleta.
+Narrador: Pero Ford no quería solo una plantación. Quería un pueblo americano, como los de su infancia. Así que allí, en plena selva, levantaron casas con porche y césped, un hospital, un cine, pistas de tenis, piscina y hasta un campo de golf.
+Narrador: Y el comedor, con un techo bajo, de chapa y asfalto. A orillas del Amazonas. Con lo fresquito que es un techo de paja, que es lo que usaba allí todo el mundo.
+Personaje: ¡Esto es un horno!
+Narrador: Exacto. Pero un horno muy americano.
+
+===== 4. LA ISLA DE LA INOCENCIA =====
+Narrador: Y con el pueblo llegaron las normas. A las cinco y media de la mañana, el primer silbato. A las seis, otro. A las seis y media, otro. Y a las siete, a fichar.
+Narrador: Alcohol, prohibido. ¿Era ilegal en Brasil? No. Pero Ford no bebía, así que allí no bebía nadie. Y de vez en cuando, los inspectores se pasaban por tu casa.
+Personaje: Buenas. ¿Eso que huele es ron?
+Narrador: Los solteros, además, tenían que comer en el comedor. Y el menú también era cosa de Ford: avena, pan integral, arroz sin refinar y melocotón en lata... traído de Michigan. Fuera llueven mangos, y tú, con tu lata. Y te la descontaban del sueldo, te la comieras o no.
+Narrador: ¿Resultado? Río arriba apareció una isla con bares y con todo lo que estaba prohibido. Los trabajadores le pusieron un nombre precioso: la Isla de la Inocencia.
+Narrador: Y los americanos tampoco es que se integraran mucho. Los brasileños tenían un chiste sobre ellos. Después de un año allí, ya sabían decir en portugués «una cerveza». Y después de dos años... «dos cervezas».
+Narrador: Chistes aparte, la gente estaba harta: de los silbatos, de las chapas con su número y de pedir permiso hasta para salir al río. Muchos aguantaban unas semanas y se iban. Solo faltaba una chispa. Y la chispa fue una bandeja.
+
+===== 5. NO SOMOS PERROS =====
+Narrador: 22 de diciembre de 1930. Hasta entonces, a los obreros les servían la comida en la mesa. Pero un supervisor, recién llegado de la fábrica de Detroit, tiene una idea.
+Personaje: ¡Autoservicio! Cada uno, a la cola con su plato. Como en la fábrica. Más rápido, más moderno.
+Narrador: Solo que allí la cola se hace a más de treinta grados, bajo un techo de chapa, y después de trabajar desde las siete.
+Personaje: ¡No somos perros para que nos hagan comer así!
+Narrador: Uno de los obreros se quita la chapa de la empresa y se la entrega al encargado de las nóminas. Y el encargado... se ríe.
+Narrador: Mala idea. El hombre se vuelve hacia sus compañeros y les dice: «Yo ya he hecho todo lo que podía por vosotros. Ahora os toca a vosotros».
+Narrador: Y vaya si les tocó. Cayó el comedor, con los platos y las mesas. La oficina. El garaje. El aserradero. La radio. Y los relojes de fichar, que eran a los que más ganas les tenían.
+Narrador: Casi todos los americanos escaparon en una lancha que tenían preparada por si acaso. Y con todo aquel destrozo, no murió nadie.
+Narrador: Al final llegaron los soldados, en hidroavión. ¿Y qué se encontraron? A los obreros, esperándolos con una lista de peticiones. Y la primera no era la comida. Era poder entrar y salir sin pedir permiso.
+Narrador: No coló. Hubo más de treinta detenidos. Y desde entonces, a quien entraba a trabajar le hacían una foto y le tomaban las huellas.
+
+===== 6. UN HOTEL PARA ORUGAS =====
+Narrador: Vale, pero por lo menos habría caucho, ¿no?
+Personaje: Jefe... a los árboles les pasa algo.
+Narrador: En la selva, los árboles del caucho crecen muy separados unos de otros. Y no es casualidad: así, si uno se pone malo, no contagia al de al lado.
+Narrador: En Fordlandia los plantaron en filas, bien juntitos. Como en una fábrica. Y los hongos y los bichos no se lo podían creer: un bufé libre de miles de árboles, sin tener que andar.
+Narrador: Probaron de todo. Quemaron a las orugas que se comían las hojas de abajo. ¿Y sabes qué hicieron las orugas? Empezar por las de arriba.
+Narrador: Ford presumía de no fiarse de los expertos. Cuando por fin contrataron a uno, James Weir, les recomendó otro terreno, a unos ciento treinta kilómetros. Y en 1934 se llevaron allí la plantación y volvieron a empezar.
+Narrador: El pueblo nuevo, Belterra, fue mejor. Tenía escuelas con los nombres de los nietos de Ford. Pero el caucho seguía sin salir como ellos querían. Hasta 1940, a Detroit no había llegado una cantidad que mereciera la pena.
+
+===== 7. TODO POR UNA CIUDAD QUE NO PISÓ =====
+Narrador: En 1945, con Ford ya mayor, su nieto cierra el grifo. Le devuelve las tierras a Brasil por unos doscientos cincuenta mil dólares. Habían metido unos veinte millones.
+Narrador: Y los trabajadores se enteraron el mismo día, cuando vieron a los americanos subirse al barco.
+Personaje: ¿Cómo que se van? ¿Y nosotros?
+Narrador: Ellos se quedaron. Con el tiempo, la gente se fue metiendo en las casas con porche. Hoy viven allí unas dos o tres mil personas, y en medio del pueblo sigue en pie la torre de agua que un día llevó el nombre de Ford.
+Narrador: El hombre que enseñó al mundo a fabricar coches en cadena creyó que una selva funcionaba igual. Y la selva le hizo el mismo caso que los obreros con la cola.
+Narrador: Dime una cosa en los comentarios: ¿tú habrías aguantado la avena, los silbatos y la ley seca? ¿O te habríamos encontrado en la Isla de la Inocencia?
+Narrador: Si te ha gustado, suscríbete, que aquí cada día hay una historia con café. Y la próxima vez que te toque hacer cola para comer... respira hondo.
