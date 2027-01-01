@@ -1,4 +1,4 @@
-FORDLANDIA, LA REBELIÓN DEL COMEDOR: GUION PARA LAS VOCES (short del 4-1-2027)
+FORDLANDIA, LA REBELIÓN DEL COMEDOR: GUION PARA LAS VOCES (short del 3-1-2027)
 Página: https://aistudio.google.com/generate-speech
 
 CÓMO HACERLO
@@ -10,11 +10,11 @@ ESTILO
 Español de España, acento peninsular. Un amigo que cuenta una historia increíble en un bar: natural, cercano, ágil, con humor. Pausas cortas. Que no suene a anuncio ni a locutor de documental. El Personaje es un jefe americano, primero muy estirado y luego muerto de miedo, sin exagerar el acento. La última frase termina en alto, como si siguiera.
 
 ===== FORDLANDIA =====
-Narrador: ¿Por qué estos obreros destrozan un reloj a golpes... en plena selva?
+Narrador: ¡Los obreros de Ford lo rompen todo... por tener que hacer cola para comer!
 Personaje: ¡A los barcos! ¡Corred!
-Narrador: Porque esto es Fordlandia, la ciudad que Henry Ford mandó levantar en el Amazonas para sacar caucho.
-Narrador: Tiene piscina, campo de golf... y prohibido el alcohol.
-Personaje: Y desde hoy, en el comedor, cada uno a la cola con su plato.
-Narrador: Hasta ahora les servían en la mesa. Y ahí se lía: adiós comedor, adiós platos y adiós relojes de fichar.
-Narrador: Los jefes huyen, y tiene que venir el ejército. ¿Y Ford? No fue nunca. Perdió unos veinte millones de dólares.
-Narrador: De aquel reloj queda una foto, hecho pedazos. Y quien la ve, pregunta:
+Narrador: Es que esa ciudad es suya. Henry Ford la ha levantado en plena selva del Amazonas, para sacar caucho.
+Narrador: Tiene piscina, campo de golf... y el alcohol, prohibido.
+Personaje: ¡Y desde hoy, cada uno a la cola con su plato!
+Narrador: Hasta ayer les servían en la mesa. Y se lía: adiós comedor, adiós platos y adiós relojes de fichar.
+Narrador: Los jefes esperan en los barcos hasta que llega el ejército. ¿Y Ford? Allí no fue nunca. Y perdió unos veinte millones de dólares.
+Narrador: Así que, si mañana te cambian el comedor del trabajo, acuérdate de que un día...

@@ -5,23 +5,7 @@
  "lineas": [
   {
    "quien": "narrador",
-   "texto": "¡Una mula sube los Andes... con un trozo de barco a la espalda!"
-  },
-  {
-   "quien": "personaje",
-   "texto": "¿Y esto no flotaba?"
-  },
-  {
-   "quien": "narrador",
-   "texto": "Flotará. Perú quiere barcos de vapor en el lago Titicaca, a casi cuatro mil metros de altura."
-  },
-  {
-   "quien": "narrador",
-   "texto": "Así que los encarga en Inglaterra, desmontados: dos mil setecientas sesenta y seis piezas entre los dos."
-  },
-  {
-   "quien": "narrador",
-   "texto": "A los seis meses despiden al que los subía. Y medio barco se queda tirado por el camino, años."
+   "texto": "¡Suben un barco por los Andes... a lomos de mula!"
   },
   {
    "quien": "personaje",
@@ -29,11 +13,27 @@
   },
   {
    "quien": "narrador",
-   "texto": "En la Navidad de mil ochocientos setenta, por fin, el primero toca el agua. ¿El combustible? Caca de llama."
+   "texto": "Las van a necesitar. Son dos barcos desmontados: dos mil setecientas sesenta y seis piezas."
   },
   {
    "quien": "narrador",
-   "texto": "Y ahí sigue, en el lago. Así que, si se te resiste un mueble, piensa:"
+   "texto": "Perú los ha pedido a Inglaterra para el lago Titicaca, a casi cuatro mil metros de altura."
+  },
+  {
+   "quien": "narrador",
+   "texto": "A los seis meses despiden al que los subía. Y medio barco se queda tirado por el camino, años."
+  },
+  {
+   "quien": "personaje",
+   "texto": "¿Y esto no flotaba?"
+  },
+  {
+   "quien": "narrador",
+   "texto": "Flota. En la Navidad de mil ochocientos setenta, el primero toca el agua. ¿El combustible? Caca de llama."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Y ahí sigue, en el lago. Así que, si se te resiste un mueble, acuérdate de que una vez..."
   }
  ],
  "fuentes": [

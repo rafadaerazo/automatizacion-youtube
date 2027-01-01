@@ -1,4 +1,4 @@
-EL BARCO QUE SUBIÓ LOS ANDES EN MULA: GUION PARA LAS VOCES (short del 3-1-2027)
+EL BARCO QUE SUBIÓ LOS ANDES EN MULA: GUION PARA LAS VOCES (short del 4-1-2027)
 Página: https://aistudio.google.com/generate-speech
 
 CÓMO HACERLO
@@ -10,11 +10,11 @@ ESTILO
 Español de España, acento peninsular. Un amigo que cuenta una historia increíble en un bar: natural, cercano, ágil, con humor. Pausas cortas. Que no suene a anuncio ni a locutor de documental. El Personaje es una mula: cansada, seca y sin ganas de nada. La última frase termina en alto, como si siguiera.
 
 ===== YAVARI =====
-Narrador: ¡Una mula sube los Andes... con un trozo de barco a la espalda!
-Personaje: ¿Y esto no flotaba?
-Narrador: Flotará. Perú quiere barcos de vapor en el lago Titicaca, a casi cuatro mil metros de altura.
-Narrador: Así que los encarga en Inglaterra, desmontados: dos mil setecientas sesenta y seis piezas entre los dos.
-Narrador: A los seis meses despiden al que los subía. Y medio barco se queda tirado por el camino, años.
+Narrador: ¡Suben un barco por los Andes... a lomos de mula!
 Personaje: ¿Alguien tiene las instrucciones?
-Narrador: En la Navidad de mil ochocientos setenta, por fin, el primero toca el agua. ¿El combustible? Caca de llama.
-Narrador: Y ahí sigue, en el lago. Así que, si se te resiste un mueble, piensa:
+Narrador: Las van a necesitar. Son dos barcos desmontados: dos mil setecientas sesenta y seis piezas.
+Narrador: Perú los ha pedido a Inglaterra para el lago Titicaca, a casi cuatro mil metros de altura.
+Narrador: A los seis meses despiden al que los subía. Y medio barco se queda tirado por el camino, años.
+Personaje: ¿Y esto no flotaba?
+Narrador: Flota. En la Navidad de mil ochocientos setenta, el primero toca el agua. ¿El combustible? Caca de llama.
+Narrador: Y ahí sigue, en el lago. Así que, si se te resiste un mueble, acuérdate de que una vez...

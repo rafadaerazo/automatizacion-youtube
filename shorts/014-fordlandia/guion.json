@@ -5,7 +5,7 @@
  "lineas": [
   {
    "quien": "narrador",
-   "texto": "¿Por qué estos obreros destrozan un reloj a golpes... en plena selva?"
+   "texto": "¡Los obreros de Ford lo rompen todo... por tener que hacer cola para comer!"
   },
   {
    "quien": "personaje",
@@ -13,27 +13,27 @@
   },
   {
    "quien": "narrador",
-   "texto": "Porque esto es Fordlandia, la ciudad que Henry Ford mandó levantar en el Amazonas para sacar caucho."
+   "texto": "Es que esa ciudad es suya. Henry Ford la ha levantado en plena selva del Amazonas, para sacar caucho."
   },
   {
    "quien": "narrador",
-   "texto": "Tiene piscina, campo de golf... y prohibido el alcohol."
+   "texto": "Tiene piscina, campo de golf... y el alcohol, prohibido."
   },
   {
    "quien": "personaje",
-   "texto": "Y desde hoy, en el comedor, cada uno a la cola con su plato."
+   "texto": "¡Y desde hoy, cada uno a la cola con su plato!"
   },
   {
    "quien": "narrador",
-   "texto": "Hasta ahora les servían en la mesa. Y ahí se lía: adiós comedor, adiós platos y adiós relojes de fichar."
+   "texto": "Hasta ayer les servían en la mesa. Y se lía: adiós comedor, adiós platos y adiós relojes de fichar."
   },
   {
    "quien": "narrador",
-   "texto": "Los jefes huyen, y tiene que venir el ejército. ¿Y Ford? No fue nunca. Perdió unos veinte millones de dólares."
+   "texto": "Los jefes esperan en los barcos hasta que llega el ejército. ¿Y Ford? Allí no fue nunca. Y perdió unos veinte millones de dólares."
   },
   {
    "quien": "narrador",
-   "texto": "De aquel reloj queda una foto, hecho pedazos. Y quien la ve, pregunta:"
+   "texto": "Así que, si mañana te cambian el comedor del trabajo, acuérdate de que un día..."
   }
  ],
  "fuentes": [
