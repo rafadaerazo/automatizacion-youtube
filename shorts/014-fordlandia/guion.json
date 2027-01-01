@@ -5,35 +5,186 @@
  "lineas": [
   {
    "quien": "narrador",
-   "texto": "¡Los obreros de Ford lo rompen todo... por tener que hacer cola para comer!"
+   "texto": "¡Los obreros de Ford lo rompen todo... por tener que hacer cola para comer!",
+   "efectos": [
+    [
+     "hit/metal",
+     0.02,
+     0.4
+    ],
+    [
+     "break/glass",
+     0.55,
+     0.3
+    ],
+    [
+     "hit/metal",
+     1.45,
+     0.35
+    ],
+    [
+     "hit/metal",
+     1.95,
+     0.3
+    ],
+    [
+     "whoosh/fast",
+     2.76,
+     0.25
+    ]
+   ]
   },
   {
    "quien": "personaje",
-   "texto": "¡A los barcos! ¡Corred!"
+   "texto": "¡A los barcos! ¡Corred!",
+   "efectos": [
+    [
+     "step/gravel",
+     0.05,
+     0.35
+    ],
+    [
+     "scream/person",
+     1.5,
+     0.15
+    ]
+   ]
   },
   {
    "quien": "narrador",
-   "texto": "Es que esa ciudad es suya. Henry Ford la ha levantado en plena selva del Amazonas, para sacar caucho."
+   "texto": "Es que esa ciudad es suya. Henry Ford la ha levantado en plena selva del Amazonas, para sacar caucho.",
+   "efectos": [
+    [
+     "glass/set",
+     2.27,
+     0.5
+    ],
+    [
+     "splash/small",
+     2.45,
+     0.45
+    ],
+    [
+     "impact/slam",
+     3.35,
+     0.22
+    ],
+    [
+     "impact/slam",
+     3.95,
+     0.22
+    ],
+    [
+     "water/drop",
+     5.3,
+     0.35
+    ]
+   ]
   },
   {
    "quien": "narrador",
-   "texto": "Tiene piscina, campo de golf... y el alcohol, prohibido."
+   "texto": "Tiene piscina, campo de golf... y el alcohol, prohibido.",
+   "efectos": [
+    [
+     "splash/small",
+     0.72,
+     0.5
+    ],
+    [
+     "whoosh/fast",
+     1.55,
+     0.3
+    ],
+    [
+     "impact/slam",
+     3.36,
+     0.35
+    ]
+   ]
   },
   {
    "quien": "personaje",
-   "texto": "¡Y desde hoy, cada uno a la cola con su plato!"
+   "texto": "¡Y desde hoy, cada uno a la cola con su plato!",
+   "efectos": [
+    [
+     "whoosh/soft",
+     1.8,
+     0.2
+    ]
+   ]
   },
   {
    "quien": "narrador",
-   "texto": "Hasta ayer les servían en la mesa. Y se lía: adiós comedor, adiós platos y adiós relojes de fichar."
+   "texto": "Hasta ayer les servían en la mesa. Y se lía: adiós comedor, adiós platos y adiós relojes de fichar.",
+   "efectos": [
+    [
+     "glass/set",
+     0.95,
+     0.25
+    ],
+    [
+     "impact/slam",
+     3.4,
+     0.45
+    ],
+    [
+     "break/glass",
+     3.85,
+     0.35
+    ],
+    [
+     "whoosh/fast",
+     4.85,
+     0.3
+    ],
+    [
+     "break/crate",
+     5.05,
+     0.35
+    ],
+    [
+     "pop/soft",
+     5.15,
+     0.3
+    ]
+   ]
   },
   {
    "quien": "narrador",
-   "texto": "Los jefes esperan en los barcos hasta que llega el ejército. ¿Y Ford? Allí no fue nunca. Y perdió unos veinte millones de dólares."
+   "texto": "Los jefes esperan en los barcos hasta que llega el ejército. ¿Y Ford? Allí no fue nunca. Y perdió unos veinte millones de dólares.",
+   "efectos": [
+    [
+     "jump/soft",
+     3.6,
+     0.3
+    ],
+    [
+     "success/rise",
+     4.2,
+     0.25
+    ],
+    [
+     "paper/page",
+     5.75,
+     0.45
+    ],
+    [
+     "paper/page",
+     6.5,
+     0.4
+    ]
+   ]
   },
   {
    "quien": "narrador",
-   "texto": "Así que, si mañana te cambian el comedor del trabajo, acuérdate de que un día..."
+   "texto": "Así que, si mañana te cambian el comedor del trabajo, acuérdate de que un día...",
+   "efectos": [
+    [
+     "whoosh/fast",
+     3.2,
+     0.25
+    ]
+   ]
   }
  ],
  "fuentes": [
