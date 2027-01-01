@@ -5,7 +5,7 @@
  "lineas": [
   {
    "quien": "narrador",
-   "texto": "¡Le sierran la cabeza a un faraón... para que no se ahogue!",
+   "texto": "¡Le cortan la cabeza a un faraón... para que no se ahogue!",
    "efectos": [
     [
      "saw/wood",
@@ -137,7 +137,7 @@
   },
   {
    "quien": "narrador",
-   "texto": "¿Y cómo lo serraron? A mano. Para que no se notara el corte.",
+   "texto": "¿Y cómo lo cortaron? A mano. Para que no se notara el corte.",
    "efectos": [
     [
      "saw/wood",

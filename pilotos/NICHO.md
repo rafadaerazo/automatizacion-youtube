@@ -61,3 +61,4 @@ Canal nuevo en INGLÉS, en un canal que ya tiene (era de stickman, 1 vídeo). Qu
 - Voz provisional libre (`super:9`); la buena (Elio), cuando la tarea del PC saque `voces/`.
 - Plan propuesto: probar antes un tema de construcciones en Historias con Café y abrir canal solo si rinde más.
 - Datos: más de mil bloques (las fuentes dan 1.035 o 1.042) de 20 a 30 toneladas, 65 m más arriba, sierras de mano. El segundo coloso ya estaba roto desde la Antigüedad.
+- «Sierran» y «serraron» se oyen como «cierran» y «cerraron» con seseo (media audiencia): el guion para Elio ya dice «cortan» y «cortaron». Con la música a 0,1 no se entendía la voz: 0,05, y el fondo a 0,22.
