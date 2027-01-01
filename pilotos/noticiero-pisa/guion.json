@@ -1,0 +1,63 @@
+{
+ "locutor": "super:9",
+ "velocidad": 1.16,
+ "bpm": 120,
+ "musica_propia": true,
+ "fuentes": [
+  "https://www.pbs.org/wgbh/nova/pisa/interventions.html (1934: 361 agujeros, 80 t, +31 segundos de arco)",
+  "https://www.pbs.org/wgbh/nova/pisa/interventions2.html (1995: nitrógeno líquido, se mueve una noche de septiembre al parar de congelar)",
+  "https://practical.engineering/blog/2023/12/19/how-engineers-straightened-the-leaning-tower-of-pisa (70 t de tierra; no se enderezó del todo)",
+  "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa (45 cm, posición de 1838; tierra del lado levantado)",
+  "https://www.cdmsmith.com/en/Client-Solutions/Projects/Leaning-Tower-of-Pisa (el objetivo no era ponerla recta)"
+ ],
+ "lineas": [
+  {
+   "quien": "narrador",
+   "texto": "¡Última hora! Le quitan el suelo a la torre de Pisa... ¡para que no se caiga!"
+  },
+  {
+   "quien": "personaje",
+   "texto": "¡Que me caigo! ¡Que me caigo!",
+   "locutor": "em_alex",
+   "tono": 1.2
+  },
+  {
+   "quien": "narrador",
+   "texto": "Primer intento, mil novecientos treinta y cuatro. Trescientos sesenta y un agujeros, y ochenta toneladas de cemento."
+  },
+  {
+   "quien": "personaje",
+   "texto": "¡Ahora me caigo más!",
+   "locutor": "em_alex",
+   "tono": 1.2
+  },
+  {
+   "quien": "narrador",
+   "texto": "Segundo intento, mil novecientos noventa y cinco. Le congelan el suelo. Y una noche, empieza a moverse."
+  },
+  {
+   "quien": "personaje",
+   "texto": "¡No grabéis, que estoy en camisón!",
+   "locutor": "em_alex",
+   "tono": 1.2
+  },
+  {
+   "quien": "narrador",
+   "texto": "¿Y qué funcionó? Quitarle setenta toneladas de tierra, justo del lado contrario."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Se enderezó cuarenta y cinco centímetros. Y ahí pararon, a propósito."
+  },
+  {
+   "quien": "personaje",
+   "texto": "¡Claro! Si me ponen recta, no me hace fotos nadie.",
+   "locutor": "em_alex",
+   "tono": 1.2
+  },
+  {
+   "quien": "narrador",
+   "texto": "Y ahora les dejamos, porque nos llega una..."
+  }
+ ]
+}

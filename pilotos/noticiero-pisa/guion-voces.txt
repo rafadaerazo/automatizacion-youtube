@@ -1,0 +1,22 @@
+EL LADRILLAZO, NOTICIARIO DE EDIFICIOS: LA TORRE DE PISA. GUION PARA LAS VOCES (prueba de canal nuevo)
+Página: https://aistudio.google.com/generate-speech
+
+CÓMO HACERLO
+- Modo de dos voces: Narrador = Elio, Personaje = Finn (alternativa: Enzo).
+- Un solo audio: 1.
+- Entrega y normas: referencias/VOCES.md
+
+ESTILO
+Español de España, acento peninsular. El Narrador es un presentador de informativos muy serio que da noticias ridículas: ritmo rápido de última hora, tono solemne, y por eso hace gracia. El Personaje es una torre histérica y muy presumida: grita, se queja y se ofende. Pausas muy cortas. La última frase se corta en alto, como si siguiera.
+
+===== TORRE DE PISA =====
+Narrador: ¡Última hora! Le quitan el suelo a la torre de Pisa... ¡para que no se caiga!
+Personaje: ¡Que me caigo! ¡Que me caigo!
+Narrador: Primer intento, mil novecientos treinta y cuatro. Trescientos sesenta y un agujeros, y ochenta toneladas de cemento.
+Personaje: ¡Ahora me caigo más!
+Narrador: Segundo intento, mil novecientos noventa y cinco. Le congelan el suelo. Y una noche, empieza a moverse.
+Personaje: ¡No grabéis, que estoy en camisón!
+Narrador: ¿Y qué funcionó? Quitarle setenta toneladas de tierra, justo del lado contrario.
+Narrador: Se enderezó cuarenta y cinco centímetros. Y ahí pararon, a propósito.
+Personaje: ¡Claro! Si me ponen recta, no me hace fotos nadie.
+Narrador: Y ahora les dejamos, porque nos llega una...
