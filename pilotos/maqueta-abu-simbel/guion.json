@@ -1,0 +1,183 @@
+{
+ "locutor": "super:9",
+ "velocidad": 1.14,
+ "bpm": 112,
+ "lineas": [
+  {
+   "quien": "narrador",
+   "texto": "¡Le sierran la cabeza a un faraón... para que no se ahogue!",
+   "efectos": [
+    [
+     "saw/wood",
+     0.0,
+     0.55
+    ],
+    [
+     "splash/big",
+     1.95,
+     0.35
+    ],
+    [
+     "pop/pluck",
+     2.1,
+     0.4
+    ]
+   ]
+  },
+  {
+   "quien": "personaje",
+   "texto": "¿Y luego quién la pega?",
+   "locutor": "em_alex",
+   "tono": 1.12,
+   "efectos": [
+    [
+     "pop/soft",
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Egipto, mil novecientos sesenta y cuatro. Una presa va a hundir este templo bajo el agua.",
+   "efectos": [
+    [
+     "water/pour",
+     0.5,
+     0.45
+    ],
+    [
+     "water/pour",
+     2.2,
+     0.4
+    ],
+    [
+     "drip/bubble",
+     3.9,
+     0.5
+    ],
+    [
+     "water/plop",
+     4.4,
+     0.45
+    ]
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "¿La solución? Cortarlo todo en más de mil bloques, de hasta treinta toneladas.",
+   "efectos": [
+    [
+     "break/rock",
+     0.95,
+     0.55
+    ],
+    [
+     "pop/soft",
+     1.25,
+     0.35
+    ],
+    [
+     "thump/soft",
+     2.95,
+     0.9
+    ],
+    [
+     "hammer/drop",
+     3.0,
+     0.35
+    ]
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Y montarlo otra vez, sesenta y cinco metros más arriba. Como un puzle, pero con faraones.",
+   "efectos": [
+    [
+     "pop/soft",
+     0.1,
+     0.4
+    ],
+    [
+     "pop/soft",
+     0.5,
+     0.4
+    ],
+    [
+     "pop/soft",
+     0.8,
+     0.4
+    ],
+    [
+     "pop/soft",
+     1.1,
+     0.4
+    ],
+    [
+     "coin/bright",
+     1.45,
+     0.25
+    ],
+    [
+     "swoosh/in",
+     3.0,
+     0.3
+    ],
+    [
+     "pop/pluck",
+     3.62,
+     0.5
+    ],
+    [
+     "success/rise",
+     3.75,
+     0.35
+    ]
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "¿Y cómo lo serraron? A mano. Para que no se notara el corte.",
+   "efectos": [
+    [
+     "saw/wood",
+     0.0,
+     0.35
+    ],
+    [
+     "whoosh/soft",
+     1.9,
+     0.35
+    ],
+    [
+     "coin/soft",
+     2.4,
+     0.3
+    ]
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Así que, si te pasas por Abu Simbel, mírale bien el cuello, porque un día...",
+   "efectos": [
+    [
+     "whoosh/soft",
+     0.1,
+     0.25
+    ],
+    [
+     "saw/wood",
+     2.6,
+     0.45
+    ]
+   ]
+  }
+ ],
+ "fuentes": [
+  "https://whc.unesco.org/en/story-abu-simbel",
+  "https://en.wikipedia.org/wiki/Abu_Simbel",
+  "https://rarehistoricalphotos.com/abu-simbel-relocation-1964-1968/",
+  "https://daily.jstor.org/an-epic-face-lift-moving-abu-simbel-out-of-the-nile"
+ ],
+ "musica_propia": true
+}

@@ -1,0 +1,19 @@
+ABU SIMBEL EN UNA MAQUETA: GUION PARA LAS VOCES (prueba de canal nuevo)
+Página: https://aistudio.google.com/generate-speech
+
+CÓMO HACERLO
+- Modo de dos voces: Narrador = Elio, Personaje = Finn (alternativa: Enzo).
+- Un solo audio: 1.
+- Entrega y normas: referencias/VOCES.md
+
+ESTILO
+Español de España, acento peninsular. Un amigo que cuenta una historia increíble en un bar: natural, cercano, ágil, con humor. Pausas muy cortas. Que no suene a anuncio ni a locutor de documental. El Personaje es un obrero pequeñajo, agobiado. La última frase termina en alto, como si siguiera.
+
+===== ABU SIMBEL =====
+Narrador: ¡Le sierran la cabeza a un faraón... para que no se ahogue!
+Personaje: ¿Y luego quién la pega?
+Narrador: Egipto, mil novecientos sesenta y cuatro. Una presa va a hundir este templo bajo el agua.
+Narrador: ¿La solución? Cortarlo todo en más de mil bloques, de hasta treinta toneladas.
+Narrador: Y montarlo otra vez, sesenta y cinco metros más arriba. Como un puzle, pero con faraones.
+Narrador: ¿Y cómo lo serraron? A mano. Para que no se notara el corte.
+Narrador: Así que, si te pasas por Abu Simbel, mírale bien el cuello, porque un día...
