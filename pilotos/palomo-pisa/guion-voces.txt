@@ -1,0 +1,22 @@
+PALOMO INFORMA: LA TORRE DE PISA. GUION PARA LA VOZ (prueba de canal nuevo)
+Página: https://aistudio.google.com/generate-speech
+
+CÓMO HACERLO
+- UNA sola voz: Elio. Modo de una voz (si solo hay modo de dos, usa Narrador = Elio).
+- Un solo audio: 1.
+- Entrega y normas: referencias/VOCES.md
+
+ESTILO
+Español de España, acento peninsular. Es un palomo con corbata que presenta un informativo y se lo toma muy en serio: voz de última hora, rápida, solemne y algo creída. Nunca se ríe: la gracia está en que da noticias absurdas con toda la seriedad. «Palomo informa» es su firma: seco, con orgullo y siempre igual. Pausas muy cortas. La última frase se corta en alto, como si siguiera.
+
+===== TORRE DE PISA =====
+Narrador: ¡Última hora! Le quitan el suelo a la torre de Pisa... ¡para que no se caiga!
+Narrador: Palomo informa.
+Narrador: Primer intento: trescientos sesenta y un agujeros, y ochenta toneladas de cemento.
+Narrador: ¿Resultado? Se inclina más.
+Narrador: Segundo intento: congelarle el suelo. Y una noche, empieza a moverse.
+Narrador: ¡Plomo! ¡Rápido! ¡Más plomo!
+Narrador: ¿Y qué funcionó? Quitarle setenta toneladas de tierra, justo del lado contrario.
+Narrador: Se enderezó cuarenta y cinco centímetros. Y ahí pararon, a propósito.
+Narrador: Porque una torre recta... la tiene cualquiera.
+Narrador: Y ahora les dejamos, porque nos llega una...
