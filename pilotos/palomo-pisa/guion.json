@@ -1,0 +1,225 @@
+{
+ "locutor": "super:9",
+ "velocidad": 1.16,
+ "bpm": 120,
+ "musica_propia": true,
+ "fuentes": [
+  "https://www.pbs.org/wgbh/nova/pisa/interventions.html (1934: 361 agujeros, 80 t, +31 segundos de arco)",
+  "https://www.pbs.org/wgbh/nova/pisa/interventions2.html (1995: nitrógeno líquido, se mueve una noche de septiembre al parar de congelar)",
+  "https://practical.engineering/blog/2023/12/19/how-engineers-straightened-the-leaning-tower-of-pisa (70 t de tierra; no se enderezó del todo)",
+  "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa (45 cm, posición de 1838; tierra del lado levantado)",
+  "https://www.cdmsmith.com/en/Client-Solutions/Projects/Leaning-Tower-of-Pisa (el objetivo no era ponerla recta)"
+ ],
+ "lineas": [
+  {
+   "quien": "narrador",
+   "texto": "¡Última hora! Le quitan el suelo a la torre de Pisa... ¡para que no se caiga!",
+   "efectos": [
+    [
+     "impact/slam",
+     0,
+     0.4
+    ],
+    [
+     "break/rock",
+     1.2,
+     0.45
+    ],
+    [
+     "swoosh/in",
+     2.8,
+     0.3
+    ],
+    [
+     "impact/slam",
+     3.6,
+     0.35
+    ]
+   ]
+  },
+  {
+   "quien": "mudo",
+   "texto": "Palomo informa.",
+   "efectos": [
+    [
+     "impact/slam",
+     0.05,
+     0.4
+    ]
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Trescientos sesenta y un agujeros, y ochenta toneladas de cemento.",
+   "efectos": [
+    [
+     "hammer/nail",
+     0.1,
+     0.4
+    ],
+    [
+     "water/pour",
+     2.0,
+     0.45
+    ],
+    [
+     "coin/bright",
+     3.1,
+     0.2
+    ]
+   ]
+  },
+  {
+   "quien": "mudo",
+   "texto": "Se inclina más.",
+   "efectos": [
+    [
+     "door/creak",
+     0,
+     0.6
+    ],
+    [
+     "impact/slam",
+     0.35,
+     0.5
+    ]
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Le congelan el suelo. Y una noche, empieza a moverse.",
+   "efectos": [
+    [
+     "water/sizzle",
+     0.15,
+     0.5
+    ],
+    [
+     "ice/crack",
+     0.8,
+     0.45
+    ],
+    [
+     "door/creak",
+     2.4,
+     0.4
+    ],
+    [
+     "pop/pluck",
+     2.5,
+     0.4
+    ]
+   ]
+  },
+  {
+   "quien": "mudo",
+   "texto": "¡Plomo, rápido!",
+   "efectos": [
+    [
+     "impact/slam",
+     0.25,
+     0.5
+    ],
+    [
+     "impact/slam",
+     0.65,
+     0.5
+    ],
+    [
+     "impact/slam",
+     1.05,
+     0.5
+    ],
+    [
+     "impact/slam",
+     1.45,
+     0.5
+    ]
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "¿Y qué funcionó? Quitarle setenta toneladas de tierra, justo del lado contrario.",
+   "efectos": [
+    [
+     "break/rock",
+     0.9,
+     0.4
+    ],
+    [
+     "break/rock",
+     2.2,
+     0.35
+    ],
+    [
+     "pop/soft",
+     2.9,
+     0.4
+    ]
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Se enderezó cuarenta y cinco centímetros. Y ahí pararon, a propósito.",
+   "efectos": [
+    [
+     "door/creak",
+     0.1,
+     0.3
+    ],
+    [
+     "coin/bright",
+     0.45,
+     0.25
+    ],
+    [
+     "pop/pluck",
+     2.1,
+     0.5
+    ]
+   ]
+  },
+  {
+   "quien": "mudo",
+   "texto": "Una torre recta la tiene cualquiera.",
+   "efectos": [
+    [
+     "switch/small",
+     0.5,
+     0.7
+    ],
+    [
+     "switch/small",
+     1.0,
+     0.7
+    ],
+    [
+     "pop/bubble",
+     1.45,
+     0.9
+    ],
+    [
+     "switch/small",
+     1.9,
+     0.6
+    ]
+   ]
+  },
+  {
+   "quien": "narrador",
+   "texto": "Y ahora les dejamos, porque nos llega una...",
+   "efectos": [
+    [
+     "whoosh/soft",
+     1.2,
+     0.35
+    ],
+    [
+     "whoosh/fast",
+     2.1,
+     0.4
+    ]
+   ]
+  }
+ ]
+}
