@@ -13,51 +13,231 @@
  "lineas": [
   {
    "quien": "narrador",
-   "texto": "¡Última hora! Le quitan el suelo a la torre de Pisa... ¡para que no se caiga!"
+   "texto": "¡Última hora! Le quitan el suelo a la torre de Pisa... ¡para que no se caiga!",
+   "efectos": [
+    [
+     "impact/slam",
+     0,
+     0.4
+    ],
+    [
+     "break/rock",
+     1.3,
+     0.45
+    ],
+    [
+     "swoosh/in",
+     3.1,
+     0.3
+    ],
+    [
+     "impact/slam",
+     3.95,
+     0.35
+    ]
+   ]
   },
   {
    "quien": "personaje",
    "texto": "¡Que me caigo! ¡Que me caigo!",
    "locutor": "em_alex",
-   "tono": 1.2
+   "tono": 1.2,
+   "efectos": [
+    [
+     "lose/descend",
+     0,
+     0.3
+    ]
+   ]
   },
   {
    "quien": "narrador",
-   "texto": "Primer intento, mil novecientos treinta y cuatro. Trescientos sesenta y un agujeros, y ochenta toneladas de cemento."
+   "texto": "Primer intento, mil novecientos treinta y cuatro. Trescientos sesenta y un agujeros, y ochenta toneladas de cemento.",
+   "efectos": [
+    [
+     "pop/soft",
+     1.25,
+     0.4
+    ],
+    [
+     "hammer/nail",
+     2.8,
+     0.4
+    ],
+    [
+     "water/pour",
+     5.1,
+     0.45
+    ],
+    [
+     "coin/bright",
+     6.3,
+     0.2
+    ]
+   ]
   },
   {
    "quien": "personaje",
    "texto": "¡Ahora me caigo más!",
    "locutor": "em_alex",
-   "tono": 1.2
+   "tono": 1.2,
+   "efectos": [
+    [
+     "door/creak",
+     0,
+     0.4
+    ],
+    [
+     "impact/slam",
+     0.3,
+     0.4
+    ]
+   ]
   },
   {
    "quien": "narrador",
-   "texto": "Segundo intento, mil novecientos noventa y cinco. Le congelan el suelo. Y una noche, empieza a moverse."
+   "texto": "Segundo intento, mil novecientos noventa y cinco. Le congelan el suelo. Y una noche, empieza a moverse.",
+   "efectos": [
+    [
+     "pop/soft",
+     1.2,
+     0.4
+    ],
+    [
+     "water/sizzle",
+     2.7,
+     0.5
+    ],
+    [
+     "ice/crack",
+     3.3,
+     0.45
+    ],
+    [
+     "door/creak",
+     4.7,
+     0.4
+    ],
+    [
+     "pop/pluck",
+     4.9,
+     0.4
+    ]
+   ]
   },
   {
    "quien": "personaje",
    "texto": "¡No grabéis, que estoy en camisón!",
    "locutor": "em_alex",
-   "tono": 1.2
+   "tono": 1.2,
+   "efectos": [
+    [
+     "switch/small",
+     0.1,
+     0.6
+    ],
+    [
+     "switch/small",
+     0.55,
+     0.6
+    ],
+    [
+     "switch/small",
+     1.1,
+     0.6
+    ]
+   ]
   },
   {
    "quien": "narrador",
-   "texto": "¿Y qué funcionó? Quitarle setenta toneladas de tierra, justo del lado contrario."
+   "texto": "¿Y qué funcionó? Quitarle setenta toneladas de tierra, justo del lado contrario.",
+   "efectos": [
+    [
+     "break/rock",
+     1.1,
+     0.4
+    ],
+    [
+     "break/rock",
+     2.4,
+     0.35
+    ],
+    [
+     "pop/soft",
+     3.3,
+     0.4
+    ]
+   ]
   },
   {
    "quien": "narrador",
-   "texto": "Se enderezó cuarenta y cinco centímetros. Y ahí pararon, a propósito."
+   "texto": "Se enderezó cuarenta y cinco centímetros. Y ahí pararon, a propósito.",
+   "efectos": [
+    [
+     "door/creak",
+     0.2,
+     0.3
+    ],
+    [
+     "coin/bright",
+     0.6,
+     0.25
+    ],
+    [
+     "pop/pluck",
+     2.6,
+     0.5
+    ],
+    [
+     "impact/slam",
+     2.65,
+     0.25
+    ]
+   ]
   },
   {
    "quien": "personaje",
    "texto": "¡Claro! Si me ponen recta, no me hace fotos nadie.",
    "locutor": "em_alex",
-   "tono": 1.2
+   "tono": 1.2,
+   "efectos": [
+    [
+     "success/rise",
+     0,
+     0.3
+    ],
+    [
+     "switch/small",
+     1.7,
+     0.6
+    ],
+    [
+     "switch/small",
+     2.1,
+     0.6
+    ],
+    [
+     "crowd/cheer",
+     0.4,
+     0.25
+    ]
+   ]
   },
   {
    "quien": "narrador",
-   "texto": "Y ahora les dejamos, porque nos llega una..."
+   "texto": "Y ahora les dejamos, porque nos llega una...",
+   "efectos": [
+    [
+     "whoosh/soft",
+     1.1,
+     0.35
+    ],
+    [
+     "whoosh/fast",
+     1.75,
+     0.4
+    ]
+   ]
   }
  ]
 }
