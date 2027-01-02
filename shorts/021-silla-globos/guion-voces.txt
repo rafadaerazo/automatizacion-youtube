@@ -1,0 +1,20 @@
+LA SILLA VOLADORA: GUION PARA LAS VOCES (short del 10-1-2027)
+Página: https://aistudio.google.com/generate-speech
+
+CÓMO HACERLO
+- Modo de dos voces: Narrador = Elio, Personaje = Finn (alternativa: Enzo).
+- Un solo audio: 1.
+- Entrega y normas: referencias/VOCES.md
+
+ESTILO
+Español de España, acento peninsular. Un amigo que cuenta una historia increíble en un bar: natural, cercano, ágil, con humor. Pausas cortas. Que no suene a anuncio ni a locutor de documental. El Personaje va sentado en una silla de jardín a casi cinco mil metros: en la primera frase grita muerto de miedo; en la segunda, un «ay» muy bajito. La última frase termina en alto, como si siguiera.
+
+===== LA SILLA VOLADORA =====
+Narrador: ¡Un hombre ata cuarenta y dos globos a una silla de jardín... y sube a casi cinco mil metros!
+Personaje: ¿Y esto cómo se baja?
+Narrador: Lo tiene pensado: lleva una pistola de balines para ir reventando globos.
+Narrador: Revienta unos cuantos... y se le cae la pistola.
+Personaje: Ay.
+Narrador: Los pilotos avisan a la torre: por aquí pasa un señor sentado.
+Narrador: Baja poco a poco, se enreda en unos cables y deja al barrio sin luz. Él, ni un rasguño.
+Narrador: ¿Por qué lo hizo? Porque uno no puede quedarse ahí sentado. Y lo cuentas, y nadie te cree:

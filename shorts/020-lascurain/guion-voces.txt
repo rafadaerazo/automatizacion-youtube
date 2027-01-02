@@ -1,0 +1,19 @@
+PRESIDENTE 45 MINUTOS: GUION PARA LAS VOCES (short del 9-1-2027)
+Página: https://aistudio.google.com/generate-speech
+
+CÓMO HACERLO
+- Modo de dos voces: Narrador = Elio, Personaje = Finn (alternativa: Enzo).
+- Un solo audio: 1.
+- Entrega y normas: referencias/VOCES.md
+
+ESTILO
+Español de España, acento peninsular. Un amigo que cuenta una historia increíble en un bar: natural, cercano, ágil, con humor. Pausas cortas. Que no suene a anuncio ni a locutor de documental. El Personaje es un ministro muy formal al que todo le pilla por sorpresa: agobiado, habla deprisa. La última frase termina en alto, como si siguiera.
+
+===== PRESIDENTE 45 MINUTOS =====
+Narrador: ¡Lo hacen presidente de México... y a los cuarenta y cinco minutos ya ha dimitido!
+Personaje: ¿Ya? ¡Si no he encontrado ni el baño!
+Narrador: Es un golpe de Estado, pero quieren que parezca legal. Y el siguiente en la lista es Pedro Lascuráin.
+Narrador: Así que jura el cargo y firma un solo papel: nombra ministro... al general del golpe.
+Personaje: ¿Y ahora qué hago?
+Narrador: Dimitir. Y el siguiente en la lista, qué casualidad, es el general.
+Narrador: Es la presidencia más corta del mundo. Tú tardas más en elegir película. Y a él, en ese rato...

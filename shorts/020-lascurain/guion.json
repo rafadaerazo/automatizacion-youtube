@@ -1,0 +1,40 @@
+{
+ "locutor": "google:Elio",
+ "bpm": 112,
+ "gancho": 1,
+ "lineas": [
+  {
+   "quien": "narrador",
+   "texto": "¡Lo hacen presidente de México... y a los cuarenta y cinco minutos ya ha dimitido!"
+  },
+  {
+   "quien": "personaje",
+   "texto": "¿Ya? ¡Si no he encontrado ni el baño!"
+  },
+  {
+   "quien": "narrador",
+   "texto": "Es un golpe de Estado, pero quieren que parezca legal. Y el siguiente en la lista es Pedro Lascuráin."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Así que jura el cargo y firma un solo papel: nombra ministro... al general del golpe."
+  },
+  {
+   "quien": "personaje",
+   "texto": "¿Y ahora qué hago?"
+  },
+  {
+   "quien": "narrador",
+   "texto": "Dimitir. Y el siguiente en la lista, qué casualidad, es el general."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Es la presidencia más corta del mundo. Tú tardas más en elegir película. Y a él, en ese rato..."
+  }
+ ],
+ "fuentes": [
+  "https://guinnessworldrecords.com/world-records/79041-shortest-presidency",
+  "https://es.wikipedia.org/wiki/Pedro_Lascur%C3%A1in",
+  "https://theobjective.com/internacional/2023-02-19/mexico-presidente-mas-breve-mundo/"
+ ]
+}

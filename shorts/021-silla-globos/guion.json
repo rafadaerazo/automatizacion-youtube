@@ -1,0 +1,44 @@
+{
+ "locutor": "google:Elio",
+ "bpm": 112,
+ "gancho": 1,
+ "lineas": [
+  {
+   "quien": "narrador",
+   "texto": "¡Un hombre ata cuarenta y dos globos a una silla de jardín... y sube a casi cinco mil metros!"
+  },
+  {
+   "quien": "personaje",
+   "texto": "¿Y esto cómo se baja?"
+  },
+  {
+   "quien": "narrador",
+   "texto": "Lo tiene pensado: lleva una pistola de balines para ir reventando globos."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Revienta unos cuantos... y se le cae la pistola."
+  },
+  {
+   "quien": "personaje",
+   "texto": "Ay."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Los pilotos avisan a la torre: por aquí pasa un señor sentado."
+  },
+  {
+   "quien": "narrador",
+   "texto": "Baja poco a poco, se enreda en unos cables y deja al barrio sin luz. Él, ni un rasguño."
+  },
+  {
+   "quien": "narrador",
+   "texto": "¿Por qué lo hizo? Porque uno no puede quedarse ahí sentado. Y lo cuentas, y nadie te cree:"
+  }
+ ],
+ "fuentes": [
+  "https://airandspace.si.edu/collection-objects/chair-lawn-larry-walters/nasm_A20181388000",
+  "https://www.guinnessworldrecords.com/news/2025/5/lawnchair-larry-the-man-who-ascended-16000-ft-in-a-chair-tied-to-helium-balloons",
+  "https://en.wikipedia.org/wiki/Lawnchair_Larry_flight"
+ ]
+}

@@ -15,3 +15,4 @@ El chat "Automatización YouTube" añade una fila al programar cada short, con e
 | 018 Chernóbil | https://studio.youtube.com/video/pgXwETMyt6w/edit | El robo de la Gioconda: se la llevó del Louvre debajo de la bata | pendiente |
 | 014 Fordlandia | https://studio.youtube.com/video/KkXfVBcnrUI/edit | El robo de la Gioconda: se la llevó del Louvre debajo de la bata | pendiente |
 | 013 Barco Yavarí | https://studio.youtube.com/video/TIY0sQssg9o/edit | El robo de la Gioconda: se la llevó del Louvre debajo de la bata | pendiente |
+| 019 Abu Simbel | https://studio.youtube.com/video/REdQeF9Xftk/edit | El robo de la Gioconda: se la llevó del Louvre debajo de la bata | pendiente |
