@@ -1,11 +1,13 @@
-// Prueba de canal nuevo (1-1-2027): monumentos en una maqueta de mesa, con una mano gigante. Movimiento a 12 imágenes por segundo, como el stop motion.
+// Monumentos en una maqueta de mesa, con una mano gigante. Movimiento a 12 imágenes por segundo, como el stop motion.
 import React, {useEffect, useState} from 'react';
-import {AbsoluteFill, Audio, Composition, Sequence, continueRender, delayRender, registerRoot, spring, staticFile, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, Audio, Composition, Freeze, Sequence, continueRender, delayRender, registerRoot, spring, staticFile, useCurrentFrame} from 'remotion';
 import '@fontsource/anton';
 import * as THREE from 'three';
 import tiempos from './tiempos.json';
 import palabras from './palabras.json';
 import guion from '../guion.json';
+import '@fontsource/bangers';
+import {Cafe} from '../../../lib/Cafe';
 import {Escena3D, Montar, mira, paso} from '../../../lib/m3d';
 
 const FPS = 30, PI = Math.PI, T = tiempos as number[][], N = T.length, TOTAL = Math.round(T[N - 1][1] * FPS);
@@ -138,5 +140,9 @@ const ROT: Record<number, [string, string, number, number]> = {1: ['¿Con pegame
 const Rotulo: React.FC<{i: number}> = ({i}) => { const f = useCurrentFrame(), r = ROT[i], v = r && f >= r[2] * FPS && f < r[3] * FPS; return v ? <div style={{position: 'absolute', top: 235, left: 0, right: 0, textAlign: 'center', transform: `scale(${spring({frame: f - r[2] * FPS, fps: FPS, config: {damping: 11, stiffness: 190}})})`}}><Tira fondo={r[1]} tam={86} giro={-3} txt={r[0]} /></div> : null; };
 /** Desenfoque arriba y abajo: lo que hace que parezca una miniatura fotografiada de cerca. */
 const Miniatura: React.FC = () => <>{[[0, 'top', 20, 9], [0, 'top', 13, 9], [0, 'bottom', 17, 9], [0, 'bottom', 11, 9]].map(([, lado, alto, b], k) => <div key={k} style={{position: 'absolute', left: 0, right: 0, [lado as string]: 0, height: `${alto}%`, backdropFilter: `blur(${b}px)`, maskImage: `linear-gradient(to ${lado === 'top' ? 'bottom' : 'top'}, #000 35%, transparent)`, WebkitMaskImage: `linear-gradient(to ${lado === 'top' ? 'bottom' : 'top'}, #000 35%, transparent)`}} />)}<AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, transparent 55%, #2a100044 100%)'}} /></>;
-const Short: React.FC = () => { const [listo, pon] = useState(false), [h] = useState(() => delayRender('letra de los carteles')); useEffect(() => { document.fonts.load('80px Anton').then(() => { pon(true); continueRender(h); }); }, []); return !listo ? null : <AbsoluteFill><Audio src={staticFile('voz.wav')} /><Audio src={staticFile('fondo.wav')} volume={0.22} /><Audio src={staticFile('musica.wav')} volume={0.05} />{E.map((m, i) => { const a = Math.round(T[i][0] * FPS), b = i < N - 1 ? Math.round(T[i + 1][0] * FPS) : TOTAL; return <Sequence key={i} from={a} durationInFrames={b - a}><Escena3D montar={m} /><Miniatura /><Rotulo i={i} /><Subs i={i} /></Sequence>; })}</AbsoluteFill>; };
-registerRoot(() => <Composition id="Short" component={Short} width={1080} height={1920} fps={30} durationInFrames={TOTAL} />);
+const Short: React.FC = () => { const [listo, pon] = useState(false), [h] = useState(() => delayRender('letra de los carteles')); useEffect(() => { document.fonts.load('80px Anton').then(() => { pon(true); continueRender(h); }); }, []); return !listo ? null : <AbsoluteFill><Audio src={staticFile('voz.wav')} /><Audio src={staticFile('fondo.wav')} volume={0.22} /><Audio src={staticFile('musica.wav')} volume={0.05} />{E.map((m, i) => { const a = Math.round(T[i][0] * FPS), b = i < N - 1 ? Math.round(T[i + 1][0] * FPS) : TOTAL; return <Sequence key={i} from={a} durationInFrames={b - a}><Escena3D montar={m} /><Miniatura /><Rotulo i={i} /><Subs i={i} /></Sequence>; })}<Cafe niveles={[[4, 0.08], [9, 0.3], [11.5, 0.4], [16.9, 0.65], [20.2, 1], [24, 0.8], [27, 1]]} mancha={11.1} like={20.3} boton={24.05} hasta={30.2} /></AbsoluteFill>; };
+const Portada: React.FC = () => { const [listo, pon] = useState(false), [h] = useState(() => delayRender('letras')); useEffect(() => { document.fonts.load('80px Anton').then(() => { pon(true); continueRender(h); }); }, []);
+  return !listo ? null : <AbsoluteFill style={{background: '#ffb43b'}}><AbsoluteFill style={{transform: 'translate(-120px, 300px) scale(1.25)', transformOrigin: '50% 35%'}}><Freeze frame={22}><Escena3D montar={s0} /></Freeze></AbsoluteFill><AbsoluteFill style={{background: 'linear-gradient(#ffb43b 24%, #ffb43b00 36%)'}} />
+    <div style={{position: 'absolute', left: 0, right: 0, top: 245, textAlign: 'center', fontFamily: 'Anton', color: '#fff', lineHeight: 1.06, WebkitTextStroke: '28px #2a1408', paintOrder: 'stroke fill', transform: 'rotate(-3deg)'}}><div style={{fontSize: 196}}>¡LE CORTAN</div><div style={{fontSize: 216, color: '#ffe14a'}}>LA CABEZA!</div></div>
+    <div style={{position: 'absolute', left: 110, right: 110, top: 1490, textAlign: 'center', fontFamily: 'Anton', fontSize: 112, lineHeight: 1.2, padding: '8px 0 18px', background: '#d12c20', color: '#fff', border: '10px solid #fff8e6', borderRadius: 28, transform: 'rotate(-2deg)', boxShadow: '0 20px 50px #0009'}}>...Y SE LA PEGAN</div></AbsoluteFill>; };
+registerRoot(() => <><Composition id="Short" component={Short} width={1080} height={1920} fps={30} durationInFrames={TOTAL} /><Composition id="Portada" component={Portada} width={1080} height={1920} fps={30} durationInFrames={23} /></>);
