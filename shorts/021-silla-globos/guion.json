@@ -5,7 +5,7 @@
  "lineas": [
   {
    "quien": "narrador",
-   "texto": "¡Un hombre ata cuarenta y dos globos a una silla de jardín... y sube a casi cinco mil metros!"
+   "texto": "¡Un hombre ata globos a una silla de jardín... y sube a casi cinco mil metros!"
   },
   {
    "quien": "personaje",
@@ -13,7 +13,7 @@
   },
   {
    "quien": "narrador",
-   "texto": "Lo tiene pensado: lleva una pistola de balines para ir reventando globos."
+   "texto": "Lo tiene pensado: una pistola de balines para ir reventando globos."
   },
   {
    "quien": "narrador",
@@ -29,11 +29,11 @@
   },
   {
    "quien": "narrador",
-   "texto": "Baja poco a poco, se enreda en unos cables y deja al barrio sin luz. Él, ni un rasguño."
+   "texto": "Al final baja, se enreda en unos cables y deja al barrio sin luz."
   },
   {
    "quien": "narrador",
-   "texto": "¿Por qué lo hizo? Porque uno no puede quedarse ahí sentado. Y lo cuentas, y nadie te cree:"
+   "texto": "¿Por qué lo hizo? Porque uno no puede quedarse ahí sentado. Y nadie se lo cree:"
   }
  ],
  "fuentes": [
