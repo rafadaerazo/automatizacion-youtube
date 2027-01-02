@@ -57,7 +57,7 @@ Canal nuevo en INGLÉS, en un canal que ya tiene (era de stickman, 1 vídeo). Qu
 - Programado: 2-1-2027, 00:15 de Madrid (18:15 en Nueva York), `xRmJvS3CezE`. 41 s, más largo que Londres (36) y el maratón (30): mirar el porcentaje visto. Música: «En la gruta del rey de la montaña» (Grieg, dominio público), acelerando hasta el sello. El like va con los ronquidos, no justo después de los muertos.
 
 ## Idea de tercer canal (usuario, 1-1-2027): locuras de construcciones y «¿qué pasaría si...?»
-- Prueba: `pilotos/maqueta-abu-simbel`, 29 s, SIN publicar y sin canal abierto. Maqueta sobre una mesa de taller, mano gigante con jersey rojo, fichas de madera, movimiento a 12 imágenes por segundo, desenfoque de miniatura y subtítulos de etiquetadora. Nada de Roblox ni Minecraft: muy visto.
+- Prueba: `shorts/019-abu-simbel` (pasó a Historias con Café el 2-1-2027; antes `pilotos/maqueta-abu-simbel`, 29 s) y sin canal abierto. Maqueta sobre una mesa de taller, mano gigante con jersey rojo, fichas de madera, movimiento a 12 imágenes por segundo, desenfoque de miniatura y subtítulos de etiquetadora. Nada de Roblox ni Minecraft: muy visto.
 - Voz provisional libre (`super:9`); la buena (Elio), cuando la tarea del PC saque `voces/`.
 - Plan propuesto: probar antes un tema de construcciones en Historias con Café y abrir canal solo si rinde más.
 - Datos: más de mil bloques (las fuentes dan 1.035 o 1.042) de 20 a 30 toneladas, 65 m más arriba, sierras de mano. El segundo coloso ya estaba roto desde la Antigüedad.
